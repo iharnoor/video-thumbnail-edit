@@ -24,8 +24,8 @@ A style learned from a creator gives the structure. His thumbnail uses his palet
 | Canvas | **16:9, 1280×720**, sRGB. YouTube thumbnail references are this size, and so is the file he ships. Design there first. |
 | File | JPG under 2 MB. A 1920×1080 PNG only if he asks for a larger master. Same layout, scaled. |
 | Read test | The idea has to land at **160 px** wide (the sidebar). If it doesn't, remove a word or a device. |
-| Words | **6 words** on the image at most, besides numbers, years, and a one-word source credit. |
-| Type sizes | Three only. Display 96–140 px, secondary 54–72 px, labels 20–28 px. |
+| Words | **6 words** on the image at most, besides numbers, years, a one-word source credit, and the one-word rank labels on Levels. The Levels bottom title still counts toward the six. |
+| Type sizes | Three only, and every size in a recipe sits in one of these bands. **Display** 96–150 px (the shout). **Secondary** 48–80 px (titles, years, captions, rank numbers). **Labels** 14–36 px (roles, diagram words, a quiet corner title, a source line). |
 | Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, when the format asks for it, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). |
 | Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. |
 | Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. |
@@ -103,7 +103,7 @@ Numbered rank columns and a title along the bottom. The reel's example is six co
 The clutter is the point. Dense, overlapping UI, a face in the middle, one accusation across the top. The reel's example is "You're Wasting Time" with an orange stroke under "Wasting", over a pile of app windows.
 
 - Face centred, in front of the windows.
-- One title across the top, ~72–90 px, white, 2–5 words. Underline one word in the accent.
+- One title across the top, ~96–120 px (display), white, 2–5 words. Underline one word in the accent.
 - Windows overlap, slightly tilted, and cropped by the frame. Three to six is enough. More than that turns to noise even at full size.
 - Show the real app when he names it. When he doesn't, use a generic window and leave the logos off.
 - No second headline and no caption along the bottom.
@@ -156,6 +156,21 @@ The reel's closer, not an eleventh format. The example mixes a numbered line of 
 - One line of type, 2–4 words, ~72 px. One word in an accent block.
 - If the mix fails the 160 px read test, drop a device before dropping the words.
 - Still his line, his photo, his palette.
+
+## Sound
+
+Not applicable. A thumbnail has no voice, music, or sound effects, and no loudness target. If the same idea is later animated inside a reel, that reel's style skill owns the sound.
+
+## Premium polish
+
+Still-image rules only. The shared checklist is in the README's [What makes it premium](../../../README.md#what-makes-it-premium).
+
+- **One accent, three sizes.** The bands in Shared build are the whole scale. One accent colour for the whole thumbnail.
+- **Readable small.** It has to land at 160 px wide. If it doesn't, remove a word or a device before shrinking the type out of its band.
+- **Type clears the face.** Words sit beside the face or in a band that clears the eyes and mouth.
+- **The real thing when he names it.** A chart or a window is the real page or a drawn chart in this layout, not a screenshot of someone else's thumbnail.
+- **His line, his photo.** The reference titles and faces stay in the reference folder.
+- **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. The badge on the reference stills stays, because cropping it off would break 16:9.
 
 ## References
 
