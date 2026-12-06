@@ -86,6 +86,14 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | <a href="styles/storyboards/match-cut.jpg"><img src="styles/storyboards/match-cut.jpg" alt="Match-cut burst storyboard" width="150"></a> | **[Match-cut burst](.claude/skills/match-cut-intro/SKILL.md)**<br>Split open, then a 4–8 image burst pinned to one shape at about 2 s. | match cut, "match intro", image burst |
 | <a href="styles/storyboards/premium-paper-cards.jpg"><img src="styles/storyboards/premium-paper-cards.jpg" alt="Premium paper cards storyboard" width="150"></a> | **[Premium paper cards](.claude/skills/premium-paper-cards/SKILL.md)**<br>Real captures on torn paper with tape, yellow marker swipe on the spoken word. | "looks basic", premium screenshots, torn paper |
 
+### Thumbnails (YouTube, 16:9)
+
+Not a reel style. The stills are third-party references from Sam Gaudet's reel, each exactly 1280×720.
+
+| Reference | Skill | Say |
+| --- | --- | --- |
+| <a href="styles/thumbnails/viral-formats/contact-sheet.jpg"><img src="styles/thumbnails/viral-formats/01-minimal.jpg" alt="Minimal thumbnail reference, 16:9" width="150"></a> | **[Viral thumbnail formats](.claude/skills/viral-thumbnail-formats/SKILL.md)**<br>Ten layouts plus Combine Them. 1280×720. His face on every thumbnail, from [harnoor-faces](styles/thumbnails/harnoor-faces/). Gaudet stills are layout only. | viral thumbnail, thumbnail style sheet, Minimal, Levels, Mystery Object |
+
 Credits: the outside-style sheets name their tool and licence on the sheet. anidoodle is Apache-2.0 (© 2026 Alex Greenshpun), huashu-art-motion is MIT, and the lemo-opuscar demo stills are CC BY 4.0 (Lemo-Opuscar by Lemomo (LemoLab)). The claude-animated-shorts panels are hand-drawn mocks; none of its reference frames are used.
 
 ## Style gallery
@@ -548,6 +556,10 @@ Learned on the Union Square podcast (Nov 14, 2026: 28 min, two speakers, four re
 - **Full episode.** A ~30 s cold open of the best lines, captioned and cut to an Ocular beat, then a title card and name cards. After that, loose cuts, no captions, sourced cards where things are named, stingers at chapter changes and an outro bed.
 - **Sound.** Voice at −14 LUFS, plus a light compressor on the dialogue role, because a bench recording runs 4–5 LU. SFX come from Ocular Sounds (`~/Music/Ocular_Sounds/`, searched by CSV tag), at most 6 a minute on reels and never on cuts.
 - **Delivery.** FCPXML 1.14 with every time snapped to the 1/30 s grid, one folder per reel (FCPXML, SRT, preview), validated against FCP's own DTD.
+
+## Thumbnails: viral formats (YouTube, 16:9)
+
+A thumbnail design reference, not a reel style. Ten layouts plus the reel's "Combine Them" closer, from Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), Instagram reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), 5 Dec 2026. Every reference still is exactly 1280×720. The skill, the stills, and the Excalidraw board: [.claude/skills/viral-thumbnail-formats/SKILL.md](.claude/skills/viral-thumbnail-formats/SKILL.md), [styles/thumbnails/viral-formats/](styles/thumbnails/viral-formats/). Every thumbnail uses my face, from [styles/thumbnails/harnoor-faces/](styles/thumbnails/harnoor-faces/), composited the way the three files in [harnoor-examples](styles/thumbnails/harnoor-examples/) already do. The Gaudet stills are layout references only. The reel spells one label "Mistery Object"; the skill uses Mystery Object.
 
 ## Avatar video (AI talking avatar)
 
