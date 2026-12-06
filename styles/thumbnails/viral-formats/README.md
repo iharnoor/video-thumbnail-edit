@@ -1,0 +1,27 @@
+# Viral thumbnail formats — reference stills
+
+Third-party reference for thumbnail layout. These are not Harnoor's thumbnails, and the titles and faces in them are not his to reuse.
+
+**Source.** Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), Instagram reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), posted 5 Dec 2026.
+
+Every numbered JPEG is exactly **1280×720** (16:9), cropped to the thumbnail artwork. No presenter, no reel format label, no YouTube title, avatar, or view count, and no red progress bar. A small duration badge in the corner is leftover player chrome from the reel. Leave it: cropping it off would break 16:9 or clip the art. Do not stretch, pad, letterbox, or re-aspect these files.
+
+| File | Format |
+| --- | --- |
+| `01-minimal.jpg` | 1 — Minimal |
+| `02-landscape-minimal.jpg` | 2 — Landscape Minimal |
+| `03-whiteboard.jpg` | 3 — Whiteboard |
+| `04-powerpoint.jpg` | 4 — Powerpoint |
+| `05-levels.jpg` | 5 — Levels |
+| `06-overwhelm.jpg` | 6 — Overwhelm |
+| `07-mystery-object.jpg` | 7 — Mystery Object (the reel's label is spelled "Mistery Object") |
+| `08-split-screen.jpg` | 8 — Split Screen |
+| `09-triple-split-screen.jpg` | 9 — Triple Split Screen |
+| `10-visual-graph.jpg` | 10 — Visual Graph |
+| `11-combine-them.jpg` | Combine Them (the reel's closer, not an eleventh format) |
+
+`contact-sheet.jpg` is an index of those eleven files, each placed at 16:9. The numbered files are the references.
+
+`viral-thumbnail-formats.excalidraw` is the reference board: every format, with its number, name, a short layout recipe, and the still at 640×360 (16:9, not stretched). Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app.
+
+The build rules are in [`.claude/skills/viral-thumbnail-formats/SKILL.md`](../../../.claude/skills/viral-thumbnail-formats/SKILL.md).
