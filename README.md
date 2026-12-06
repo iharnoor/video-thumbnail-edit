@@ -92,7 +92,7 @@ Not a reel style. The stills are third-party references from Sam Gaudet's reel, 
 
 | Reference | Skill | Say |
 | --- | --- | --- |
-| <a href="styles/thumbnails/viral-formats/contact-sheet.jpg"><img src="styles/thumbnails/viral-formats/01-minimal.jpg" alt="Minimal thumbnail reference, 16:9" width="150"></a> | **[Viral thumbnail formats](.claude/skills/viral-thumbnail-formats/SKILL.md)**<br>Ten layouts plus Combine Them. 1280×720. Stills and the Excalidraw board are in [styles/thumbnails/viral-formats/](styles/thumbnails/viral-formats/). | viral thumbnail, thumbnail style sheet, Minimal, Levels, Mystery Object |
+| <a href="styles/thumbnails/viral-formats/contact-sheet.jpg"><img src="styles/thumbnails/viral-formats/01-minimal.jpg" alt="Minimal thumbnail reference, 16:9" width="150"></a> | **[Viral thumbnail formats](.claude/skills/viral-thumbnail-formats/SKILL.md)**<br>Ten layouts plus Combine Them. 1280×720. His face on every thumbnail, from [harnoor-faces](styles/thumbnails/harnoor-faces/). Gaudet stills are layout only. | viral thumbnail, thumbnail style sheet, Minimal, Levels, Mystery Object |
 
 Credits: the outside-style sheets name their tool and licence on the sheet. anidoodle is Apache-2.0 (© 2026 Alex Greenshpun), huashu-art-motion is MIT, and the lemo-opuscar demo stills are CC BY 4.0 (Lemo-Opuscar by Lemomo (LemoLab)). The claude-animated-shorts panels are hand-drawn mocks; none of its reference frames are used.
 
@@ -559,7 +559,7 @@ Learned on the Union Square podcast (Nov 14, 2026: 28 min, two speakers, four re
 
 ## Thumbnails: viral formats (YouTube, 16:9)
 
-A thumbnail design reference, not a reel style. Ten layouts plus the reel's "Combine Them" closer, from Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), Instagram reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), 5 Dec 2026. Every reference still is exactly 1280×720. The skill, the stills, and the Excalidraw board: [.claude/skills/viral-thumbnail-formats/SKILL.md](.claude/skills/viral-thumbnail-formats/SKILL.md), [styles/thumbnails/viral-formats/](styles/thumbnails/viral-formats/). The reel spells one label "Mistery Object"; the skill uses Mystery Object. These are not my thumbnails.
+A thumbnail design reference, not a reel style. Ten layouts plus the reel's "Combine Them" closer, from Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), Instagram reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), 5 Dec 2026. Every reference still is exactly 1280×720. The skill, the stills, and the Excalidraw board: [.claude/skills/viral-thumbnail-formats/SKILL.md](.claude/skills/viral-thumbnail-formats/SKILL.md), [styles/thumbnails/viral-formats/](styles/thumbnails/viral-formats/). Every thumbnail uses my face, from [styles/thumbnails/harnoor-faces/](styles/thumbnails/harnoor-faces/), composited the way the three files in [harnoor-examples](styles/thumbnails/harnoor-examples/) already do. The Gaudet stills are layout references only. The reel spells one label "Mistery Object"; the skill uses Mystery Object.
 
 ## Avatar video (AI talking avatar)
 

@@ -1,6 +1,6 @@
 # Viral thumbnail formats — reference stills
 
-Third-party reference for thumbnail layout. These are not Harnoor's thumbnails, and the titles and faces in them are not his to reuse.
+Third-party reference for thumbnail layout. These are not Harnoor's thumbnails, and the titles and faces in them are not his to reuse. Every thumbnail uses his face from [../harnoor-faces/](../harnoor-faces/).
 
 **Source.** Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), Instagram reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), posted 5 Dec 2026.
 
