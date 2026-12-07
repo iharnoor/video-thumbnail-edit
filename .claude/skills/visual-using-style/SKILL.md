@@ -1,0 +1,178 @@
+---
+name: visual-using-style
+description: Harnoor's "Visual Using" short-form style, learned from a reference reel (Dec 7, 2026). A visual-first news explainer. The face opens with a 4–5 word serif hook card above the head. Then about 70% of the reel is full-screen motion boards: a warm frosted "mist" board, a dark ink board or a dimmed real photo, where a 2–4 word lowercase label with one sky-blue word sits over glassy photo tiles, logo grids, a hub diagram, a map with pins, rank bars, a checklist card or verdict bars that build on the words. The face comes back full frame for opinions and as a 50/50 split (visual on top) for questions and the close. There are no running captions: the words live inside the visuals. Use only when Harnoor asks for Visual Using, "the visual using style" or "the visual-first explainer" by name (warm & witty stays the default).
+---
+
+# Visual Using (from a reference reel)
+
+Learned from one Instagram reel Harnoor linked on Dec 7, 2026: an 84.5 s news explainer about an AI lab opening an office in a new country. It is a creator's reel with a school end card, not Harnoor's. **"Visual Using" is the name as dictated. It may be a dictation slip (for example "visual explainer" or "visuals-heavy"), so rename the skill if Harnoor says so.** The download and transcript stay in `videos/visual-using-reference/` and are never committed. This skill takes the structure only: none of the creator's footage, face, lines, frames or branding.
+
+Warm & witty stays the default, so use this only when Harnoor asks for it by name.
+
+**Core idea:** a talking-head reel where the visuals do the talking. After the hook, the face is the exception. Every phrase gets its own small animated board, and each board carries the words itself: a short label with one accent word, plus the thing being named (a photo tile, the logos, the map, the number). Best for news, "why X is doing Y" and explainers with many named things (companies, places, rules, numbers). Not for demos, tutorials or anything that needs a screen recording.
+
+Screenshot: [styles/screenshots/visual-using.jpg](../../../styles/screenshots/visual-using.jpg). Storyboard: [styles/storyboards/visual-using.jpg](../../../styles/storyboards/visual-using.jpg). Sample stills on Harnoor's footage: [styles/samples/visual-using/](../../../styles/samples/visual-using/).
+
+## What the reference measured
+
+Measured on Dec 7, 2026 with ffprobe, ffmpeg scene detection (score over 0.2), 1 fps and 10 fps contact sheets, PCM level reads and an AssemblyAI transcript. Rows marked *judged* come from reading the sheets.
+
+| Thing | Number |
+|---|---|
+| Length, format | 84.5 s, 1080×1920, 30 fps |
+| Speech | 235 words, **173 wpm**, calm. 17 pauses over 0.3 s (0.31–0.71 s): pauses are left in at sentence ends. |
+| Full-frame cuts | 28 detections, about **22 shots** once the triple detections at 23.0, 55.3 and 76.3 s (short dissolves into a split) are merged. **Median shot about 3 s**, shortest 0.5 s, longest 8.3 s (the warning board). |
+| Layout share | Full-screen boards about **69%** (58 s), 50/50 split with the face below about **17%** (14 s), full face about **11%** (9 s), end card 3% (*judged* from the 1 fps sheet) |
+| Inside a board | Something new lands about every **0.8–1.2 s**: a tile, a spoke, a pin, a tick, a bar. Tile grids stagger **3 frames (0.1 s)** per tile. |
+| Entrances | Hard cut to the board, then each element **blurs and scales in over 6–9 frames** and settles. Nothing slides. |
+| Captions | **None.** No running captions on the face; the only words on screen are the hook and the labels inside each board. |
+| Loudness | −14.2 LUFS integrated, loudness range 3.9 LU (the whole mix) |
+
+## Structure (84.5 s reel)
+
+1. **Hook, 0–4.6 s.** Full face, a two-line serif title in a box above the head ("Why X Is / Coming to Y?" shape: a question). Off at the first cut.
+2. **What's happening, 4.6–23 s.** Light board: a small context chip at the top ("X in Y") over the label "new **opportunities**", then two glassy photo tiles (one per job type, each with a small "new roles" tag). A dark board with a model network and a red cross for "they won't be training models here". Back to light: three photo tiles for the partners, joined by blue lines to a centre logo tile, model-name chips under it. A dimmed field photo with a stack of sector pills lighting one by one. A dark board where language names scroll past a logo tile ("across **languages**").
+3. **Why there, 23–39 s.** A 50/50 split: a public figure's photo on top with "Why **there**?" and a "company → place" chip, the face under the seam. Rank bars on a dimmed city photo ("2" in the accent block beside a grey "1"). A 3×3 logo grid landing tile by tile ("every company is looking"). A photo collage with "a massive **talent** pool". A stack of white logo cards with an accent "AI on top" bar. A crowd photo with "at **population** scale".
+4. **Prediction, 39–47 s.** Light board "My **prediction**", one logo tile, an arrow, a second logo tile ("first A, now B"). A dark country map with company logos pinning in around it.
+5. **The worry, 47–61 s.** Dark board with an amber warning chip ("we have to be careful"), a drawn data-centre rack and three usage rows filling (water, energy, a privacy law). It turns into a 50/50 split with the face below. Then a full face for "I'm not sure anyone is checking".
+6. **Good news, 61–76 s.** A dimmed office photo with an accent "the good news" chip and a logo. A dark map with "their own **data centres**" and pins landing. A dark hub: one logo in the middle, eight sector icons round it lighting up. A white checklist card on a dimmed aerial photo, ticking item by item.
+7. **Verdict, 76–82 s.** 50/50 split: on top "Overall", an accent bar with a tick ("a great move"), a plus, and a dark amber bar ("regulations managed properly") whose progress line fills. The face below.
+8. **End card, 82–84.5 s.** The creator's logo on black. No comment call or follow call.
+
+## Layout
+
+- **Full face:** 1080×1920, selfie distance, head in the upper middle (*judged*: eyes about y 560–700).
+- **Hook card:** the reference box sits at **x 186–894, y 294–586** (measured), over the hair. On Harnoor's footage keep it **above the hair** (`hook(cy=300)`, bottom edge above the head).
+- **Board label line:** on a light board the label centres near **y 750** with the chip about **y 170–520** above it (*judged* from 10 fps strips); on dark boards and photos it sits at the top of the visual. The main visual fills **y 500–1500**.
+- **50/50 split:** seam at **y 960**. The visual takes the top half; the face fills the lower half. Harnoor's rule applies: no crop-in, so `split()` fits the camera at scale 0.925 (hair to collar about 70% of the half) and fills the side strips with blur.
+- **Words never go over the face.** On splits the label lives in the top half; on the full face only the hook card appears, above the head.
+
+## Palette
+
+The reference (sampled from JPEG frames, so good to a few units, *judged* where noted): a cool grey frosted board about `#E6E6E6` with a darker blurred blob low right; a near-black navy board about `#101218`; a royal blue accent about `#3A6FE8`; an amber warning chip and bar; white tiles. **Don't copy that.** Harnoor's version:
+
+| Role | Hex |
+|---|---|
+| Light "mist" board | warm `#F3EFE8`, soft blue-grey blob `#D6DEE6` low right |
+| Dark board | `#11131A` with a soft navy glow `#222E46` behind the centre |
+| **Accent (one)** | his sky `#7CC6FF` for fills (bars, lit spokes, ticks); `#2484D6` for the accent word on light boards so it reads |
+| Ink | `#221E1C` on light boards, `#ECECF0` on dark |
+| Warning only | amber `#FFC850` for the "careful" chip and its progress line. Never decoration. |
+| Cards and tiles | warm white `#FCFAF6`, radius 36–44, soft shadow, 3 px white hairline on photo tiles |
+
+## Type
+
+Fonts are matched by look, not identified.
+
+| Role | Reference look | Kit font | Size at 1080 |
+|---|---|---|---|
+| Hook title | Condensed transitional serif, white on a black box, Title Case | **Instrument Serif** (`fonts/instrumentserif/`), ink on a warm white card with a short sky underline | 84 px |
+| Board labels | Light neo-grotesque, lowercase, one blue word | SF Pro at weight 380 (Poppins Light off macOS) | 68–72 px |
+| Chips, tile names | Same grotesque, medium | SF Pro 500 | 28–34 px |
+| Document titles | Thin sans | **Instrument Serif** | 92 px |
+
+Three sizes per reel: 84 (hook), 72 (labels), 32 (chips). Proper nouns keep capitals; labels are otherwise lowercase with no punctuation.
+
+## Captions
+
+- **No running captions.** This is the one style in the repo without them, because every board carries its own label. Still deliver an SRT for accessibility and platform captions.
+- If Harnoor asks for captions on the face beats, use the warm & witty caption (lowercase Poppins ExtraBold, sky pill key word) above the head on full-face shots only, never on boards.
+
+## Graphics (kit: `kit/visualusing.py`)
+
+Drawn boards that hold **real things**: the real logos, real photos of the named places or people (credited), the real document. The drawn parts are the frame around them: tiles, lines, bars, ticks.
+
+- **Hook card** (`hook()`): 4–5 words, a question, from frame 0, on its own "Title" lane.
+- **Boards** (`mist()`, `night()`, `photo_board()`): light for "what" and good news, dark for systems, risks and the verdict, a dimmed real photo for place and scale. The board changes with the idea, not the sentence.
+- **Context chip** (`chip()`): small white pill with a sky dot, the topic in 2–4 words. Amber dot and border for a warning.
+- **Label** (`label()`): 2–4 lowercase words with one sky word, on the line as it's said.
+- **Photo tile** (`photo_tile()`): rounded real photo with a white label bottom-left and an optional small tag. Up to three in a row; joined to a centre tile with sky lines for "works with".
+- **Logo grid** (`tile_grid()`): 3×3 or 3×2 real app logos, landing 0.1 s apart. Samples use letter marks.
+- **Hub** (`hub()`): one centre logo, 6–8 sector icons round it; spokes and icons light sky as each is named.
+- **Rank bars** (`stat_bars()`): two or three bars, the subject's bar in sky with its rank number, a flag or name chip on each.
+- **Map** (not in the kit; build it as an SVG in HyperFrames): the country in ink on light boards or white on dark, logos pinning in one by one.
+- **Checklist card** (`checklist()`): a white document card with a serif title and 3–4 checkboxes ticking as each item is said.
+- **Verdict** (`verdict()`): a sky "yes" bar with a tick, a plus, a dark "but" bar with an amber line that fills. This is the close.
+- Harnoor's standing rules apply: about 6 words per board besides numbers and names, real sources only, credit real photos of public figures (official or news sources), never private people's faces, logos stay blurred until he names them, and fact-check every claim before building.
+
+## Motion and cuts
+
+- **Hard cut to each board**, then the elements enter with `land()`: blur 14 → 0 px, scale 0.92 → 1, opacity 0 → 1, ease-out cubic over **9 frames**. One thing moves at a time; grids stagger 3 frames per tile.
+- **Into a split**, a 4–6 frame cross-dissolve (the reference's triple detections). Everywhere else hard cuts.
+- **Inside a board**, change by adding: a spoke lights, a pin lands, a box ticks, a bar fills (0.4–0.6 s). Hold each finished board at least **1.5 s** after the last element lands.
+- The light board drifts 2% over a shot; nothing else drifts. No punch-ins on the face.
+- **Pace:** a new board about every 3 s, something new inside it about every second. The face never comes back for more than about 6 s in a row.
+
+## Sound
+
+**Measured on Dec 7, 2026 from the full mix only** (no stem split, nobody listened).
+
+| Thing | Number |
+|---|---|
+| Mix | −14.2 LUFS, loudness range 3.9 LU |
+| Voice | 173 wpm, sentence pauses of 0.3–0.7 s left in |
+| Between sentences | Pauses read **−24 to −38 dBFS** RMS against about −16 to −18 dBFS for speech, and the first 0.2 s before speech reads −44 dBFS: points to **a quiet bed, roughly 15–20 dB under the voice** (*judged*). |
+| Transitions | A −13 dBFS read at 19.0 s, on a board change with no word peak: likely a soft whoosh on some board changes (*judged*). |
+| End | The end card is digital silence (−180 dBFS): the bed stops with the last word. |
+
+How to mix this style:
+
+- **Voice:** −14 LUFS, range ≤3 LU, high-pass 80–100 Hz, levelled before the music goes in. Trim pauses over 0.3 s inside sentences; keep up to 0.4 s at the board changes so each board has a beat to land.
+- **Music:** one bed, 18 LU under the voice (22 LU for sponsored posts, Epidemic Sound). Picks from `~/Music/Ocular_Sounds/_Harnoor beds/`: a calm mid-tempo bed ("Proof Stack explainer - steady mid - 90bpm D major" first). Line a bar up with the cut to the first board. End it with a reverb tail on the verdict (README, **Ending background music**), never a hard cut.
+- **SFX (4 sounds, from `~/Music/Ocular_Sounds/`, search each pack's `Metadata Import.csv`):**
+  - **Soft whoosh** on a change of board type (light to dark, board to split): the Shift or Swell "air" whooshes, short.
+  - **Glass tick** for a tile, pin or spoke landing: Utility touchscreen singles at −28 dB, at most one per group (on the first tile, not each).
+  - **Check** for each checklist tick: a Utility click.
+  - **Low swell** under the verdict bar filling: Swell, 1 s.
+- **Cap:** 8 sounds a minute. None on face cuts, label changes or the hook.
+- **Final mix:** −14 LUFS / −1 dBTP.
+
+## Premium polish
+
+Applies [What makes it premium](../../../README.md#what-makes-it-premium):
+
+- **Show the real thing inside the drawing:** real logos, real photos, the real document's title. Drawn boards are frames for them; ideas with no real screen get a drawn icon.
+- **One accent:** sky, on one thing per board (the accent word, the lit spoke, the subject's bar). Amber only for a warning.
+- **Three type sizes** (84 / 72 / 32) and one grotesque plus one serif.
+- **Entrances settle within 9 frames**, one at a time; anything to be read holds 1.5 s.
+- **Three backgrounds, three jobs:** mist for "what", dark for "how" and "careful", dimmed photo for "where" and "how many". Don't add a fourth.
+- **Grade:** the face only, on the Look Grade adjustment layer on lane 1 (the warm & witty LUT is fine). Boards and photo boards sit above it and aren't graded.
+- **End frame worth a screenshot:** the verdict split, both bars up, the face below. Harnoor's own end card (if any) after it, under 2 s.
+
+## FCPXML lanes (layer everything)
+
+Every overlay is its own connected clip on its own named lane so Harnoor can disable, re-time or edit any one in Final Cut:
+
+1. Lane 1: **Look Grade** (adjustment layer with the Custom LUT).
+2. **Title**: the hook card as an alpha `.mov`.
+3. **Boards**: each board as its own clip (full frame, covers the camera), named by beat ("B03 partners hub"). Boards that build are one clip each, not split per element.
+4. **Split tops**: the top-half visual as an alpha `.mov` over the camera; the camera itself gets `adjust-transform` (scale 0.925, moved down so the head sits in the lower half), changed only at cuts.
+5. **Photos and logos** that Harnoor may swap get their own lane under the board's drawn layer where practical.
+6. **Music** and **SFX** on their own audio lanes. Snap every offset and start to the 1/30 s grid, no "/" in names, validate against FCP's DTD.
+
+The preview MP4 is the only full composite. Deliver FCPXML, LUT, SRT, preview, and graphics to `~/Movies/FCP/<name>-graphics/`.
+
+## What changed from the reference
+
+A creator's style gives the structure only. In Harnoor's builds:
+
+- **Never copy the creator's lines**, hook, examples, end card, logo or exact boards. Write the labels from Harnoor's own script, and add at least two beats of his own (his take, his builds, a fresh example).
+- **Hook card:** warm white card with ink Instrument Serif and a sky underline, above his head, instead of a white serif in a black box over the hair.
+- **Palette:** warm mist instead of cool grey, his sky blue instead of royal blue, his ink `#221E1C`.
+- **Splits:** his fitted 0.925 split with blurred side strips instead of the reference's full-bleed crop on the face.
+- **Sound:** his Ocular palette and a bed that ends on a reverb tail.
+- **End:** his own close (verdict frame, then his CTA if the reel has one) instead of a school logo card.
+- List what changed in each build's `project.md`.
+
+## Build notes
+
+- Kit functions draw on a 1080×1920 PIL frame; a build loops frames and pipes them to ffmpeg, or the same boards are rebuilt in HyperFrames for maps and anything with many moving pins. `kit/sample.py` renders the six stills in `styles/samples/visual-using/`, the gallery screenshot and the storyboard from Harnoor's IMG_0082 camera original with placeholder tiles and a sample script.
+- Run it with a Python that has Pillow (e.g. `~/Developer/video-use/.venv/bin/python sample.py <repo> <frames_dir> <out_dir>`).
+
+## Not measured or verified
+
+- **Nobody listened, and there was no stem split.** The bed and the whoosh come from gap levels only.
+- **The fonts** are matched by look.
+- **Layout shares, label positions and element timing** are read from 1 fps and 10 fps sheets, not tracked.
+- **The accent and board colours** of the reference are approximate (JPEG frames).
+- This is one reel, so some of it may be specific to that video rather than the creator's usual style.

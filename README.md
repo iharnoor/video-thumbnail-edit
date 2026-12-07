@@ -52,6 +52,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | <a href="styles/storyboards/dark-cinematic.jpg"><img src="styles/storyboards/dark-cinematic.jpg" alt="Dark cinematic storyboard" width="150"></a> | **[Dark cinematic](.claude/skills/dark-cinematic-style/SKILL.md)**<br>Frosted black glass cards, white Helvetica with one amber accent, light sweeps. | dark, cinematic, moody |
 | <a href="styles/storyboards/graph-paper.jpg"><img src="styles/storyboards/graph-paper.jpg" alt="Graph Paper storyboard" width="150"></a> | **[Graph Paper](.claude/skills/graph-paper-style/SKILL.md)**<br>Pale graph paper, camera card low, drawn explainer above, one brick-red accent. | Graph Paper, "the grid explainer reel" |
 | <a href="styles/storyboards/mariah-paper.jpg"><img src="styles/storyboards/mariah-paper.jpg" alt="Mariah Paper storyboard" width="150"></a> | **[Mariah Paper](.claude/skills/mariah-paper-style/SKILL.md)**<br>Full-frame face, proof cards over it, cream and red paper boards, red marker bar. | Mariah Paper, "the crumpled paper reel" |
+| <a href="styles/storyboards/visual-using.jpg"><img src="styles/storyboards/visual-using.jpg" alt="Visual Using storyboard" width="150"></a> | **[Visual Using](.claude/skills/visual-using-style/SKILL.md)**<br>Serif hook card, then mostly full-screen boards: labels with one sky word over tiles, hubs, maps, checklists; 50/50 split close. | Visual Using, "the visual-first explainer" |
 | <a href="styles/storyboards/toybox.jpg"><img src="styles/storyboards/toybox.jpg" alt="Toybox storyboard" width="150"></a> | **[Toybox](.claude/skills/toybox-style/SKILL.md)**<br>50/50 split, Gaegu captions, cobalt-blue paper beats, bubble-letter word art. | Toybox, "the cartoon style" |
 
 ### Vlog and playful
@@ -105,8 +106,8 @@ Every named style, with a frame from its reference build. Click a name for its s
 | <img src="styles/screenshots/warm-witty.jpg" alt="Warm & witty" width="180"> | <img src="styles/screenshots/editorial.jpg" alt="Editorial" width="180"> | <img src="styles/screenshots/dark-cinematic.jpg" alt="Dark cinematic" width="180"> | <img src="styles/screenshots/proof-stack.jpg" alt="Proof Stack" width="180"> |
 | **[Split Stage](#alternative-style-split-stage-nick-saraev-style-my-favourite)** (my favourite) | **[Kallaway crop](#kallaway-crop-pop-out-head)** (Split Stage framing) | **[Dark Stage](#alternative-style-dark-stage)** | **[Minimal Proof](#alternative-style-minimal-proof)** |
 | <img src="styles/screenshots/split-stage.jpg" alt="Split Stage" width="180"> | <img src="styles/screenshots/kallaway-crop.jpg" alt="Kallaway crop" width="180"> | <img src="styles/screenshots/dark-stage.jpg" alt="Dark Stage" width="180"> | <img src="styles/screenshots/minimal-proof.jpg" alt="Minimal Proof" width="180"> |
-| **[RPN](#alternative-style-rpn)** | **[Graph Paper](#alternative-style-graph-paper-from-a-reference-reel)** **[Mariah Paper](#alternative-style-mariah-paper-from-a-reference-reel)** | **[Toybox](#alternative-style-toybox-the-cartoon-style)** (cartoonish) |
-| <img src="styles/screenshots/rpn.jpg" alt="RPN" width="180"> | <img src="styles/screenshots/graph-paper.jpg" alt="Graph Paper" width="180"> <img src="styles/screenshots/mariah-paper.jpg" alt="Mariah Paper" width="180"> | <img src="styles/screenshots/toybox.jpg" alt="Toybox" width="180"> |
+| **[RPN](#alternative-style-rpn)** | **[Graph Paper](#alternative-style-graph-paper-from-a-reference-reel)** **[Mariah Paper](#alternative-style-mariah-paper-from-a-reference-reel)** | **[Toybox](#alternative-style-toybox-the-cartoon-style)** (cartoonish) | **[Visual Using](#alternative-style-visual-using-from-a-reference-reel)** |
+| <img src="styles/screenshots/rpn.jpg" alt="RPN" width="180"> | <img src="styles/screenshots/graph-paper.jpg" alt="Graph Paper" width="180"> <img src="styles/screenshots/mariah-paper.jpg" alt="Mariah Paper" width="180"> | <img src="styles/screenshots/toybox.jpg" alt="Toybox" width="180"> | <img src="styles/screenshots/visual-using.jpg" alt="Visual Using" width="180"> |
 | **[Sky Blue Split](#alternative-style-sky-blue-split)** | **[Golden Vlog](#golden-vlog-fav-for-vlogs-and-playful)** (fav for vlogs) | **[Huashu Art Motion](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) | **[anidoodle](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) |
 | <img src="styles/screenshots/sky-blue-split.jpg" alt="Sky Blue Split" width="180"> | <img src="styles/screenshots/golden-vlog.jpg" alt="Golden Vlog" width="180"> | <img src="styles/screenshots/huashu-art-motion-9x16.jpg" alt="Huashu Art Motion: Van Gogh scene at 9:16" width="180"> | <img src="styles/screenshots/anidoodle.jpg" alt="anidoodle: 32-style contact sheet" width="180"> |
 
@@ -362,6 +363,22 @@ A fast talking-head tip where the real screen backs every claim. Learned from a 
 - **Premium polish:** three layouts with one job each, real screenshots only (one drawn diagram), red as the single accent, cards hold at least 1.5 s. See [What makes it premium](#what-makes-it-premium).
 
 Full spec and kit: [.claude/skills/mariah-paper-style/SKILL.md](.claude/skills/mariah-paper-style/SKILL.md). Sample stills: [styles/samples/mariah-paper/](styles/samples/mariah-paper/).
+
+## Alternative style: Visual Using (from a reference reel)
+
+<img src="styles/screenshots/visual-using.jpg" alt="Visual Using: a light board on top, my face under the seam" width="270">
+
+A visual-first news explainer where the boards do the talking. Learned from a reference reel on Dec 7, 2026 (a creator's AI-news reel): structure only, none of their footage, lines or branding. "Visual Using" is the name as I dictated it. Use it when I ask for Visual Using or "the visual-first explainer". It suits news and "why X is doing Y" reels with many named things.
+
+- **Layout:** the face opens (about 11% of the reel), then full-screen boards take about 69%: a warm mist board, a dark ink board or a dimmed real photo. A 50/50 split (visual on top, my face below the seam, fitted at 0.925) covers about 17%, for questions and the close.
+- **Hook:** a 4–5 word question in Instrument Serif on a warm white card above my head, with a short sky underline.
+- **No running captions:** each board carries a 2–4 word lowercase SF Pro label with one sky word, plus a small context chip.
+- **Devices:** glassy photo tiles joined to a centre logo, logo grids landing 0.1 s apart, a hub whose spokes light up, rank bars, a map with logos pinning in, a checklist card that ticks, and verdict bars (a sky "yes" plus an amber "but") as the end frame.
+- **Motion:** hard cut to each board, then each element blurs and scales in over 9 frames, one at a time; a short dissolve into splits. About 22 shots in 84.5 s (median about 3 s), something new every second.
+- **Sound (measured Dec 7, 2026, from the mix):** −14.2 LUFS, 173 wpm with sentence pauses left in, a quiet bed about 15–20 dB under the voice, a soft whoosh on board changes. My palette: Ocular whoosh, glass tick, check and swell, 8 a minute at most.
+- **Premium polish:** real logos and photos inside the drawn boards, sky on one thing per board, three type sizes, every board holds 1.5 s. See [What makes it premium](#what-makes-it-premium).
+
+Full spec and kit: [.claude/skills/visual-using-style/SKILL.md](.claude/skills/visual-using-style/SKILL.md). Sample stills: [styles/samples/visual-using/](styles/samples/visual-using/).
 
 ## Alternative style: Toybox (the cartoon style)
 
