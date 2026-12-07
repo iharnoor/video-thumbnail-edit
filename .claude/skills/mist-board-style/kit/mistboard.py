@@ -1,4 +1,4 @@
-"""Visual Using kit (see ../SKILL.md). Learned from a reference reel, Dec 2026.
+"""Mist Board kit (see ../SKILL.md). Learned from a reference reel, Dec 2026.
 A visual-first explainer: the face opens with a serif hook card, then about 70% of the reel is
 full-screen motion boards (a soft frosted light board or a dark ink board) where 2-4 word labels
 sit over tiles, logo grids, maps, stats and checklists that build on the words. The face comes

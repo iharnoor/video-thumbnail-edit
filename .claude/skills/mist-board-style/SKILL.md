@@ -1,17 +1,17 @@
 ---
-name: visual-using-style
-description: Harnoor's "Visual Using" short-form style, learned from a reference reel (Dec 7, 2026). A visual-first news explainer. The face opens with a 4–5 word serif hook card above the head. Then about 70% of the reel is full-screen motion boards: a warm frosted "mist" board, a dark ink board or a dimmed real photo, where a 2–4 word lowercase label with one sky-blue word sits over glassy photo tiles, logo grids, a hub diagram, a map with pins, rank bars, a checklist card or verdict bars that build on the words. The face comes back full frame for opinions and as a 50/50 split (visual on top) for questions and the close. There are no running captions: the words live inside the visuals. Use only when Harnoor asks for Visual Using, "the visual using style" or "the visual-first explainer" by name (warm & witty stays the default).
+name: mist-board-style
+description: Harnoor's "Mist Board" short-form style, learned from a reference reel (Dec 7, 2026). A visual-first news explainer. The face opens with a 4–5 word serif hook card above the head. Then about 70% of the reel is full-screen motion boards: a warm frosted "mist" board, a dark ink board or a dimmed real photo, where a 2–4 word lowercase label with one sky-blue word sits over glassy photo tiles, logo grids, a hub diagram, a map with pins, rank bars, a checklist card or verdict bars that build on the words. The face comes back full frame for opinions and as a 50/50 split (visual on top) for questions and the close. There are no running captions: the words live inside the visuals. Use only when Harnoor asks for Mist Board, "the mist board style", Visual Using (its first name) or "the visual-first explainer" by name (warm & witty stays the default).
 ---
 
-# Visual Using (from a reference reel)
+# Mist Board (from a reference reel)
 
-Learned from one Instagram reel Harnoor linked on Dec 7, 2026: an 84.5 s news explainer about an AI lab opening an office in a new country. It is a creator's reel with a school end card, not Harnoor's. **"Visual Using" is the name as dictated. It may be a dictation slip (for example "visual explainer" or "visuals-heavy"), so rename the skill if Harnoor says so.** The download and transcript stay in `videos/visual-using-reference/` and are never committed. This skill takes the structure only: none of the creator's footage, face, lines, frames or branding.
+Learned from one Instagram reel Harnoor linked on Dec 7, 2026: an 84.5 s news explainer about an AI lab opening an office in a new country. It is a creator's reel with a school end card, not Harnoor's. First called "Visual Using" (as dictated); Harnoor picked the name Mist Board on Dec 8, 2026, after its warm frosted default board. The download and transcript stay in `videos/visual-using-reference/` and are never committed. This skill takes the structure only: none of the creator's footage, face, lines, frames or branding.
 
 Warm & witty stays the default, so use this only when Harnoor asks for it by name.
 
 **Core idea:** a talking-head reel where the visuals do the talking. After the hook, the face is the exception. Every phrase gets its own small animated board, and each board carries the words itself: a short label with one accent word, plus the thing being named (a photo tile, the logos, the map, the number). Best for news, "why X is doing Y" and explainers with many named things (companies, places, rules, numbers). Not for demos, tutorials or anything that needs a screen recording.
 
-Screenshot: [styles/screenshots/visual-using.jpg](../../../styles/screenshots/visual-using.jpg). Storyboard: [styles/storyboards/visual-using.jpg](../../../styles/storyboards/visual-using.jpg). Sample stills on Harnoor's footage: [styles/samples/visual-using/](../../../styles/samples/visual-using/).
+Screenshot: [styles/screenshots/mist-board.jpg](../../../styles/screenshots/mist-board.jpg). Storyboard: [styles/storyboards/mist-board.jpg](../../../styles/storyboards/mist-board.jpg). Sample stills on Harnoor's footage: [styles/samples/mist-board/](../../../styles/samples/mist-board/).
 
 ## What the reference measured
 
@@ -78,7 +78,7 @@ Three sizes per reel: 84 (hook), 72 (labels), 32 (chips). Proper nouns keep capi
 - **No running captions.** This is the one style in the repo without them, because every board carries its own label. Still deliver an SRT for accessibility and platform captions.
 - If Harnoor asks for captions on the face beats, use the warm & witty caption (lowercase Poppins ExtraBold, sky pill key word) above the head on full-face shots only, never on boards.
 
-## Graphics (kit: `kit/visualusing.py`)
+## Graphics (kit: `kit/mistboard.py`)
 
 Drawn boards that hold **real things**: the real logos, real photos of the named places or people (credited), the real document. The drawn parts are the frame around them: tiles, lines, bars, ticks.
 
@@ -166,7 +166,7 @@ A creator's style gives the structure only. In Harnoor's builds:
 
 ## Build notes
 
-- Kit functions draw on a 1080×1920 PIL frame; a build loops frames and pipes them to ffmpeg, or the same boards are rebuilt in HyperFrames for maps and anything with many moving pins. `kit/sample.py` renders the six stills in `styles/samples/visual-using/`, the gallery screenshot and the storyboard from Harnoor's IMG_0082 camera original with placeholder tiles and a sample script.
+- Kit functions draw on a 1080×1920 PIL frame; a build loops frames and pipes them to ffmpeg, or the same boards are rebuilt in HyperFrames for maps and anything with many moving pins. `kit/sample.py` renders the six stills in `styles/samples/mist-board/`, the gallery screenshot and the storyboard from Harnoor's IMG_0082 camera original with placeholder tiles and a sample script.
 - Run it with a Python that has Pillow (e.g. `~/Developer/video-use/.venv/bin/python sample.py <repo> <frames_dir> <out_dir>`).
 
 ## Not measured or verified
