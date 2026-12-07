@@ -14,7 +14,13 @@ Start from the closest of these scripts. Don't redesign.
 ## Layout (1080×1920, 30 fps)
 
 - **Hard 50/50 split from frame 0.** The top half (0–960) holds a real visual. The bottom half (960–1920) holds his face, centred horizontally.
-- **Head close to the seam.** Crop the camera so the top of his hair sits about 40–80 px under the seam, not 250+ px down. Harnoor asked for "less space between the head and above" (Nov 21). On an iPhone 9:16 take that's a source crop starting around row 600–650.
+- **His split crop (measured from his FCP pass on the CMU reel, Dec 8, 2026; this replaces the older framing rules).** On every split shot the camera piece gets one fixed transform: `adjust-transform scale="1.00756 1.00756" position="0.159 -28.248"`. It's one value for the whole reel, not tracked per shot.
+  - The camera fills the full width, so there are no blurred side strips.
+  - It sits about 542 px lower (28.248 × 19.2), so the seam trims the top of his hair.
+  - His eyes land about 45% down the lower half (y ≈ 1390–1430), with his chin near the bottom edge.
+  - He nudged only one shot, and only slightly (scale 1.031, position 0.864 −27.973). Start from the fixed value and change a shot only when a still shows his head cut off.
+  - The top visuals stay at position (0, 25). Full-face and CTA pieces get no transform.
+  - This replaces the Nov 21 "hair 40–80 px under the seam" crop, the face-tracked 0.775 scale with blurred strips, and CLAUDE.md's old 0.925 "don't crop in" value on Sky Blue Split.
 - **Captions on the seam** (centre y 960): lowercase Poppins ExtraBold, 74 px, white with a 7 px black stroke and a soft shadow, 1–3 words (16 characters at most). They pop from 86% to 100% over 0.12 s. There's no text on his face, ever.
 - **Switch to full face a few times.** Two or three short punchy lines go full frame, for example "here are the results", "but there is a silver lining" or "so agents do help". Put the caption in the top band (y ≈ 300) above his head. Harnoor: "switch full screen back and forth, very few times". More than three starts to look like a different style.
 - **Opening title by 2 s:** 4–5 words of the hook in the caption type, at the bottom of the top half just above the seam caption, gone when the burst cuts in (move the burst a little later if the title needs the first 2 s). It goes on its own "Title" lane.
@@ -60,7 +66,7 @@ Shared rules and the measurements behind them: [What makes it premium](../../../
 ## FCPXML pattern (verified against the 1.14 DTD)
 
 - **Spine:** the camera pieces from the original MOV (an iPhone portrait MOV is declared as 1080×1920; FCP applies its rotation tag).
-  - On split pieces, move the camera down by `960 − crop_row` px: `adjust-transform position="0 -(960-crop_row)/19.2"`.
+  - On split pieces, use his fixed transform: `adjust-transform scale="1.00756 1.00756" position="0.159 -28.248"` (see Layout). FCP position units are frame height / 100, so 1 unit = 19.2 px on 1920.
   - Full-face and CTA pieces get no transform.
   - Full-face beats must start and end on piece boundaries, so force cuts there.
 - **Lane 1:** the top-half visuals and the burst as ProRes 4444 alpha runs, opaque over the top half on split shots, so no crop is needed.
