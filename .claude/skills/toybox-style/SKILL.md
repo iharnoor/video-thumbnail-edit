@@ -1,13 +1,13 @@
 ---
 name: toybox-style
-description: Harnoor's "Toybox" short-form style, the cartoonish one, learned from two Instagram "someone just built a free course" reels (Nov 20, 2026). A hard 50/50 split, with the product's real screen on top and his face (camera or avatar) below. Captions are lowercase handwritten Gaegu Bold on the seam. Feature beats cut to a full-screen cobalt-blue paper stage, where phone-width screenshot cards pop in with a blur that clears, three cards stack, and multicolour bubble-letter word art titles the hook. It ends on a white "comment KEYWORD" pill. Use it when Harnoor asks for Toybox, "the cartoon style", "the cartoonish style" or "the blue paper style" by name (warm & witty stays the default; a vlog or "playful reel" without the name goes to golden-vlog-style).
+description: Harnoor's "Toybox" short-form style, the cartoonish one, learned from two Instagram "someone just built a free course" reels (Nov 20, 2026). A hard 50/50 split, with the product's real screen on top and his face (camera or avatar) below. Captions are lowercase handwritten Gaegu Bold on the seam. Feature beats cut to a full-screen cobalt-blue paper stage, where phone-width screenshot cards pop in with a blur that clears, three cards stack, and multicolour bubble-letter word art titles the hook. It ends on a white "comment KEYWORD" pill. Use it when Harnoor asks for Toybox, "the cartoon style", "the cartoonish style" or "the blue paper style" (no default style: also pick it when it fits the video best).
 ---
 
 # Toybox (the cartoon style)
 
 Learned on Nov 20, 2026 from two Instagram reels about the same free interactive course. The first used blue paper, phone cards, handwritten captions and bubble-letter titles. The second used a hard split, with the site on top, the face below and captions on the seam. Harnoor called the result "a cartoonish style" and asked for it as a named style. The name "Toybox" is ours. We take the techniques only: none of either creator's footage, lines or branding.
 
-Warm & witty stays the default, so use this only when Harnoor asks for it by name.
+No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see CLAUDE.md, **Picking a style**).
 
 **Core idea:** a playful tool-share reel ("someone just built X, and it's free"). The real product carries most of the runtime. The face is home base on the split, and the blue paper stage is a "look at this" moment, where one feature at a time pops in like a toy. It suits free tools, courses, open-source repos and sites with good visuals.
 

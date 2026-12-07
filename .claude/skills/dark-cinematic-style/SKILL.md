@@ -1,11 +1,11 @@
 ---
 name: dark-cinematic-style
-description: Harnoor's alternative "dark cinematic" video style, with frosted black glass panels over the shot, white Helvetica type with one amber accent, slow light sweeps, blur-ins, parallax drift and a moody teal/warm film grade with vignette and grain. Use only when Harnoor asks for the dark, cinematic, moody or "premium dark" look (warm & witty stays the default). Covers type, palette, captions, cards, motion, sound, grade/LUT and deliverables.
+description: Harnoor's alternative "dark cinematic" video style, with frosted black glass panels over the shot, white Helvetica type with one amber accent, slow light sweeps, blur-ins, parallax drift and a moody teal/warm film grade with vignette and grain. Use when Harnoor asks for the dark, cinematic, moody or "premium dark" look (no default style: also pick it when it fits the video best). Covers type, palette, captions, cards, motion, sound, grade/LUT and deliverables.
 ---
 
 # Dark cinematic: Harnoor's moody premium look
 
-Warm & witty stays the default. Use this look **only when Harnoor asks** for dark, cinematic, moody or "premium dark". It was direction B of four premium tests (editorial, dark cinematic, Swiss tech, riso) on the IMG_0889 reel, Oct 2026, and Harnoor liked it enough to keep it as an option.
+No style is the default (Dec 8, 2026). Use this look when Harnoor asks for dark, cinematic, moody or "premium dark". It was direction B of four premium tests (editorial, dark cinematic, Swiss tech, riso) on the IMG_0889 reel, Oct 2026, and Harnoor liked it enough to keep it as an option.
 
 **Core idea:** the shot stays the hero. Graphics are dark frosted glass that samples the footage behind it, as if lit on a stage. There's one amber accent, slow light, and nothing bounces.
 

@@ -41,7 +41,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 
 | Storyboard | Style | Say |
 | --- | --- | --- |
-| <a href="styles/storyboards/warm-witty.jpg"><img src="styles/storyboards/warm-witty.jpg" alt="Warm & witty (default) storyboard" width="150"></a> | **[Warm & witty (default)](.claude/skills/warm-witty-style/SKILL.md)**<br>Lowercase Poppins captions above the head, sky-blue key-word pill, animated UI cards in the chest band. | (default) |
+| <a href="styles/storyboards/warm-witty.jpg"><img src="styles/storyboards/warm-witty.jpg" alt="Warm & witty storyboard" width="150"></a> | **[Warm & witty](.claude/skills/warm-witty-style/SKILL.md)**<br>Lowercase Poppins captions above the head, sky-blue key-word pill, animated UI cards in the chest band. | (default) |
 | <a href="styles/storyboards/split-stage.jpg"><img src="styles/storyboards/split-stage.jpg" alt="Split Stage, favourite storyboard" width="150"></a> | **[Split Stage, favourite](.claude/skills/split-stage-style/SKILL.md)**<br>Light stage on top with blue-outlined real pages; face low in the Kallaway card; blue Playfair italic key word. | "my fav style", Nick Saraev, Split Stage |
 | <a href="styles/storyboards/sky-blue-split.jpg"><img src="styles/storyboards/sky-blue-split.jpg" alt="Sky Blue Split storyboard" width="150"></a> | **[Sky Blue Split](.claude/skills/sky-blue-split-style/SKILL.md)**<br>Hard 50/50 split, seam captions, live-site captures with blue marker, sky-blue number pills. | Sky Blue Split, "the avatar reel look" |
 | <a href="styles/storyboards/dark-stage.jpg"><img src="styles/storyboards/dark-stage.jpg" alt="Dark Stage storyboard" width="150"></a> | **[Dark Stage](.claude/skills/dark-stage-style/SKILL.md)**<br>Split Stage's windows and stats on Proof Stack's dark floor, small white captions. | Dark Stage, "the mix", "like the Kimi reel" |
@@ -101,7 +101,7 @@ Credits: the outside-style sheets name their tool and licence on the sheet. anid
 
 Every named style, with a frame from its reference build. Click a name for its spec. All of them follow the shared checklist in [What makes it premium](#what-makes-it-premium).
 
-| [Warm & witty](#main-style-warm--witty) (default) | [Editorial](#alternative-style-editorial) | [Dark cinematic](#alternative-style-dark-cinematic) | [Proof Stack](#alternative-style-proof-stack) |
+| [Warm & witty](#main-style-warm--witty) | [Editorial](#alternative-style-editorial) | [Dark cinematic](#alternative-style-dark-cinematic) | [Proof Stack](#alternative-style-proof-stack) |
 | --- | --- | --- | --- |
 | <img src="styles/screenshots/warm-witty.jpg" alt="Warm & witty" width="180"> | <img src="styles/screenshots/editorial.jpg" alt="Editorial" width="180"> | <img src="styles/screenshots/dark-cinematic.jpg" alt="Dark cinematic" width="180"> | <img src="styles/screenshots/proof-stack.jpg" alt="Proof Stack" width="180"> |
 | **[Split Stage](#alternative-style-split-stage-nick-saraev-style-my-favourite)** (my favourite) | **[Kallaway crop](#kallaway-crop-pop-out-head)** (Split Stage framing) | **[Dark Stage](#alternative-style-dark-stage)** | **[Minimal Proof](#alternative-style-minimal-proof)** |
@@ -187,7 +187,7 @@ On Nov 9, 2026 I asked for every style to be lifted to the level of two creators
 
 <img src="styles/screenshots/warm-witty.jpg" alt="Warm & witty: Zoox reel" width="270">
 
-This is my signature style and the default for every video. It's visual, not text-heavy. I'm the builder who actually tries things.
+One of my styles. **No style is the default (Dec 8, 2026):** each video gets the style that suits it best, picked by fit unless I name one (see CLAUDE.md, *Picking a style*). It's visual, not text-heavy. I'm the builder who actually tries things.
 
 - **Animated UI cards first:** generic UI that acts out the line, such as a fare that counts up, an itinerary whose layover stretches, a calendar where the flight drags earlier, an incoming-call screen, a 2 AM lock screen, or a comment box typing the keyword.
 - **Stickers over the footage** where UI can't show the idea, in the chest band under my chin (captions sit above my head), each landing on its payoff word:
@@ -797,7 +797,7 @@ Download sources, sizes and SHA-256 hashes are recorded in [font-downloads.json]
 
 ### Motion and drawing skills
 
-Confirmed agent skills for motion graphics and code-drawn stills. Frames below are from each project's own demo assets (or its sibling's, where noted). Keep warm & witty / Split Stage as the defaults for my reels; reach for these when a piece wants a full opener, explainer film or draw-on GIF.
+Confirmed agent skills for motion graphics and code-drawn stills. Frames below are from each project's own demo assets (or its sibling's, where noted). My reels use whichever repo style fits best; reach for these when a piece wants a full opener, explainer film or draw-on GIF.
 
 - **[Bang Motion](https://github.com/bangtutorial/bang-motion)** by Bang Tutorial (MIT) — turns a coding agent into a motion designer: openers, promos, kinetic type and explainers as one continuous HTML world (not slides). Output is a single `index.html`, 16:9 or 9:16, with an optional frame-by-frame export to MP4.
 
@@ -868,7 +868,7 @@ The eight free design skills from Roberto P. Nickson's "8 free design skills" re
 | **[Oil UI](https://github.com/oil-oil/oil-ui)** | Explores several UI directions side by side. Web and app design, instructions in Chinese. | Not installed: it ships an updater that calls its own site and can update itself, so it waits for my OK |
 | **design.how** | Design systems for agents. The cheat sheet gives no install command. | Nothing to install |
 
-Repo rules still win over any of these: warm & witty is the default, real sources for claims, about 6 words per card, cards out of the face area, and the sound and polish rules in [What makes it premium](#what-makes-it-premium).
+Repo rules still win over any of these: the style is picked by fit, real sources for claims, about 6 words per card, cards out of the face area, and the sound and polish rules in [What makes it premium](#what-makes-it-premium).
 
 ### Opus 5.5 motion-design repos to clone
 

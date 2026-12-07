@@ -1,6 +1,6 @@
 ---
 name: minimal-proof-style
-description: Harnoor's "Minimal Proof" video style (from the Looki L1 v4 and Anthropic Residency reels, Nov 2026). The talking head stays the hero, with quiet lowercase Poppins captions on a soft black pill above the head and real proof that pops in under the chin. That proof is recreated browser windows around real page crops, real post screenshots and small chips, each with a yellow marker on the quoted line. Full-screen beats use a paper dot-grid board with a slow push-in. A light warm LUT, a beat-aligned music bed ~19 LU under the voice, and one sparse CC0 SFX per card. Use when Harnoor asks for Minimal Proof, "minimal captions", "the Looki style" or "the Anthropic residency style" (warm & witty stays the default).
+description: Harnoor's "Minimal Proof" video style (from the Looki L1 v4 and Anthropic Residency reels, Nov 2026). The talking head stays the hero, with quiet lowercase Poppins captions on a soft black pill above the head and real proof that pops in under the chin. That proof is recreated browser windows around real page crops, real post screenshots and small chips, each with a yellow marker on the quoted line. Full-screen beats use a paper dot-grid board with a slow push-in. A light warm LUT, a beat-aligned music bed ~19 LU under the voice, and one sparse CC0 SFX per card. Use when Harnoor asks for Minimal Proof, "minimal captions", "the Looki style" or "the Anthropic residency style" (no default style: also pick it when it fits the video best).
 ---
 
 # Minimal Proof

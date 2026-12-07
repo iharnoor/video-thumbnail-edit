@@ -1,6 +1,6 @@
 ---
 name: golden-vlog-style
-description: Harnoor's favourite style for vlogs and playful reels ("Golden Vlog", from the Neighborsgiving potluck reel v2, Nov 2026). Footage is the hero. At most 3 handmade, Instagram-native overlays (a white marker arrow or circle with 1–3 handwritten words, real-photo cutouts with a white edge, a phone-style text sticker), small uneven lowercase captions whose emphasis changes per beat, a warm golden-hour film grade with grain and halation, 3× speed-ups and J-cuts, crowd sound under the VO and sparse SFX. Use when Harnoor asks for Golden Vlog, "vlog style", a vlog, a playful reel or "the Neighborsgiving style" (warm & witty stays the default for everything else).
+description: Harnoor's favourite style for vlogs and playful reels ("Golden Vlog", from the Neighborsgiving potluck reel v2, Nov 2026). Footage is the hero. At most 3 handmade, Instagram-native overlays (a white marker arrow or circle with 1–3 handwritten words, real-photo cutouts with a white edge, a phone-style text sticker), small uneven lowercase captions whose emphasis changes per beat, a warm golden-hour film grade with grain and halation, 3× speed-ups and J-cuts, crowd sound under the VO and sparse SFX. Use when Harnoor asks for Golden Vlog, "vlog style", a vlog, a playful reel or "the Neighborsgiving style" (no default style: also pick it when it fits the video best).
 ---
 
 # Golden Vlog

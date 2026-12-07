@@ -49,7 +49,7 @@ node tools/gate.mjs   intro                                # determinism, contra
 - **Fonts:** any lettering in the drawing uses this repo's pairings (`fonts/`, README pairings) or the active style's caption font, not the engine's default hand.
 - **Safe zones (9:16):** keep anything to be read out of the face area (y 460–1060). Use the top band (y 80–430) or chest band (y 1110–1580) for stickers. A full-screen board with no face can use the whole frame, with platform UI margins.
 - **No text over the face.** A drawing may sit beside or below the head; words never cross the eyes or mouth.
-- **Captions** stay the active style's captions (warm & witty by default), above the head, on their own lane. Never bake them into the drawing.
+- **Captions** stay the active style's captions, above the head, on their own lane. Never bake them into the drawing.
 - **Layering:** each anidoodle clip is its own alpha `.mov` on a named FCPXML lane (for example "anidoodle – chalkboard"), separate from Title, captions and other graphics. Snap every offset and start to the 1/30 s grid.
 - **Pacing:** a draw-on beat is about the drawing finishing on the payoff word. Time the last mark to that word and then hold the finished still for at least 1.5 s. Entrances still settle within 10 frames, and one thing moves at a time.
 - **Sound:** the repo can compose a score and has its own SFX kit. Use them only if Harnoor asks; otherwise the active style's music bed and Ocular SFX rules apply. Never download the sound pack without his yes.

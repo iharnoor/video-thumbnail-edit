@@ -1,6 +1,6 @@
 ---
 name: witteveen-style
-description: Harnoor's "Midnight Board" long-form 16:9 style (learned Nov 2026 from Sam Witteveen's "Gemini 4 Carbon is Live" video). A faceless, narrated explainer on one near-black board with a blue glow. Real captures (pages, charts, posts, code, apps) sit on the board as rounded cards, drawn blue UI graphics explain the idea, and short yellow handwritten notes with circles, underlines and strike-throughs give the opinion. A numbered section tracker sits top left, demo footage goes full-bleed with pill labels, and the board changes with a quick push. No camera, no captions, no music. Use only when Harnoor asks for the Sam Witteveen style, "the Witteveen style" or Midnight Board by name (Screen Share stays the default long form).
+description: Harnoor's "Midnight Board" long-form 16:9 style (learned Nov 2026 from Sam Witteveen's "Gemini 4 Carbon is Live" video). A faceless, narrated explainer on one near-black board with a blue glow. Real captures (pages, charts, posts, code, apps) sit on the board as rounded cards, drawn blue UI graphics explain the idea, and short yellow handwritten notes with circles, underlines and strike-throughs give the opinion. A numbered section tracker sits top left, demo footage goes full-bleed with pill labels, and the board changes with a quick push. No camera, no captions, no music. Use when Harnoor asks for the Sam Witteveen style, "the Witteveen style" or Midnight Board, or when a faceless explainer fits the video best (no default style).
 ---
 
 # Midnight Board (long form, 16:9; Sam Witteveen reference)
@@ -11,7 +11,7 @@ description: Harnoor's "Midnight Board" long-form 16:9 style (learned Nov 2026 f
 
 **Good for:** model launches, benchmark and pricing breakdowns, "is X worth it", tool comparisons, paper or policy walkthroughs: any video where the sources carry the argument and Harnoor doesn't need to be on camera.
 
-**It is optional.** Load it only when Harnoor asks for it by name. Warm & witty stays the default for shorts and Screen Share stays the default long form.
+**It is optional.** Load it only when Harnoor asks for it by name. No style is the default; pick by fit (CLAUDE.md, **Picking a style**).
 
 Sample stills: [styles/samples/witteveen/](../../../styles/samples/witteveen/) (made with `kit/sample.py`, sample data only). Gallery frame: [styles/screenshots/long-midnight-board.jpg](../../../styles/screenshots/long-midnight-board.jpg).
 

@@ -1,11 +1,11 @@
 ---
 name: editorial-style
-description: Harnoor's alternative "editorial" video style, a magazine-page look with serif captions, paper cards, one oxblood accent, quiet eased motion and a soft film grade. Use only when Harnoor asks for the editorial / magazine look, or for "the premium look" as a whole style (warm & witty stays the default). When he only says the visuals look basic or wants premium screenshots, use premium-paper-cards on the current style instead. Covers type, palette, captions, cards, motion, sound, grade and deliverables.
+description: Harnoor's alternative "editorial" video style, a magazine-page look with serif captions, paper cards, one oxblood accent, quiet eased motion and a soft film grade. Use when Harnoor asks for the editorial / magazine look, or for "the premium look" as a whole style (no default style: also pick it when it fits the video best). When he only says the visuals look basic or wants premium screenshots, use premium-paper-cards on the current style instead. Covers type, palette, captions, cards, motion, sound, grade and deliverables.
 ---
 
 # Editorial: Harnoor's premium alternative look
 
-Warm & witty stays the default. Use this look **only when Harnoor asks** for editorial, magazine or "the premium look" as a whole style. ("Visuals look basic" means premium-paper-cards on the current style; "doesn't look like a Claude artifact" on a vlog means golden-vlog-style.) It was picked from four directions (editorial, dark cinematic, Swiss tech, riso) on the IMG_0889 reel, Oct 2026. The Tsenta reel (`videos/tsenta-reel/`, sponsored) is the second build, with label-free cards.
+No style is the default (Dec 8, 2026). Use this look when Harnoor asks for editorial, magazine or "the premium look" as a whole style. ("Visuals look basic" means premium-paper-cards on the current style; "doesn't look like a Claude artifact" on a vlog means golden-vlog-style.) It was picked from four directions (editorial, dark cinematic, Swiss tech, riso) on the IMG_0889 reel, Oct 2026. The Tsenta reel (`videos/tsenta-reel/`, sponsored) is the second build, with label-free cards.
 
 **Core idea:** a magazine page, not a sticker sheet. The type does the work: a serif headline with an italic payoff in one accent colour. Real sources appear as framed documents. Motion is slow and quiet.
 

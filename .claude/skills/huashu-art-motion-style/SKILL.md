@@ -52,7 +52,7 @@ uv run --with playwright python scripts/engine/render.py --spec my_clip.json --a
 - **Fonts:** replace the repo's Chinese fonts with this repo's pairings (`fonts/`, README pairings). Use the active style's caption font for any words inside the clip.
 - **Safe zones (9:16):** keep anything to be read out of the face area (y 460–1060). Words go in the top band (y 80–430) or the chest band (y 1110–1580). On a full-screen board with no face, the whole frame is free, with platform UI margins.
 - **No text over the face.** If a painting covers the camera, it has no words over where the eyes and mouth would be.
-- **Captions** stay the active style's captions (warm & witty by default), above the head, on their own lane. Never bake captions into the painting.
+- **Captions** stay the active style's captions, above the head, on their own lane. Never bake captions into the painting.
 - **Layering:** each Huashu clip is its own alpha `.mov` on a named FCPXML lane (for example "Huashu – era board" or "Huashu – whiteboard"), separate from Title, captions and other graphics. Snap every offset and start to the 1/30 s grid.
 - **Motion and sound:** the house premium rules still apply. Entrances settle within 10 frames, one thing moves at a time, and anything to read holds 1.5 s. The repo can synthesise music in code. Use it only if Harnoor asks; otherwise the music bed and Ocular SFX rules of the active style apply.
 - **Credit:** in `project.md`, note "Visuals made with huashu-art-motion by 花叔 (MIT)" and the recipe IDs used. List what changed from the repo's demos (subject, palette, composition), per the "never look copied" rule.

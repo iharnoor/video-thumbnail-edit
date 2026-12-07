@@ -1,6 +1,6 @@
 ---
 name: dark-stage-style
-description: Harnoor's "Dark Stage" video style, a mix of Split Stage and Proof Stack ("best of both worlds"). Split Stage's visuals (Kallaway card with the pop-out head, blue-outlined browser windows, blue marker highlights, magnifier callouts, logo cards and pill diagrams, gradient stat numbers, green glowing "comment" CTA) sit on Proof Stack's dark defocused paper floor, with Proof Stack's small white sentence-case captions and big italic serif accent words. Use when Harnoor asks for Dark Stage, "the mix", "split stage x proof stack" or "like the Kimi reel" (warm & witty stays the default).
+description: Harnoor's "Dark Stage" video style, a mix of Split Stage and Proof Stack ("best of both worlds"). Split Stage's visuals (Kallaway card with the pop-out head, blue-outlined browser windows, blue marker highlights, magnifier callouts, logo cards and pill diagrams, gradient stat numbers, green glowing "comment" CTA) sit on Proof Stack's dark defocused paper floor, with Proof Stack's small white sentence-case captions and big italic serif accent words. Use when Harnoor asks for Dark Stage, "the mix", "split stage x proof stack" or "like the Kimi reel" (no default style: also pick it when it fits the video best).
 ---
 
 # Dark Stage: Split Stage visuals on the Proof Stack floor

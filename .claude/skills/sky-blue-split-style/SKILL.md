@@ -1,6 +1,6 @@
 ---
 name: sky-blue-split-style
-description: Harnoor's "Sky Blue Split" reel style. A hard 50/50 split from frame 0 (a real visual on top, his face centred just under the seam), lowercase Poppins ExtraBold captions on the seam, sky-blue number pills, live-site captures with blue marker highlights, an 8-image public-domain match-cut burst at about 2 s, a few full-face beats, and a full-face CTA with the link shown at the end. Works for real talking-head footage and for HeyGen avatars. Use when Harnoor asks for Sky Blue Split, "the sky blue style", "the avatar reel look" or "the ESP32 look" (warm & witty stays the default).
+description: Harnoor's "Sky Blue Split" reel style. A hard 50/50 split from frame 0 (a real visual on top, his face centred just under the seam), lowercase Poppins ExtraBold captions on the seam, sky-blue number pills, live-site captures with blue marker highlights, an 8-image public-domain match-cut burst at about 2 s, a few full-face beats, and a full-face CTA with the link shown at the end. Works for real talking-head footage and for HeyGen avatars. Use when Harnoor asks for Sky Blue Split, "the sky blue style", "the avatar reel look" or "the ESP32 look" (no default style: also pick it when it fits the video best).
 ---
 
 # Sky Blue Split

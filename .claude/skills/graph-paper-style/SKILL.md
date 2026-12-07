@@ -1,13 +1,13 @@
 ---
 name: graph-paper-style
-description: Harnoor's "Graph Paper" short-form video style, learned from a reference reel (Nov 2026). One sheet of pale graph paper fills the frame; the camera is a rounded card on the lower half, a small mono-caps caption box sits just above it, and the top band holds a drawn explainer that builds on the words (title card, real photo and page cards with credits, a timeline with a big serif year, dark chip grids, outlined pills, a quote callout, a chart). One brick-red accent, one full-face break, a meme-style closer. Use when Harnoor asks for Graph Paper, "the graph paper style" or "the grid explainer reel" (warm & witty stays the default).
+description: Harnoor's "Graph Paper" short-form video style, learned from a reference reel (Nov 2026). One sheet of pale graph paper fills the frame; the camera is a rounded card on the lower half, a small mono-caps caption box sits just above it, and the top band holds a drawn explainer that builds on the words (title card, real photo and page cards with credits, a timeline with a big serif year, dark chip grids, outlined pills, a quote callout, a chart). One brick-red accent, one full-face break, a meme-style closer. Use when Harnoor asks for Graph Paper, "the graph paper style" or "the grid explainer reel" (no default style: also pick it when it fits the video best).
 ---
 
 # Graph Paper (from a reference reel)
 
 Learned from one Instagram reel Harnoor downloaded on Nov 13, 2026: a 79 s news explainer about a chip maker's software lock-in. **The creator's handle is not visible in the video, so this is credited as "a reference reel".** The file stays in Harnoor's Downloads and is never committed. This skill takes the techniques only: none of the creator's footage, face, frames or branding.
 
-Warm & witty stays the default, so use this only when Harnoor asks for Graph Paper by name.
+No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see CLAUDE.md, **Picking a style**).
 
 **Core idea:** the reel is a whiteboard explainer with a face under it. The paper never changes and the camera card never moves, so all the attention goes to one small drawing that builds piece by piece in the top band, each piece landing on the word that names it. Best for "here's the history" and "here's why this matters" reels: news with a backstory, a timeline, a mechanism, a before and after.
 

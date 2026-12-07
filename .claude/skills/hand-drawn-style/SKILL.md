@@ -5,7 +5,7 @@ description: Entry point for hand-drawn and animated-explainer looks, organised 
 
 # Hand-drawn style (choose a category)
 
-Seven hand-drawn or explainer looks, each built with an outside repo. **Never a default.** Warm & witty stays the default for shorts, Golden Vlog for vlogs and Screen Share for long form.
+Seven hand-drawn or explainer looks, each built with an outside repo. **Never a default.** Pick by fit (CLAUDE.md, **Picking a style**): Golden Vlog for vlogs and Screen Share for long form.
 
 ## How to use this skill
 
@@ -66,7 +66,7 @@ This stays as its CLAUDE.md bullet: [lemomo-ai/lemo-opuscar](https://github.com/
 - **Fonts:** any lettering uses this repo's pairings (`fonts/`, README pairings) or the active caption font, not the tool's default.
 - **Safe zones (9:16):** keep anything to be read out of the face area (y 460–1060). Put it in the top band (y 80–430) or the chest band (y 1110–1580). Full-screen boards with no face can use the whole frame, with platform UI margins. About 6 words per board besides numbers.
 - **No text over the face.** A drawing may sit beside or below the head, but words never cross the eyes or mouth.
-- **Captions** stay the active style's captions (warm & witty by default), above the head, on their own lane. Never bake them into a drawing. Long form has no captions.
+- **Captions** stay the active style's captions, above the head, on their own lane. Never bake them into a drawing. Long form has no captions.
 - **Layering:** every clip is its own alpha ProRes 4444 `.mov` on a named FCPXML lane (for example "Doodle – chalkboard" or "Manim – graph"), separate from Title, captions and other graphics. Snap offsets and starts to the 1/30 s grid.
 - **Timing:** the last mark lands on the payoff word, and the finished drawing holds 1.5 s. Entrances settle within 10 frames, and one thing moves at a time.
 - **Sound:** the tools' own scores, voices and SFX stay off unless he asks. The active style's music bed and Ocular SFX rules apply.
