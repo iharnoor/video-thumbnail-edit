@@ -663,6 +663,7 @@ For future edits, use these names when discussing or searching for sounds. Match
 - In the RPN reel only 3 of 36 cuts carried a sound, and 19 of its 23 sounds were short ticks on things he named. In Riley's 12 minutes of demos there were none.
 - Each style lists its own palette of 3–5 sounds and a cap per minute (4 for editorial and dark cinematic, 6–10 for the proof styles, 8 for warm & witty, up to 20 for RPN, hook-only for long form).
 - Glitch, Page Flip and Shine stay available but are style-specific: Glitch for the Glitch and Night Desk looks, Page Flip for paper styles, Shine at most once per video.
+- **Tonal stingers (Soft Piano pack, local only).** `~/Music/Soft Piano (Tonal Sound effects)/` has 12 key-matched soft piano one-shots, one per key. Use one under a soft title, a reveal or a stat. Match the bed's key, or its root or fifth. Level each one, since they run from −11 to −20 LUFS, and trim to 2–4 s. Mix it about where a swell sits (−10 to −12 dBFS peak). It counts toward the cap.
 
 ### Pro SFX tools for AI video editing
 
