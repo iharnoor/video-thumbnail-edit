@@ -372,7 +372,7 @@ A visual-first news explainer where the boards do the talking. Learned from a re
 
 - **Layout:** the face opens (about 11% of the reel), then full-screen boards take about 69%: a warm mist board, a dark ink board or a dimmed real photo. A 50/50 split (visual on top, my face below the seam, fitted at 0.925) covers about 17%, for questions and the close.
 - **Hook:** a 4–5 word question in Instrument Serif on a warm white card above my head, with a short sky underline.
-- **No running captions:** each board carries a 2–4 word lowercase SF Pro label with one sky word, plus a small context chip.
+- **Captions plus labels:** each board carries a 2–4 word lowercase SF Pro label with one sky word, plus a small context chip. Running 56 px lowercase captions sit in the lower band on boards, on the seam on splits and above the head on the face (added Dec 8, 2026; the reference had none).
 - **Devices:** glassy photo tiles joined to a centre logo, logo grids landing 0.1 s apart, a hub whose spokes light up, rank bars, a map with logos pinning in, a checklist card that ticks, and verdict bars (a sky "yes" plus an amber "but") as the end frame.
 - **Motion:** hard cut to each board, then each element blurs and scales in over 9 frames, one at a time; a short dissolve into splits. About 22 shots in 84.5 s (median about 3 s), something new every second.
 - **Sound (measured Dec 7, 2026, from the mix):** −14.2 LUFS, 173 wpm with sentence pauses left in, a quiet bed about 15–20 dB under the voice, a soft whoosh on board changes. My palette: Ocular whoosh, glass tick, check and swell, 8 a minute at most.

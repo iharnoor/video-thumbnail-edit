@@ -1,6 +1,6 @@
 ---
 name: mist-board-style
-description: Harnoor's "Mist Board" short-form style, learned from a reference reel (Dec 7, 2026). A visual-first news explainer. The face opens with a 4–5 word serif hook card above the head. Then about 70% of the reel is full-screen motion boards: a warm frosted "mist" board, a dark ink board or a dimmed real photo, where a 2–4 word lowercase label with one sky-blue word sits over glassy photo tiles, logo grids, a hub diagram, a map with pins, rank bars, a checklist card or verdict bars that build on the words. The face comes back full frame for opinions and as a 50/50 split (visual on top) for questions and the close. There are no running captions: the words live inside the visuals. Use when Harnoor asks for Mist Board, "the mist board style", Visual Using (its first name) or "the visual-first explainer" (no default style: also pick it when it fits the video best).
+description: Harnoor's "Mist Board" short-form style, learned from a reference reel (Dec 7, 2026). A visual-first news explainer. The face opens with a 4–5 word serif hook card above the head. Then about 70% of the reel is full-screen motion boards: a warm frosted "mist" board, a dark ink board or a dimmed real photo, where a 2–4 word lowercase label with one sky-blue word sits over glassy photo tiles, logo grids, a hub diagram, a map with pins, rank bars, a checklist card or verdict bars that build on the words. The face comes back full frame for opinions and as a 50/50 split (visual on top) for questions and the close. Running captions sit under the boards and above the head, and the labels inside the boards carry the key words. Use when Harnoor asks for Mist Board, "the mist board style", Visual Using (its first name) or "the visual-first explainer" (no default style: also pick it when it fits the video best).
 ---
 
 # Mist Board (from a reference reel)
@@ -25,7 +25,7 @@ Measured on Dec 7, 2026 with ffprobe, ffmpeg scene detection (score over 0.2), 1
 | Layout share | Full-screen boards about **69%** (58 s), 50/50 split with the face below about **17%** (14 s), full face about **11%** (9 s), end card 3% (*judged* from the 1 fps sheet) |
 | Inside a board | Something new lands about every **0.8–1.2 s**: a tile, a spoke, a pin, a tick, a bar. Tile grids stagger **3 frames (0.1 s)** per tile. |
 | Entrances | Hard cut to the board, then each element **blurs and scales in over 6–9 frames** and settles. Nothing slides. |
-| Captions | **None.** No running captions on the face; the only words on screen are the hook and the labels inside each board. |
+| Captions | **Running captions on every shot** (Harnoor, Dec 8, 2026: "remember to add captions next time"). The reference reel had none, but his builds always do. See **Captions** below. |
 | Loudness | −14.2 LUFS integrated, loudness range 3.9 LU (the whole mix) |
 
 ## Structure (84.5 s reel)
@@ -75,8 +75,16 @@ Three sizes per reel: 84 (hook), 72 (labels), 32 (chips). Proper nouns keep capi
 
 ## Captions
 
-- **No running captions.** This is the one style in the repo without them, because every board carries its own label. Still deliver an SRT for accessibility and platform captions.
-- If Harnoor asks for captions on the face beats, use the warm & witty caption (lowercase Poppins ExtraBold, sky pill key word) above the head on full-face shots only, never on boards.
+**Always add running captions** (Harnoor, Dec 8, 2026, after the first two Mist Board reels, IMG_0089 and LinkedIn data, shipped without them: "remember to add captions next time"). The reference reel's caption-free look isn't used.
+- **Type:** 1–3 words per caption, lowercase, SF Pro Semibold (Poppins SemiBold off macOS) at 56 px, with the key word in sky. That's a 4th size, an allowed exception to the three-size rule, and it sits below the 72 px labels so the board label still leads.
+- **Colour:** white with a soft shadow on the face, dark boards and photos, and ink on the light mist board.
+- **Where:**
+  - full face: above the head (y ≈ 230)
+  - splits: on the seam (y ≈ 960)
+  - boards: in the lower band (y ≈ 1500–1600), clear of the label and the visual
+- **Never** put a caption over the face.
+- **No double words:** while a board label is on screen saying the same words, drop the caption for that phrase.
+- **Lane:** captions get their own FCPXML lane named "Captions" (an alpha `.mov`), plus the SRT.
 
 ## Graphics (kit: `kit/mistboard.py`)
 
