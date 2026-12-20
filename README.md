@@ -373,6 +373,16 @@ Full spec and kit: [.claude/skills/mariah-paper-style/SKILL.md](.claude/skills/m
 
 For 9:16 product explainers, alternate a 50/50 split with full-screen actions. A glass prompt over a midnight field gives way to a bright text selection and a short closing line. The [six-frame storyboard](styles/storyboards/telepathy.jpg) shows the switches. Use the [style skill](.claude/skills/telepathy-style/SKILL.md) and [Python render kit](.claude/skills/telepathy-style/kit/README.md) to customize the copy, colors and cuts or export transparent ProRes overlays.
 
+### Rattle walkthrough
+
+The captions follow the layout. They sit on the seam when the speaker is visible below the code, then move down when the interface fills the screen. The [caption and graphics kit](.claude/skills/telepathy-style/kit/README.md#rattle-captioned-explainer) accepts your own SRT and split timings.
+
+| Select the Rust type | Introduce the contracts | Compare the conditions |
+| --- | --- | --- |
+| ![Cursor selecting i32 above the speaker](styles/screenshots/telepathy-rust.jpg) | ![Full-screen particle wave and title](styles/screenshots/telepathy-wave.jpg) | ![Requires and ensures above the speaker](styles/screenshots/telepathy-contract.jpg) |
+| **Explain the return type** | **Show verification** | **Return to the speaker** |
+| ![Return type on a white background](styles/screenshots/telepathy-return.jpg) | ![Before and after checks on a midnight field](styles/screenshots/telepathy-verify.jpg) | ![Wireframe cube above the speaker](styles/screenshots/telepathy-cube.jpg) |
+
 ## Alternative style: Mist Board (from a reference reel)
 
 <img src="styles/screenshots/mist-board.jpg" alt="Mist Board: a light board on top, my face under the seam" width="270">

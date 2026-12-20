@@ -29,3 +29,9 @@ Use a connection tone, soft tap and release chime. Limit to six accents per minu
 ## Premium polish
 
 Settle pointer moves within ten frames. Give readable text at least 1.5 seconds. Check both sides of every layout change for clipped controls, face framing and caption collisions. Verify the transparent lower slot over camera footage before export.
+
+## Captioned technical explainers
+
+Use [the Rattle kit](kit/README.md#rattle-captioned-explainer) for code walkthroughs. Open on the speaker with a small topic pill. Show a code signature above the speaker, select the relevant type, expand to a full-screen diagram, then bring the face back. Keep paired conditions visible while their focus changes. End with a single action above the speaker.
+
+At 1080 × 1920, set Helvetica Neue Medium at 69 px, shrinking long phrases to 888 px. Use a 124 px tall translucent midnight pill centered at y=920 on a split and y=1460 on a full shot. Keep technical phrases together. Move captions at the layout cut, even mid-phrase. Review the [example frames](../../../README.md#telepathy) for spacing.
