@@ -43,6 +43,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | --- | --- | --- |
 | <a href="styles/storyboards/warm-witty.jpg"><img src="styles/storyboards/warm-witty.jpg" alt="Warm & witty storyboard" width="150"></a> | **[Warm & witty](.claude/skills/warm-witty-style/SKILL.md)**<br>Lowercase Poppins captions above the head, sky-blue key-word pill, animated UI cards in the chest band. | (default) |
 | <a href="styles/storyboards/split-stage.jpg"><img src="styles/storyboards/split-stage.jpg" alt="Split Stage, favourite storyboard" width="150"></a> | **[Split Stage, favourite](.claude/skills/split-stage-style/SKILL.md)**<br>Light stage on top with blue-outlined real pages; face low in the Kallaway card; blue Playfair italic key word. | "my fav style", Nick Saraev, Split Stage |
+| <a href="styles/storyboards/telepathy.jpg"><img src="styles/storyboards/telepathy.jpg" alt="Telepathy storyboard" width="150"></a> | **[Telepathy](.claude/skills/telepathy-style/SKILL.md)**<br>Alternate half-screen controls above the speaker with full-screen gestures and text selections. | Telepathy, Telepath UI |
 | <a href="styles/storyboards/sky-blue-split.jpg"><img src="styles/storyboards/sky-blue-split.jpg" alt="Sky Blue Split storyboard" width="150"></a> | **[Sky Blue Split](.claude/skills/sky-blue-split-style/SKILL.md)**<br>Hard 50/50 split, seam captions, live-site captures with blue marker, sky-blue number pills. | Sky Blue Split, "the avatar reel look" |
 | <a href="styles/storyboards/dark-stage.jpg"><img src="styles/storyboards/dark-stage.jpg" alt="Dark Stage storyboard" width="150"></a> | **[Dark Stage](.claude/skills/dark-stage-style/SKILL.md)**<br>Split Stage's windows and stats on Proof Stack's dark floor, small white captions. | Dark Stage, "the mix", "like the Kimi reel" |
 | <a href="styles/storyboards/minimal-proof.jpg"><img src="styles/storyboards/minimal-proof.jpg" alt="Minimal Proof storyboard" width="150"></a> | **[Minimal Proof](.claude/skills/minimal-proof-style/SKILL.md)**<br>Soft black caption pill, real page crops in browser windows, paper dot-grid boards. | Minimal Proof, "minimal captions", Looki |
@@ -110,6 +111,8 @@ Every named style, with a frame from its reference build. Click a name for its s
 | <img src="styles/screenshots/rpn.jpg" alt="RPN" width="180"> | <img src="styles/screenshots/graph-paper.jpg" alt="Graph Paper" width="180"> <img src="styles/screenshots/mariah-paper.jpg" alt="Mariah Paper" width="180"> | <img src="styles/screenshots/toybox.jpg" alt="Toybox" width="180"> | <img src="styles/screenshots/mist-board.jpg" alt="Mist Board" width="180"> |
 | **[Sky Blue Split](#alternative-style-sky-blue-split)** | **[Golden Vlog](#golden-vlog-fav-for-vlogs-and-playful)** (fav for vlogs) | **[Huashu Art Motion](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) | **[anidoodle](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) |
 | <img src="styles/screenshots/sky-blue-split.jpg" alt="Sky Blue Split" width="180"> | <img src="styles/screenshots/golden-vlog.jpg" alt="Golden Vlog" width="180"> | <img src="styles/screenshots/huashu-art-motion-9x16.jpg" alt="Huashu Art Motion: Van Gogh scene at 9:16" width="180"> | <img src="styles/screenshots/anidoodle.jpg" alt="anidoodle: 32-style contact sheet" width="180"> |
+| **[Telepathy](#telepathy)** | | | |
+| <img src="styles/screenshots/telepathy.jpg" alt="Telepathy" width="180"> | | | |
 
 ### Long-form styles (16:9)
 
@@ -363,6 +366,12 @@ A fast talking-head tip where the real screen backs every claim. Learned from a 
 - **Premium polish:** three layouts with one job each, real screenshots only (one drawn diagram), red as the single accent, cards hold at least 1.5 s. See [What makes it premium](#what-makes-it-premium).
 
 Full spec and kit: [.claude/skills/mariah-paper-style/SKILL.md](.claude/skills/mariah-paper-style/SKILL.md). Sample stills: [styles/samples/mariah-paper/](styles/samples/mariah-paper/).
+
+## Telepathy
+
+<img src="styles/screenshots/telepathy.jpg" alt="Telepathy gesture meters" width="270">
+
+For 9:16 product explainers, alternate a 50/50 split with full-screen actions. A glass prompt over a midnight field gives way to a bright text selection and a short closing line. The [six-frame storyboard](styles/storyboards/telepathy.jpg) shows the switches. Use the [style skill](.claude/skills/telepathy-style/SKILL.md) and [Python render kit](.claude/skills/telepathy-style/kit/README.md) to customize the copy, colors and cuts or export transparent ProRes overlays.
 
 ## Alternative style: Mist Board (from a reference reel)
 

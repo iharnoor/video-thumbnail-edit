@@ -1,0 +1,11 @@
+{
+  "duration": 9,
+  "half_screen": [[0, 1.7], [4.28, 6.98]],
+  "connect": "Listening",
+  "prompt": "Find the beat",
+  "lines": ["Every song", "has a pulse.", "Follow it."],
+  "select_line": 1,
+  "action": "drag",
+  "end": "Feel the rhythm.",
+  "colors": ["#ff285e", "#139aff", "#ff9629", "#ce45ff", "#42ec87"]
+}
