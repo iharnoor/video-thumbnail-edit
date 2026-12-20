@@ -14,3 +14,21 @@ __pycache__/
 *.py[cod]
 .venv/
 /dist/
+
+# Finder clipboard files and macOS resource forks
+*.textClipping
+._*
+
+# Temporary browser profiles from video capture
+/videos/*/work/chrome-prof*/
+/videos/*/work/cp-gh_*/
+/videos/*/frames/chrome_*/
+
+# Extracted frame sequences and local render logs
+/videos/*/work/all/[0-9]*.jpg
+/videos/*/work/pv/[0-9]*.jpg
+/videos/*/work/**/*.log
+/videos/*/frames/[hs]/[0-9]*.jpg
+/videos/*/edit/f[ft]/f[0-9]*.jpg
+/videos/*/edit/f[ft]/f_[0-9]*.jpg
+/videos/*/edit/frames/*.MOV_[0-9]*.jpg
