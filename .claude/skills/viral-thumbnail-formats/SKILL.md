@@ -11,6 +11,10 @@ Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a 
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
+## Rising Curve · approved A/C pair
+
+For the white background, right-facing leather jacket portrait, red headline block and three icons on a curve, follow the [Rising Curve renderer and examples](../../../styles/thumbnails/rising-curve/README.md). A tests urgency and C tests a beginner outcome. Keep the artwork fixed for headline tests.
+
 ## His face, every thumbnail
 
 Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [styles/thumbnails/harnoor-examples/](../../../styles/thumbnails/harnoor-examples/): his face large on one side, the object or the screen on the other, one short line.

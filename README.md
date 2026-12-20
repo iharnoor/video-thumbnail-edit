@@ -90,10 +90,11 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 
 ### Thumbnails (YouTube, 16:9)
 
-Not a reel style. The stills are third-party references from Sam Gaudet's reel, each exactly 1280×720.
+The Rising Curve pair uses Harnoor’s own portrait. The viral formats collection includes third-party layout references from Sam Gaudet’s reel.
 
 | Reference | Skill | Say |
 | --- | --- | --- |
+| <a href="styles/thumbnails/rising-curve/README.md"><img src="styles/thumbnails/rising-curve/A.jpg" alt="Rising Curve A" width="150"></a> | **[Rising Curve](styles/thumbnails/rising-curve/README.md)**<br>Approved A/C examples and Python renderer. Test urgency against a clear outcome. | rising curve, right-facing A/C, Don’t Waste Your Time |
 | <a href="styles/thumbnails/viral-formats/contact-sheet.jpg"><img src="styles/thumbnails/viral-formats/01-minimal.jpg" alt="Minimal thumbnail reference, 16:9" width="150"></a> | **[Viral thumbnail formats](.claude/skills/viral-thumbnail-formats/SKILL.md)**<br>Ten layouts plus Combine Them. 1280×720. His face on every thumbnail, from [harnoor-faces](styles/thumbnails/harnoor-faces/). Gaudet stills are layout only. | viral thumbnail, thumbnail style sheet, Minimal, Levels, Mystery Object |
 
 Credits: the outside-style sheets name their tool and licence on the sheet. anidoodle is Apache-2.0 (© 2026 Alex Greenshpun), huashu-art-motion is MIT, and the lemo-opuscar demo stills are CC BY 4.0 (Lemo-Opuscar by Lemomo (LemoLab)). The claude-animated-shorts panels are hand-drawn mocks; none of its reference frames are used.
