@@ -118,7 +118,12 @@ Every named style, with a frame from its reference build. Click a name for its s
 
 Every long-form look I've used, with a frame from its build. All long form follows the same rules: **no captions**, loose cuts close to the raw take (keep my lines and add a small context note instead of cutting a claim), and screen recording + corner cam where there's a screen. Click a name for its spec.
 
-| [Screen Share](#long-form-screen-share-default) (default) | [Light Stage](#long-form-light-stage) | [Paper Podcast](#long-form-paper-podcast) | [Night Desk-Typecraft](#long-form-night-desk-typecraft) (new) |
+| [Studio](docs/studio-walkthrough.md) · My favorite long-form style |
+| --- |
+| [![Studio chapter reveal](styles/screenshots/long-studio.jpg)](docs/studio-walkthrough.md) |
+| Keep the full opening, walk through the real app and reveal one illustrated card at a time. |
+
+| [Screen Share](#long-form-screen-share-default) | [Light Stage](#long-form-light-stage) | [Paper Podcast](#long-form-paper-podcast) | [Night Desk-Typecraft](#long-form-night-desk-typecraft) (new) |
 | --- | --- | --- | --- |
 | <img src="styles/screenshots/long-screen-share.jpg" alt="Screen Share" width="220"> | <img src="styles/screenshots/long-light-stage.jpg" alt="Light Stage" width="220"> | <img src="styles/screenshots/long-paper-podcast.jpg" alt="Paper Podcast" width="220"> | <img src="styles/screenshots/long-night-desk.jpg" alt="Night Desk-Typecraft" width="220"> |
 | **[Paper Explainer](#long-form-paper-explainer)** | **[Riley](#long-form-riley)** (new) | **[Midnight Board](#long-form-midnight-board-sam-witteveen-reference)** (new) |  |
@@ -475,13 +480,15 @@ Two code-drawn style repos from other people, added Nov 25, 2026. Like [lemo-opu
 
 Frames: the Huashu still is its Van Gogh scene (`09_postimp`), rendered at 1080×1920 with the repo's own `render.py`. The anidoodle sheet is the repo's own `assets/styles.jpg`, scaled down (© 2026 Alex Greenshpun, Apache-2.0).
 
-## Long form: Screen Share (default)
+<a id="long-form-screen-share-default"></a>
+
+## Long form: Screen Share (classic)
 
 <img src="styles/screenshots/long-screen-share.jpg" alt="Screen Share: We need to talk" width="480">
 
 My real screen recording (or the pages rebuilt in Playwright when the recording is off) fills the frame, with my graded camera as a rounded corner cam at the bottom right. Full-face beats for opinions and stories.
 
-- **Use it when:** the video walks through sites, data, articles or tools on screen. This is the default long form.
+- **Use it when:** the video walks through sites, data, articles or tools on screen. For a walkthrough, start with [Studio](docs/studio-walkthrough.md).
 - **Built in:** `videos/h1b-lca/` (first build: rebuilt sites on a paper board, 288×360 corner cam), `videos/we-need-to-talk/` (frame above: synced screen recording, 300×375 corner cam, hand-drawn chapter boards) `videos/fear-future-cs/` (ultrawide screen recording) and `videos/free-claude-code-longform/` (Nov 26, 2026: MacBook recording punched in with FCP transforms, Vision-centred alpha corner cam, HyperFrames data scenes; Harnoor's own FCP changes are in its `project.md`).
 - **Recipe:** sync the screen by audio cross-correlation (`camera = screen + offset`), with the screen recording on its own lane and the corner cam as its own alpha clip on the lane above it (never baked into the screen clip). Use punch-ins on the screen for the line being read, a light highlight box on the numbers and the grade on the lane-1 adjustment layer. When the real source stays on the timeline, punch the screen in with `adjust-transform` alone (scale = (1920 / crop width) ÷ (1080 / screen height), position in 1/100 of the frame height) so the browser's tab and chat sidebar, desktop widgets and menu bar fall outside the frame, and put the corner cam on its own lane as 300×375 ProRes 4444 alpha clips, over data scenes too. Harnoor kept every crop and corner cam as built on free-claude-code (scale 0.3472, position 71.30 −28.94); on Software Factories (Nov 30, 2026) he made it about 1.25× bigger and raised it: scale ≈0.41–0.46, position ≈(70.5–75, −2 to −13), the new default.
 - **Sound:** voice at −14 LUFS with a range of 5 LU or less. A calm 85–100 BPM Epidemic bed (`~/Music/documentary es/`) in the hook and the last 15 s only, 22–26 LU under my voice, out 1–2 s before the first screen section. **No music and no SFX under screen sections** (measured on Riley). Up to three sounds in the hook (a soft whoosh into the first screen, a tick on a highlight box, a page flip on a chapter board), peaking at −16 dBFS. System and app audio from the recording stays in when it shows the thing working. Final mix −14 LUFS / −1.5 dBTP. On free-claude-code a bed at 15 LU under in the hook survived his pass, but he pulled the outro bed about 24 dB lower: keep the outro at 22–26 LU under or quieter.
@@ -575,7 +582,7 @@ Learned in Nov 2026 from Sam Witteveen's "Gemini 4 Carbon is Live" ([watch](http
 - **Palette:** floor `#000002`, glow `#00154B`, navy `#00104A`, blue `#0C7BFD`, ice `#A3D1FF`, yellow `#FBF457`, orange `#F37545`.
 - **Type:** Inter Black and Bold with tight tracking (SF Pro in the kit, Poppins as fallback), a monospace for code and tags (SF Mono), and a casual handwriting font I couldn't identify (Virgil in the kit).
 
-- **Use it when:** I ask for the Sam Witteveen style or Midnight Board by name; model launches, benchmark and pricing breakdowns, tool comparisons, paper walkthroughs where the sources carry the argument. It's optional: Screen Share stays the default long form.
+- **Use it when:** I ask for the Sam Witteveen style or Midnight Board by name; model launches, benchmark and pricing breakdowns, tool comparisons, paper walkthroughs where the sources carry the argument. It's optional: Studio is my favorite for walkthroughs.
 - **Built in:** sample stills only (`styles/samples/witteveen/`, sample data). There's no full build yet.
 - **Recipe:** spec and kit (`witteveen.py`: `board`, `title_card`, `stepper`, `heading`, `capture`, `footage`, `pill`, `chip`, `panel`, `link`, `stat`, `bar_row`, `code_card`, `hand`, `circle`, `underline`, `strike`, `arrow`, `bubble`, `source`, `push`) are in [.claude/skills/witteveen-style/SKILL.md](.claude/skills/witteveen-style/SKILL.md). Still no captions, and my cuts stay loose (the reference trims pauses to 0.43 s; I don't).
 - **Sound:** the reference has no music anywhere (measured: the quiet gaps sit 31 dB under the voice with no steady floor) and no sound effects I could find (not verified). Mine: voice at −14 LUFS, no music under the body, an optional bed in the first 20–30 s and last 15–20 s at 22 LU under, silent builds by default.
