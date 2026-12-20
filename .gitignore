@@ -22,13 +22,19 @@ __pycache__/
 # Temporary browser profiles from video capture
 /videos/*/work/chrome-prof*/
 /videos/*/work/cp-gh_*/
-/videos/*/frames/chrome_*/
+/videos/stanislav-podcast/frames/chrome_ibm_com/
+/videos/stanislav-podcast/frames/chrome_ibm_yourstory/
+/videos/stanislav-podcast/frames/chrome_opt/
+/videos/stanislav-podcast/frames/chrome_opt2/
 
-# Extracted frame sequences and local render logs
-/videos/*/work/all/[0-9]*.jpg
-/videos/*/work/pv/[0-9]*.jpg
-/videos/*/work/**/*.log
-/videos/*/frames/[hs]/[0-9]*.jpg
-/videos/*/edit/f[ft]/f[0-9]*.jpg
-/videos/*/edit/f[ft]/f_[0-9]*.jpg
-/videos/*/edit/frames/*.MOV_[0-9]*.jpg
+# Extracted frames with the capture scripts' numeric padding
+/videos/*/work/all/[0-9][0-9][0-9][0-9][0-9].jpg
+/videos/*/work/pv/[0-9][0-9][0-9][0-9][0-9].jpg
+/videos/*/frames/[hs]/[0-9][0-9][0-9][0-9][0-9].jpg
+/videos/*/edit/f[ft]/f[0-9][0-9][0-9][0-9].jpg
+/videos/*/edit/ff/f_[0-9][0-9][0-9][0-9].jpg
+/videos/*/edit/frames/*.MOV_[0-9].jpg
+
+# Local reel render logs
+/videos/*/work/reels/build.log
+/videos/*/work/reels/preview.log
