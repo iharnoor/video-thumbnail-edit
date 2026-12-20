@@ -6,6 +6,13 @@ This repo holds Harnoor's favorite fonts, pairings, motion styles and the graphi
 
 Read the shared rules below and the selected style's `.claude/skills/<style>/SKILL.md` before cutting. A fast turnaround still includes a layered Final Cut project, an opening title and running captions for shorts. For a revision, preserve the approved cut points and pacing unless Harnoor asks to recut.
 
+### Split screens across video styles
+
+- **Put the supporting visual on top and Harnoor’s live camera below.** Use this order for every split screen unless Harnoor explicitly requests a different layout. It applies to opening hooks, demos, screen recordings and cutaways.
+- Keep Harnoor’s original gestures and lip sync. When the upper visual changes, let the camera take continue uninterrupted. Prefer relevant moving footage above him when available.
+- Keep the hook clear of both faces. Leave out “Original” and comparison labels unless requested. Position captions clear of the speaker’s mouth and the key action above.
+- Check motion and sync at the start, across each visual change and at the return to full screen. For an intro-only revision, preserve the approved audio and the rest of the cut.
+
 ### Final Cut handoff checks
 
 - Use the original camera on the spine. Connect the screen recording with its own editable crop and transform. Measure the audio offset, apply it to each source range, then check a visible command and its result near the beginning, middle and end. Keep the relevant toolbar and result in frame.
