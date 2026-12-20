@@ -31,9 +31,42 @@ Replace rough whiteboard sketches with original diagrams. Omit creator screensho
 3. Keep earlier cards checked and future ones hidden. Reveal the complete set for the recap. Reset the deck when moving from concepts to build steps.
 4. Return to the app as soon as the viewer needs to perform an action. Review a late chapter alongside the opening to catch any drop in finish.
 
-## Deliver a private, editable cut
+### Chart layout
 
-- Mask email addresses, street addresses, account identifiers and secrets at source resolution. Track small regions through scrolls and transitions. Keep public article text and the newspaper layout readable.
-- Review the rendered frames at full resolution, including the frames immediately before and after each mask. OCR can flag candidates. A successful decode alone cannot certify privacy.
-- Use sanitized screen media in Final Cut. Keep narration, music, background, camera, each card and native headings independently removable. Use alpha ProRes 4444 for flips and transparent stills for holds. Use FCPXML video elements for stills.
-- Check camera sync and visibility after every recut. Verify frame counts, chapter order, XML validation and linked media. Open the imported project and compare the first reveal and final recap with the export.
+Show the whole sequence horizontally so viewers can see where they are. In the reference, the first chart appears at 3:08 and returns at 3:35 for the first principle. The same layout carries all 13 chart appearances, including both recaps.
+
+- Use a mint numeral with a white heading, such as “5 principles” or “5 build steps”. Keep the presenter live on the left.
+- At 1080p, center the five cards at x = 567, 854, 1141, 1428 and 1715. Fan the outer cards slightly. Align a five-dot progress line below them at y = 811 and a short mint question at y = 914.
+- Advance the line through the current step. Keep checks on completed cards and question marks on future cards. At the recap, show every answer together.
+
+## Final Cut layer map
+
+For the creator’s local working edit, keep a private copy of each screen shot directly under its protected version. The reference has 91 pairs. Use the same frame range, retiming, crop, scale and position for both clips. Label each pair by action so it is easy to find in the timeline index.
+
+| Connected lane | Walkthrough | Chart |
+| --- | --- | --- |
+| 1 | Background | Background |
+| 2 | PRIVATE • Unblurred, disabled by default | Card 1 |
+| 3 | Protected, enabled by default | Card 2 |
+| 4 | Screen border | Card 3 |
+| 5 | Live presenter portrait | Card 4 |
+| 6 | Optional action callout | Card 5 |
+| 7 | | Live presenter portrait |
+| 8–10 | | Native heading, native question and progress line on separate lanes |
+
+Keep the presenter on the primary storyline. Connect narration, music and sound accents independently below it. Use alpha ProRes 4444 for flips and transparent PNG holds with FCPXML video elements. Each card can be moved or removed as a unit. Text inside a rendered card requires a new asset. The heading and question remain editable in Final Cut.
+
+**To reveal one detail**, blade both screen layers at the start and end of the approved interval. Enable the lower segment and mask only the desired opening in the protected layer above it. Track the opening through any scrolling. For a fully cleared shot, disable the top segment for that interval. Check both cut boundaries and restore the protected state outside the interval.
+
+## What stays visible
+
+- Keep the creator’s display name and app greeting visible, including in Claude. Keep public newspaper content readable. Protect street addresses, email addresses, unrelated people’s details, private account identifiers and secrets.
+- Show the relevant control and just enough email text to explain the action. Track the safe sentence and sign-off separately from recipient headers and quoted replies.
+- If the recording only shows a sent status, preserve it. Use a separate instructional callout such as “Review first → Send”. Never imply the recording captured a click that did not happen.
+
+## Before delivery
+
+1. Compare each pair’s timing and framing. Check camera visibility and sync after every recut. Validate the XML, media links, frame count and chapter order.
+2. Open the imported project and verify its name in the **timeline toolbar**. Selecting an event can leave an earlier cut active. Compare the first reveal and final recap with the export.
+3. Review the rendered frames at full resolution, especially scrolling text, transitions and mask boundaries. OCR can flag candidates. A successful decode alone cannot certify privacy.
+4. Keep raw clips and the working library local. Disabled media can still be accessed in the library. Share the reviewed MP4 or a separate sanitized project with all private clips and source references removed.

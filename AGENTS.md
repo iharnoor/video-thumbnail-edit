@@ -31,6 +31,7 @@ Read the shared rules below and the selected style's `.claude/skills/<style>/SKI
 - **Vlogs and playful reels:** Golden Vlog.
 - **Moody, premium or cinematic topics:** editorial or dark cinematic.
 - **Long form:** **Studio** is the creator’s favorite long-form style. For walkthroughs or “my favorite long-form style”, read [Studio](docs/studio-walkthrough.md) first. Its left portrait, wide framing, selective zooms and illustrated reveals take precedence over the classic Screen Share rules. Keep short-form preferences separate.
+- **Studio charts and privacy layers.** Reveal one card per spoken step on a horizontal chart. Keep the presenter live and the app readable. In the creator’s local Final Cut edit, pair every enabled protected screen with a disabled, frame-matched private original underneath. Keep private sources out of exports and shared projects. Follow the [Studio layer map and checks](docs/studio-walkthrough.md#final-cut-layer-map).
 
 The shared rules in this file and the premium checklist apply to every style.
 

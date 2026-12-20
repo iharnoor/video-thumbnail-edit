@@ -121,7 +121,7 @@ Every long-form look I've used, with a frame from its build. All long form follo
 | [Studio](docs/studio-walkthrough.md) · My favorite long-form style |
 | --- |
 | [![Studio chapter reveal](styles/screenshots/long-studio.jpg)](docs/studio-walkthrough.md) |
-| Keep the full opening, walk through the real app and reveal one illustrated card at a time. |
+| Keep the full opening, show the real app and reveal each step on a five-card chart. See the [Final Cut layer map](docs/studio-walkthrough.md#final-cut-layer-map) for editable privacy controls. |
 
 | [Screen Share](#long-form-screen-share-default) | [Light Stage](#long-form-light-stage) | [Paper Podcast](#long-form-paper-podcast) | [Night Desk-Typecraft](#long-form-night-desk-typecraft) (new) |
 | --- | --- | --- | --- |
