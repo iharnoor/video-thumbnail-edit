@@ -6,6 +6,15 @@ This repo holds Harnoor's favorite fonts, pairings, motion styles and the graphi
 
 Read the shared rules below and the selected style's `.claude/skills/<style>/SKILL.md` before cutting. A fast turnaround still includes a layered Final Cut project, an opening title and running captions for shorts. For a revision, preserve the approved cut points and pacing unless Harnoor asks to recut.
 
+### Teach one useful thing in every tutorial reel
+
+- Before cutting, finish the sentence “After watching this, I can ___.” Give each reel in a series its own answer. A tool name or a list of features leaves the lesson unfinished.
+- Open with the agent, a result or a question the demo answers. Use Harnoor’s own recorded words and cut smoothly into the action. Vary the hook across the series. Ask for a short pickup only if the footage cannot carry the idea.
+- Show one worked example. Let the viewer see the input, the decision or prompt, and what changes. Prefer the real screen recording. Label illustrative prompts and hypothetical outcomes clearly and keep them on separate removable layers. Keep captions faithful to the audio.
+- Carry the same example through a framework. For a sponsor email, show the model, the creator’s rate card, the draft reply, the human approval rule and the mail tools as the five principles appear. For an interview skill, show the question, an answer and a follow-up that tests it.
+- Give viewers a way to check their own work. If a carousel headline overflows, show the exact revision prompt. For a draft-only agent, try a message asking it to send immediately and check that the draft stays unsent.
+- Watch once at phone size and normal speed. Can someone repeat the action and recognize success without pausing or reading the post description? If the answer is unclear, cut a secondary claim to make room for the example. Keep approved versions intact.
+
 ### Split screens across video styles
 
 - **Put the supporting visual on top and Harnoor’s live camera below.** Use this order for every split screen unless Harnoor explicitly requests a different layout. It applies to opening hooks, demos, screen recordings and cutaways.
