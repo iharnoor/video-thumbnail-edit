@@ -17,32 +17,13 @@ For the white background, right-facing leather jacket portrait, red headline blo
 
 ## His face, every thumbnail
 
-Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [styles/thumbnails/harnoor-examples/](../../../styles/thumbnails/harnoor-examples/): his face large on one side, the object or the screen on the other, one short line.
+Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/): his face large on one side, the object or the screen on the other, one short line.
 
 The Sam Gaudet stills are style references only. Never treat those sample faces as Harnoor, and never paste one of them in as his photo.
 
-Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio. Files marked `16x9` are already exactly 1280×720 and can sit full-bleed. `01-yeees-shop-listing.jpg` is not 16:9.
+Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio.
 
-| File | Use it for |
-| --- | --- |
-| `02-puffer-smile-4x5.jpg` | Head and shoulders, slight smile, indoor. 4:5. |
-| `03-mint-surprised-4x5.jpg` | Surprised, mint tee. 4:5. |
-| `04-mint-sidelook-4x5.jpg` | Sidelong smirk. 4:5. |
-| `05-studio-surprised-16x9.jpg` | Studio, looking left, surprised. 1280×720 plate. |
-| `06-studio-skeptical-16x9.jpg` | Studio, skeptical. 1280×720 plate. |
-| `07-store-fullbody-3x4.jpg` | Full body, clothing store, smile. 3:4. |
-| `08-puffer-hand-forehead-4x3.jpg` | Hand on forehead, concerned. 4:3. |
-| `09-kitchen-looking-up-4x3.jpg` | Kitchen, looking up. 4:3. |
-| `10-vatican-smile-4x3.jpg` | Outdoor, big smile. 4:3. |
-| `11-sf-coffee-3x4.jpg` | San Francisco, coffee, smile. 3:4. |
-| `12-park-talking-16x9.jpg` | Park, talking. 1280×720. |
-| `13-indoor-talking-hands-16x9.jpg` | Indoor, glasses, talking with his hands. 1280×720. |
-| `14-balcony-serious-4x3.jpg` | Balcony, serious, looking left. 4:3. |
-| `15-balcony-direct-4x3.jpg` | Balcony, looking into the camera. 4:3. |
-| `18-office-polo-forehead-4x3.jpg` | Office, hand on forehead. About 4:3 (2048×1481). Keep that ratio. |
-| `examples/01-yeees-shop-listing.jpg` | Finished composite. Native ratio, not 16:9. |
-| `examples/16-only-1-percent-claude-code-16x9.jpg` | Finished composite. 1280×720. |
-| `examples/17-overhyped-16x9.jpg` | Finished composite. 1280×720. |
+Browse the [photo index](../../../styles/thumbnails/harnoor-faces/README.md) for filenames and pixel dimensions. Search by expression first, then by outfit or setting. Use the transparent leather jacket cutouts for quick composites. The three crops from the shop listing, Claude Code and Overhyped thumbnails include their original backgrounds.
 
 The three finished files show the composite. Write a new line for the video in front of you. Do not reuse those old titles on a different video.
 
@@ -212,7 +193,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 | File | What it is |
 | --- | --- |
 | [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/) | His face. Native aspect. Use one of these on every thumbnail. |
-| [styles/thumbnails/harnoor-examples/](../../../styles/thumbnails/harnoor-examples/) | Three finished thumbnails that already composite his face. |
+| [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/) | Three finished thumbnails that already composite his face. |
 | [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/) | The 10 format stills, Combine Them, an index sheet, and a short credit. Layout only. |
 | [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). |
 

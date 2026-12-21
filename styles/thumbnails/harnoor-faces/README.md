@@ -1,35 +1,42 @@
-# Harnoor face and thumbnail references
+# Harnoor’s thumbnail photos
 
-These are Harnoor Singh's own photos for thumbnail work.
+Choose a photo by expression, then by setting or outfit. Keep its original proportions. The three face crops retain the background around the face. Files ending in ` - Cutout.png` have transparent backgrounds.
 
-**Standing rule.** Use Harnoor's face in every thumbnail. Draw the expression and the setting from this folder. Study the composite in [../harnoor-examples/](../harnoor-examples/). The Sam Gaudet stills in [../viral-formats/](../viral-formats/) are layout references only. Do not use the faces in those stills as if they were him.
+[Finished Thumbnails](Finished%20Thumbnails/) shows how Harnoor places his face alongside a headline or product. Use [viral formats](../viral-formats/) for layout references only.
 
-Do not stretch a portrait or any non-16:9 photo to 16:9. Keep each file at its native aspect. Only files marked `16x9` were exported at exactly 1280×720. `18-office-polo-forehead-4x3.jpg` is 2048×1481, close to 4:3 but not exact. Keep that ratio. `../harnoor-examples/01-yeees-shop-listing.jpg` is 871×919. Keep that ratio too.
+## Leather jacket
 
-| File | Size | Aspect | Notes |
-| --- | --- | --- | --- |
-| `02-puffer-smile-4x5.jpg` | 1122×1402 | 4:5 | Head and shoulders, black puffer, slight smile, indoor. |
-| `03-mint-surprised-4x5.jpg` | 1122×1402 | 4:5 | Black jacket, mint tee, surprised. |
-| `04-mint-sidelook-4x5.jpg` | 1122×1402 | 4:5 | Black jacket, mint tee, sidelong smirk. |
-| `05-studio-surprised-16x9.jpg` | 1280×720 | 16:9 | Studio, beige shirt, dark background, looking left, surprised. |
-| `06-studio-skeptical-16x9.jpg` | 1280×720 | 16:9 | Studio, beige shirt, skeptical smirk. |
-| `07-store-fullbody-3x4.jpg` | 1536×2048 | 3:4 | Full body, clothing store, white shirt, smiling. |
-| `08-puffer-hand-forehead-4x3.jpg` | 2048×1536 | 4:3 | Puffer, hand on forehead, concerned. |
-| `09-kitchen-looking-up-4x3.jpg` | 2048×1536 | 4:3 | Kitchen, puffer, looking up. |
-| `10-vatican-smile-4x3.jpg` | 2048×1536 | 4:3 | Outdoor, Vatican, navy tee, big smile. |
-| `11-sf-coffee-3x4.jpg` | 1536×2048 | 3:4 | San Francisco, coffee cup, mint tee, smiling. |
-| `12-park-talking-16x9.jpg` | 1280×720 | 16:9 | Park, North Face jacket, talking. |
-| `13-indoor-talking-hands-16x9.jpg` | 1280×720 | 16:9 | Indoor, glasses, talking with his hands. |
-| `14-balcony-serious-4x3.jpg` | 2048×1536 | 4:3 | Balcony, glasses, white tee, serious, looking left. |
-| `15-balcony-direct-4x3.jpg` | 2048×1536 | 4:3 | Balcony, glasses, white tee, looking into the camera. |
-| `18-office-polo-forehead-4x3.jpg` | 2048×1481 | ~4:3 | Office, mint polo, hand on forehead, laptop. |
+Browse the [contact sheet](../leather-jacket-contact-sheet.jpg) or check the [source timestamps](../leather-jacket-frames.json). There are 36 frames and five separate cutouts.
 
-Finished thumbnails, in [../harnoor-examples/](../harnoor-examples/):
+## Portraits and thumbnail crops
 
-| File | Size | Aspect | Notes |
-| --- | --- | --- | --- |
-| `01-yeees-shop-listing.jpg` | 871×919 | 871:919 | Shop listing plus a shocked face. Not 16:9. |
-| `16-only-1-percent-claude-code-16x9.jpg` | 1280×720 | 16:9 | Face on the right, a claim and a comparison on the left. |
-| `17-overhyped-16x9.jpg` | 1280×720 | 16:9 | Shocked face on the right, a monitor on the left. |
+| Photo | Pixels |
+| --- | --- |
+| [Concerned - Black Puffer - Hand on Forehead.jpg](Concerned%20-%20Black%20Puffer%20-%20Hand%20on%20Forehead.jpg) | 3088 × 2316 |
+| [Concerned - Office - Mint Polo and Hand on Forehead.png](Concerned%20-%20Office%20-%20Mint%20Polo%20and%20Hand%20on%20Forehead.png) | 2522 × 1824 |
+| [Looking Up - Black Puffer - Kitchen.jpg](Looking%20Up%20-%20Black%20Puffer%20-%20Kitchen.jpg) | 4032 × 3024 |
+| [Puzzled - Beige Shirt - Studio.png](Puzzled%20-%20Beige%20Shirt%20-%20Studio.png) | 1672 × 941 |
+| [Raised Brow - Beige Shirt - Studio.png](Raised%20Brow%20-%20Beige%20Shirt%20-%20Studio.png) | 1672 × 941 |
+| [Serious - Balcony - Looking Left.jpg](Serious%20-%20Balcony%20-%20Looking%20Left.jpg) | 4096 × 3072 |
+| [Serious - Balcony - Looking at Camera.jpg](Serious%20-%20Balcony%20-%20Looking%20at%20Camera.jpg) | 4096 × 3072 |
+| [Serious - Claude Code - Glasses and Black Tee.png](Serious%20-%20Claude%20Code%20-%20Glasses%20and%20Black%20Tee.png) | 404 × 720 |
+| [Shocked - Overhyped - Wide Eyes and Blazer.png](Shocked%20-%20Overhyped%20-%20Wide%20Eyes%20and%20Blazer.png) | 556 × 941 |
+| [Skeptical - Beige Shirt - Studio.png](Skeptical%20-%20Beige%20Shirt%20-%20Studio.png) | 1672 × 941 |
+| [Skeptical - Mint Tee - Arms Crossed.png](Skeptical%20-%20Mint%20Tee%20-%20Arms%20Crossed.png) | 1122 × 1402 |
+| [Smile - Black Puffer - Indoor.png](Smile%20-%20Black%20Puffer%20-%20Indoor.png) | 1122 × 1402 |
+| [Smile - Clothing Store - Full Body.jpg](Smile%20-%20Clothing%20Store%20-%20Full%20Body.jpg) | 4284 × 5712 |
+| [Smile - San Francisco - Coffee in Hand.jpg](Smile%20-%20San%20Francisco%20-%20Coffee%20in%20Hand.jpg) | 3024 × 4032 |
+| [Smile - Vatican - Navy Tee.jpg](Smile%20-%20Vatican%20-%20Navy%20Tee.jpg) | 5712 × 4284 |
+| [Smirk - Mint Tee and Black Jacket - Head Tilt.png](Smirk%20-%20Mint%20Tee%20and%20Black%20Jacket%20-%20Head%20Tilt.png) | 1122 × 1402 |
+| [Surprised - Beige Shirt - Studio.png](Surprised%20-%20Beige%20Shirt%20-%20Studio.png) | 1672 × 941 |
+| [Surprised - Mint Tee and Black Jacket - Side Glance.png](Surprised%20-%20Mint%20Tee%20and%20Black%20Jacket%20-%20Side%20Glance.png) | 1122 × 1402 |
+| [Surprised - Shop Listing - Glasses and Headphones.png](Surprised%20-%20Shop%20Listing%20-%20Glasses%20and%20Headphones.png) | 589 × 680 |
+| [Talking - Blazer - Both Hands Raised.png](Talking%20-%20Blazer%20-%20Both%20Hands%20Raised.png) | 3420 × 2214 |
+| [Talking - Indoors - Hand Gesture and Glasses.png](Talking%20-%20Indoors%20-%20Hand%20Gesture%20and%20Glasses.png) | 3420 × 1928 |
+| [Talking - Park - Black Jacket.png](Talking%20-%20Park%20-%20Black%20Jacket.png) | 2634 × 1542 |
 
-The build rules are in [`.claude/skills/viral-thumbnail-formats/SKILL.md`](../../../.claude/skills/viral-thumbnail-formats/SKILL.md). The Excalidraw board in [../viral-formats/viral-thumbnail-formats.excalidraw](../viral-formats/viral-thumbnail-formats.excalidraw) has a row of these faces at their native aspect, then a row of the finished examples.
+## Finished thumbnails
+
+- [01-yeees-shop-listing.png](Finished%20Thumbnails/01-yeees-shop-listing.png) (871 × 919)
+- [16-only-1-percent-claude-code-16x9.jpg](Finished%20Thumbnails/16-only-1-percent-claude-code-16x9.jpg) (1280 × 720)
+- [17-overhyped.jpg](Finished%20Thumbnails/17-overhyped.jpg) (1672 × 941)

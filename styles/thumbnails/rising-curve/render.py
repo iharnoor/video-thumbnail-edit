@@ -8,7 +8,7 @@ from PIL import Image, ImageCms, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-FACE = ROOT / "assets/thumbnail-faces/leather jacket/best5_cutouts/skeptical_02_t36.44_cutout.png"
+FACE = HERE.parent / "harnoor-faces" / "Skeptical - Leather Jacket 02 - Cutout.png"
 FONT = ROOT / "fonts/poppins/Poppins-Bold.ttf"
 ICONS = [HERE / "icons" / f"{key}.png" for key in ("grok", "codex", "claude")]
 LANCZOS = Image.Resampling.LANCZOS
