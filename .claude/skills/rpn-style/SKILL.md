@@ -1,6 +1,6 @@
 ---
 name: rpn-style
-description: Harnoor's "RPN" short-form video style, learned from a Roberto P. Nickson (@rpn) reel (Nov 2026). A hard 50/50 split with a real screen recording or page on top and the face below, one small mono-caps caption box on the seam, about one visual change a second on top, wide-caps tool title cards, a typed terminal window, a full-screen "screenshot this" cheat sheet and a full-face sign-off with one big wide word. Use when Harnoor asks for RPN, "the RPN style" or "like the rpn reel" (no default style: also pick it when it fits the video best).
+description: Harnoor's "RPN" short-form video style, learned from a Roberto P. Nickson (@rpn) reel (Nov 2026). A hard 50/50 split with a real screen recording or page on top and the face below, one small mono-caps caption box on the seam, about one visual change a second on top, wide-caps tool title cards, a typed terminal window, a full-screen "screenshot this" cheat sheet and a full-face sign-off with one big wide word. Use when Harnoor asks for RPN, "the RPN style" or "like the rpn reel" (no default style, also pick it when it fits the video best).
 ---
 
 # RPN
@@ -131,6 +131,17 @@ The CTA is the screenshot and the caption ("I'll list the others below in the ca
 - **End frame:** the cheat sheet. It must make sense as a still with no audio.
 
 Shared rules across all styles: [What makes it premium](../../../README.md#what-makes-it-premium).
+
+### Visual storytelling for RPN explainers
+
+When Harnoor asks for a more visual or premium pass, watch the top half muted at phone size. Identify the beats that still depend on reading a list or hearing the voice. Redesign those beats first, including repeated cards later in the reel.
+
+- **Show the change.** Pick the subject, action and result for each beat. For example, show an agent leaving a failing chip test and following the other branch toward a wedding ring. Give the viewer time to see the destination. A three-row summary takes attention away from the spoken line.
+- **Keep identities stable.** Reuse distinctive silhouettes, proportions and materials across shots. A small bot with a bow can represent a model trained on poems. Show it beside the physical chip when the distinction matters. Reserve the accent for the key action, emphasis and seam. Choose it for this story.
+- **Add depth selectively.** Original 3D props can share a studio light, camera angle and contact shadows while the typography stays in the RPN pixel family. Give the focal object room. Move the message, handoff or decision on the spoken verb. Check for floating feet, collisions, abrupt position changes and tiny unreadable details.
+- **Keep evidence legible.** Use the primary source for factual claims. A short highlighted passage can establish the finding, then return to the action. Distinguish a typeset excerpt from a page capture. If the spoken claim needs correction, preserve the line and show the accurate relationship on screen.
+- **Check headroom on the actual cut.** Default to one locked split transform per take. When a shot has excess space, try raising the camera image about 40 px on a 1080 × 1920 canvas. Compare the highest hair position and the tallest caption before committing. Keep existing clearance in tight shots. Change framing at a cut, never in the middle of continuous movement. Preserve the filmed hook when the project calls for it.
+- **On revisions**, keep the approved speech, captions and timing. Save a separate version. Inspect the exported opening, graphic transitions, largest gesture and final proof frame. Confirm the dialogue still lines up and the timeline links resolve. Keep private footage and renders local unless Harnoor requests an upload.
 
 ## Harnoor's pixel variant (Microsoft 365 outage reel, Nov 15, 2026)
 
