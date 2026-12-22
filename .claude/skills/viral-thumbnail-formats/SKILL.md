@@ -1,6 +1,6 @@
 ---
 name: viral-thumbnail-formats
-description: YouTube thumbnail layouts from Sam Gaudet's Instagram reel "10/10 Viral Thumbnail Formats" (@sam.gaudet, 5 Dec 2026). Use when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or one of these formats by name — Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object (the reel's label is spelled "Mistery Object"), Split Screen, Triple Split Screen, Visual Graph, or Combine Them. Every thumbnail uses Harnoor's own face from styles/thumbnails/harnoor-faces/. The Gaudet stills are layout references only. A thumbnail design reference, not a Final Cut edit style, and it does not replace warm & witty for the reel.
+description: YouTube thumbnail layouts from Sam Gaudet's Instagram reel "10/10 Viral Thumbnail Formats" (@sam.gaudet, 5 Dec 2026). Use when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or one of these formats by name — Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object (the reel's label is spelled "Mistery Object"), Split Screen, Triple Split Screen, Visual Graph, or Combine Them. Also covers Dark Statement (dark room, serious face, one logo, a two-line sentence), which is saved for consideration. Every thumbnail uses Harnoor's own face from styles/thumbnails/harnoor-faces/. The Gaudet stills are layout references only. A thumbnail design reference, not a Final Cut edit style, and it does not replace warm & witty for the reel.
 ---
 
 # Viral thumbnail formats
@@ -14,6 +14,10 @@ The format stills and the Excalidraw board live in [styles/thumbnails/viral-form
 ## Rising Curve · approved A/C pair
 
 For the white background, right-facing leather jacket portrait, red headline block and three icons on a curve, follow the [Rising Curve renderer and examples](../../../styles/thumbnails/rising-curve/README.md). A tests urgency and C tests a beginner outcome. Keep the artwork fixed for headline tests.
+
+## Dark Statement · for consideration
+
+For news or opinion videos, consider the [Dark Statement layout](../../../styles/thumbnails/dark-statement/README.md): a dark room, his serious face on the right, one company logo and a short two-line sentence on the left. Harnoor hasn’t approved a thumbnail in it yet.
 
 ## His face, every thumbnail
 
