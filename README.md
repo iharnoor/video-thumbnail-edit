@@ -41,7 +41,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 
 | Storyboard | Style | Say |
 | --- | --- | --- |
-| <a href="styles/storyboards/warm-witty.jpg"><img src="styles/storyboards/warm-witty.jpg" alt="Warm & witty storyboard" width="150"></a> | **[Warm & witty](.claude/skills/warm-witty-style/SKILL.md)**<br>Lowercase Poppins captions above the head, sky-blue key-word pill, animated UI cards in the chest band. | (default) |
+| <a href="styles/storyboards/warm-witty.jpg"><img src="styles/storyboards/warm-witty.jpg" alt="Warm & witty storyboard" width="150"></a> | **[Warm & witty](.claude/skills/warm-witty-style/SKILL.md)**<br>Lowercase Poppins captions above the head, sky-blue key-word pill, animated UI cards in the chest band. | "warm and witty" |
 | <a href="styles/storyboards/split-stage.jpg"><img src="styles/storyboards/split-stage.jpg" alt="Split Stage, favourite storyboard" width="150"></a> | **[Split Stage, favourite](.claude/skills/split-stage-style/SKILL.md)**<br>Light stage on top with blue-outlined real pages; face low in the Kallaway card; blue Playfair italic key word. | "my fav style", Nick Saraev, Split Stage |
 | <a href="styles/storyboards/telepathy.jpg"><img src="styles/storyboards/telepathy.jpg" alt="Telepathy storyboard" width="150"></a> | **[Telepathy](.claude/skills/telepathy-style/SKILL.md)**<br>Alternate half-screen controls above the speaker with full-screen gestures and text selections. | Telepathy, Telepath UI |
 | <a href="styles/storyboards/sky-blue-split.jpg"><img src="styles/storyboards/sky-blue-split.jpg" alt="Sky Blue Split storyboard" width="150"></a> | **[Sky Blue Split](.claude/skills/sky-blue-split-style/SKILL.md)**<br>Hard 50/50 split, seam captions, live-site captures with blue marker, sky-blue number pills. | Sky Blue Split, "the avatar reel look" |
@@ -54,6 +54,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | <a href="styles/storyboards/graph-paper.jpg"><img src="styles/storyboards/graph-paper.jpg" alt="Graph Paper storyboard" width="150"></a> | **[Graph Paper](.claude/skills/graph-paper-style/SKILL.md)**<br>Pale graph paper, camera card low, drawn explainer above, one brick-red accent. | Graph Paper, "the grid explainer reel" |
 | <a href="styles/storyboards/mariah-paper.jpg"><img src="styles/storyboards/mariah-paper.jpg" alt="Mariah Paper storyboard" width="150"></a> | **[Mariah Paper](.claude/skills/mariah-paper-style/SKILL.md)**<br>Full-frame face, proof cards over it, cream and red paper boards, red marker bar. | Mariah Paper, "the crumpled paper reel" |
 | <a href="styles/storyboards/mist-board.jpg"><img src="styles/storyboards/mist-board.jpg" alt="Mist Board storyboard" width="150"></a> | **[Mist Board](.claude/skills/mist-board-style/SKILL.md)**<br>Serif hook card, then mostly full-screen boards: labels with one sky word over tiles, hubs, maps, checklists; 50/50 split close. | Mist Board, "the visual-first explainer" |
+| <a href="styles/storyboards/documentary-red.jpg"><img src="styles/storyboards/documentary-red.jpg" alt="Documentary Red storyboard" width="150"></a> | **[Documentary Red](.claude/skills/documentary-red-style/SKILL.md)**<br>Paper, a black room and one crimson: black-and-white cutout on a red disc, thin lead-ins, one huge key word, an object that acts out each word. | Documentary Red, "the documentary style", "paper, black and red" |
 | <a href="styles/storyboards/toybox.jpg"><img src="styles/storyboards/toybox.jpg" alt="Toybox storyboard" width="150"></a> | **[Toybox](.claude/skills/toybox-style/SKILL.md)**<br>50/50 split, Gaegu captions, cobalt-blue paper beats, bubble-letter word art. | Toybox, "the cartoon style" |
 
 ### Vlog and playful
@@ -113,8 +114,8 @@ Every named style, with a frame from its reference build. Click a name for its s
 | <img src="styles/screenshots/rpn.jpg" alt="RPN" width="180"> | <img src="styles/screenshots/graph-paper.jpg" alt="Graph Paper" width="180"> <img src="styles/screenshots/mariah-paper.jpg" alt="Mariah Paper" width="180"> | <img src="styles/screenshots/toybox.jpg" alt="Toybox" width="180"> | <img src="styles/screenshots/mist-board.jpg" alt="Mist Board" width="180"> |
 | **[Sky Blue Split](#alternative-style-sky-blue-split)** | **[Golden Vlog](#golden-vlog-fav-for-vlogs-and-playful)** (fav for vlogs) | **[Huashu Art Motion](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) | **[anidoodle](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) |
 | <img src="styles/screenshots/sky-blue-split.jpg" alt="Sky Blue Split" width="180"> | <img src="styles/screenshots/golden-vlog.jpg" alt="Golden Vlog" width="180"> | <img src="styles/screenshots/huashu-art-motion-9x16.jpg" alt="Huashu Art Motion: Van Gogh scene at 9:16" width="180"> | <img src="styles/screenshots/anidoodle.jpg" alt="anidoodle: 32-style contact sheet" width="180"> |
-| **[Telepathy](#telepathy)** | | | |
-| <img src="styles/screenshots/telepathy.jpg" alt="Telepathy" width="180"> | | | |
+| **[Telepathy](#telepathy)** | **[Documentary Red](#alternative-style-documentary-red-from-a-reference-reel)** | | |
+| <img src="styles/screenshots/telepathy.jpg" alt="Telepathy" width="180"> | <img src="styles/screenshots/documentary-red.jpg" alt="Documentary Red" width="180"> | | |
 
 ### Long-form styles (16:9)
 
@@ -405,6 +406,22 @@ A visual-first news explainer where the boards do the talking. Learned from a re
 - **Premium polish:** real logos and photos inside the drawn boards, sky on one thing per board, three type sizes, every board holds 1.5 s. See [What makes it premium](#what-makes-it-premium).
 
 Full spec and kit: [.claude/skills/mist-board-style/SKILL.md](.claude/skills/mist-board-style/SKILL.md). Sample stills: [styles/samples/mist-board/](styles/samples/mist-board/).
+
+## Alternative style: Documentary Red (from a reference reel)
+
+<img src="styles/screenshots/documentary-red.jpg" alt="Documentary Red: black-and-white cutout on a red disc with a huge key word" width="270">
+
+One short, strong thought cut like a 20-second documentary. Learned from a [reference reel](https://www.instagram.com/reel/DhVKgvfNlo1/) on Dec 25, 2026, which shows a 2009 speech being edited on a monitor: techniques only, none of the speech, footage or lines. Use it when I ask for Documentary Red, "the documentary style" or "paper, black and red". It suits a quote, a lesson from a failure or the emotional open of a longer piece, not demos or tutorials.
+
+- **Three grounds:** warm paper (`#ECE9DE`) for the setup and the ending, a near-black room (`#090B0B`) for the heavy middle (about two thirds of the reel), and one full crimson beat (`#BA0F2E`) on the turn. The reel opens and closes on the same paper frame.
+- **Paper pages:** my name, the topic and a page number over a hairline, the source at the bottom, and me as a black-and-white cutout on a perfect red disc. Photo cards get a hard red block behind them.
+- **Captions are the design:** every word lands as it is said, thin at 84 px, with one key word per phrase huge and heavy at up to 208 px (Inter Display, in `fonts/`). Always above my head or on my chest.
+- **An object acts out each key word:** a card is sliced on "cut", lamps go out one by one, paper balls pour in front of and behind "hundreds", repeats stack while each try misses, and a word is struck through in red. Everything photographic is black and white. Red is on one object per shot, plus two red words a reel (the action word and the last one).
+- **Motion:** boards whip past with motion blur in 0.35–0.5 s, words sharpen from a blur in 4 frames, a red circle opens or closes three times at most, and hard cuts are saved for the drops. The last line holds still for 1.5 s.
+- **Sound (measured Dec 25, 2026, from the mix):** −14.1 LUFS with a 4 LU range, 224 wpm. Whether it has music isn't known. Mine: a low piano or string bed 18–20 LU under my voice and five quiet Ocular sounds, 8 a minute at most.
+- **Premium polish:** one black-and-white grade for every photo, one accent, three type sizes, and an end frame that works as a still. See [What makes it premium](#what-makes-it-premium).
+
+Full spec and kit: [.claude/skills/documentary-red-style/SKILL.md](.claude/skills/documentary-red-style/SKILL.md). Sample stills: [styles/samples/documentary-red/](styles/samples/documentary-red/).
 
 ## Alternative style: Toybox (the cartoon style)
 
