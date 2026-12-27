@@ -28,6 +28,12 @@ class Key(unittest.TestCase):
                 self.assertIs(vedit.has_speech_key(), True)
             self.assertNotIn('sekret', out.getvalue())
 
+    def test_empty_key_does_not_count(self):
+        with tempfile.TemporaryDirectory() as home:
+            Path(home, '.zshrc').write_text('export ASSEMBLY_AI_KEY=""\n')
+            with mock.patch.dict(os.environ, {}, clear=True), mock.patch.object(Path, 'home', return_value=Path(home)):
+                self.assertIs(vedit.has_speech_key(), False)
+
 
 class Media(unittest.TestCase):
     @classmethod

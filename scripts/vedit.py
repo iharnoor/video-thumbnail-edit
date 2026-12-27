@@ -69,7 +69,7 @@ def has_speech_key():
     if any(os.environ.get(k) for k in KEYS):
         return True
     rc = Path.home() / '.zshrc'
-    return rc.exists() and bool(re.search(rf"^\s*(?:export\s+)?(?:{'|'.join(KEYS)})=\S", rc.read_text(errors='ignore'), re.M))
+    return rc.exists() and bool(re.search(rf"^\s*(?:export\s+)?(?:{'|'.join(KEYS)})=[\"']?[^\s\"'#]", rc.read_text(errors='ignore'), re.M))
 
 
 def doctor(a):
