@@ -69,6 +69,7 @@ Codex reads only the first 32 KB of this file, so job-specific rules live in `do
 - **Vlogs and playful reels:** Golden Vlog.
 - **Moody, premium or cinematic topics:** editorial or dark cinematic.
 - **One quote, speech clip or short story with a turn in it:** Documentary Red.
+- **A faceless narrated tech experiment with a night-desk laptop, real logs and diagram boards:** Night Terminal.
 - **Long form:** **Studio** is the creator’s favorite long-form style. For walkthroughs or “my favorite long-form style”, read [Studio](docs/studio-walkthrough.md) first. Its left portrait, wide framing, selective zooms and illustrated reveals take precedence over the classic Screen Share rules. Keep short-form preferences separate.
 - **Studio charts and privacy layers.** Reveal one card per spoken step on a horizontal chart. Keep the presenter live and the app readable. In the creator’s local Final Cut edit, pair every enabled protected screen with a disabled, frame-matched private original underneath. Keep private sources out of exports and shared projects. Follow the [Studio layer map and checks](docs/studio-walkthrough.md#final-cut-layer-map).
 

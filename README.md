@@ -55,6 +55,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | <a href="styles/storyboards/mariah-paper.jpg"><img src="styles/storyboards/mariah-paper.jpg" alt="Mariah Paper storyboard" width="150"></a> | **[Mariah Paper](.claude/skills/mariah-paper-style/SKILL.md)**<br>Full-frame face, proof cards over it, cream and red paper boards, red marker bar. | Mariah Paper, "the crumpled paper reel" |
 | <a href="styles/storyboards/mist-board.jpg"><img src="styles/storyboards/mist-board.jpg" alt="Mist Board storyboard" width="150"></a> | **[Mist Board](.claude/skills/mist-board-style/SKILL.md)**<br>Serif hook card, then mostly full-screen boards: labels with one sky word over tiles, hubs, maps, checklists; 50/50 split close. | Mist Board, "the visual-first explainer" |
 | <a href="styles/storyboards/documentary-red.jpg"><img src="styles/storyboards/documentary-red.jpg" alt="Documentary Red storyboard" width="150"></a> | **[Documentary Red](.claude/skills/documentary-red-style/SKILL.md)**<br>Paper, a black room and one crimson: black-and-white cutout on a red disc, thin lead-ins, one huge key word, an object that acts out each word. | Documentary Red, "the documentary style", "paper, black and red" |
+| <a href="styles/storyboards/night-terminal.jpg"><img src="styles/storyboards/night-terminal.jpg" alt="Night Terminal storyboard" width="150"></a> | **[Night Terminal](.claude/skills/night-terminal-style/SKILL.md)**<br>Faceless 9:16 tech documentary: night-desk laptop, terminal proof, near-black boards with cyan, amber and coral, white lower-third captions. | Night Terminal, "night terminal", "faceless tech documentary" |
 | <a href="styles/storyboards/toybox.jpg"><img src="styles/storyboards/toybox.jpg" alt="Toybox storyboard" width="150"></a> | **[Toybox](.claude/skills/toybox-style/SKILL.md)**<br>50/50 split, Gaegu captions, cobalt-blue paper beats, bubble-letter word art. | Toybox, "the cartoon style" |
 
 ### Vlog and playful
@@ -114,8 +115,8 @@ Every named style, with a frame from its reference build. Click a name for its s
 | <img src="styles/screenshots/rpn.jpg" alt="RPN" width="180"> | <img src="styles/screenshots/graph-paper.jpg" alt="Graph Paper" width="180"> <img src="styles/screenshots/mariah-paper.jpg" alt="Mariah Paper" width="180"> | <img src="styles/screenshots/toybox.jpg" alt="Toybox" width="180"> | <img src="styles/screenshots/mist-board.jpg" alt="Mist Board" width="180"> |
 | **[Sky Blue Split](#alternative-style-sky-blue-split)** | **[Golden Vlog](#golden-vlog-fav-for-vlogs-and-playful)** (fav for vlogs) | **[Huashu Art Motion](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) | **[anidoodle](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) |
 | <img src="styles/screenshots/sky-blue-split.jpg" alt="Sky Blue Split" width="180"> | <img src="styles/screenshots/golden-vlog.jpg" alt="Golden Vlog" width="180"> | <img src="styles/screenshots/huashu-art-motion-9x16.jpg" alt="Huashu Art Motion: Van Gogh scene at 9:16" width="180"> | <img src="styles/screenshots/anidoodle.jpg" alt="anidoodle: 32-style contact sheet" width="180"> |
-| **[Telepathy](#telepathy)** | **[Documentary Red](#alternative-style-documentary-red-from-a-reference-reel)** | | |
-| <img src="styles/screenshots/telepathy.jpg" alt="Telepathy" width="180"> | <img src="styles/screenshots/documentary-red.jpg" alt="Documentary Red" width="180"> | | |
+| **[Telepathy](#telepathy)** | **[Documentary Red](#alternative-style-documentary-red-from-a-reference-reel)** | **[Night Terminal](#alternative-style-night-terminal-from-a-reference-reel)** | |
+| <img src="styles/screenshots/telepathy.jpg" alt="Telepathy" width="180"> | <img src="styles/screenshots/documentary-red.jpg" alt="Documentary Red" width="180"> | <img src="styles/screenshots/night-terminal.jpg" alt="Night Terminal" width="180"> | |
 
 ### Long-form styles (16:9)
 
@@ -422,6 +423,21 @@ One short, strong thought cut like a 20-second documentary. Learned from a [refe
 - **Premium polish:** one black-and-white grade for every photo, one accent, three type sizes, and an end frame that works as a still. See [What makes it premium](#what-makes-it-premium).
 
 Full spec and kit: [.claude/skills/documentary-red-style/SKILL.md](.claude/skills/documentary-red-style/SKILL.md). Sample stills: [styles/samples/documentary-red/](styles/samples/documentary-red/).
+
+## Alternative style: Night Terminal (from a reference reel)
+
+<img src="styles/screenshots/night-terminal.jpg" alt="Night Terminal: terminal logs with a blue highlight and an amber callout" width="270">
+
+A faceless 9:16 tech documentary. Learned from a [reference reel](https://www.instagram.com/reel/DhMPNIjtRe_/) on Dec 27, 2026: techniques only, none of the footage, frames, lines or the SSH experiment. Use it when I ask for Night Terminal, "night terminal" or "faceless tech documentary". It suits a narrated experiment with a laptop, real logs and a diagram. It is not Night Desk, which is 16:9 long form with my face.
+
+- **Four picture types:** a filmed night-desk laptop with slow push-ins, real terminal and console proof, near-black diagram boards (`#04080E`) left-aligned at x 96, and night B-roll (racks, windows, city) used both for scale and as a dimmed plate under a board.
+- **Semantic colour:** white titles (`#F4F4F1`), blue-gray subtitles (`#C3CDD9`), cyan (`#80E1DC`) for my assets and positive flows, amber (`#F1C99A`) for outside actors and warnings, coral (`#EC9386`) only for a hard stop. A log callout is a blue box (`#46569B`), a thin white leader and an amber label.
+- **Captions:** sentence case, centred, white, lower third around y 1415, hard-cut phrase swaps, no pill. On a bright page the line can move up and keeps a dark shadow.
+- **Motion:** hard cuts between desk, screen and B-roll; creeping push-ins; a deep zoom into a log line that cross-fades into night B-roll; boards that draw and stagger on the words. About 43 shots in 176 s, held to the sentence (median about 3.9 s).
+- **Sound (measured Dec 27, 2026, from the mix):** −14.1 LUFS, 3.2 LU range, about 170 wpm, no music bed found. Mine: voice at −14 LUFS, a quiet low bed 18–20 LU under unless I ask for the voice-only mix, and five quiet Ocular sounds, 8 a minute at most.
+- **Premium polish:** real screens for proof, semantic colour with one job each, three type sizes on a board, and a city or board end frame. See [What makes it premium](#what-makes-it-premium).
+
+Full spec and kit: [.claude/skills/night-terminal-style/SKILL.md](.claude/skills/night-terminal-style/SKILL.md). Sample stills: [styles/samples/night-terminal/](styles/samples/night-terminal/).
 
 ## Alternative style: Toybox (the cartoon style)
 
