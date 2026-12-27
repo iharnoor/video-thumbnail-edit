@@ -358,5 +358,53 @@
       "Inter"
     ],
     "validated": true
+  },
+  {
+    "path": "fonts/gaegu/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gaegu/OFL.txt",
+    "bytes": 4344,
+    "sha256": "53a9ce47085d9fef613c7ecb3730dc80d25962510bbea231b89564f58240f251"
+  },
+  {
+    "path": "fonts/gaegu/Gaegu-Bold.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gaegu/Gaegu-Bold.ttf",
+    "bytes": 2962664,
+    "sha256": "cc38a4af9506a45254d1ce07c589ec473d9e5f0be319e5a77b17c214903f8c1c",
+    "family": [
+      "Gaegu"
+    ],
+    "validated": true
+  },
+  {
+    "path": "fonts/pixelifysans/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/OFL.txt",
+    "bytes": 4488,
+    "sha256": "b66ba46f511a851ab09998b5a5a9fdbb102545a3864cb993095e1745996873a7"
+  },
+  {
+    "path": "fonts/pixelifysans/PixelifySans[wght].ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "bytes": 79160,
+    "sha256": "9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5",
+    "family": [
+      "Pixelify Sans"
+    ],
+    "validated": true
+  },
+  {
+    "path": "fonts/vt323/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/vt323/OFL.txt",
+    "bytes": 4367,
+    "sha256": "27d9af34210253e7ca1251fbace86c6f65b40031d6ce1a75493a1b2093631298"
+  },
+  {
+    "path": "fonts/vt323/VT323-Regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/vt323/VT323-Regular.ttf",
+    "bytes": 153116,
+    "sha256": "cf4de751ada78ceac033dbe16a687742939995b77bc2a052ae17a4957958594d",
+    "family": [
+      "VT323"
+    ],
+    "validated": true
   }
 ]
