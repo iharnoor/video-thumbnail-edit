@@ -96,8 +96,14 @@ def probe(video):
     if not Path(video).is_file():
         sys.exit(f'No such video: {video}')
     r = run(tool('ffprobe'), '-v', 'error', '-show_entries',
-            'stream=codec_type,codec_name,width,height,r_frame_rate:format=duration', '-of', 'json', video)
+            'stream=codec_type,codec_name,width,height,r_frame_rate,duration:format=duration', '-of', 'json', video)
     return json.loads(r.stdout)
+
+
+def video_seconds(p):
+    """Length of the picture. Audio can run a little longer, and there is no frame to grab there."""
+    v = next((s for s in p['streams'] if s['codec_type'] == 'video'), {})
+    return float(v.get('duration') or p['format']['duration'])
 
 
 def times(duration, every=None, at=None):
@@ -123,7 +129,7 @@ def sheet(a):
             raise
         p = python()
         os.execve(p, [str(p), *sys.argv], env())
-    ts = times(float(probe(a.video)['format']['duration']), a.every, a.at)
+    ts = times(video_seconds(probe(a.video)), a.every, a.at)
     ff = tool('ffmpeg')
     with tempfile.TemporaryDirectory() as tmp:
         def grab(job):
@@ -162,19 +168,23 @@ def check_one(video):
     au = next((s for s in p['streams'] if s['codec_type'] == 'audio'), None)
     args = ['-vf', 'scale=320:-2,blackdetect=d=0.1'] if v else []
     args += ['-af', 'ebur128=peak=true'] if au else []
-    log = run(tool('ffmpeg'), '-hide_banner', '-nostats', '-threads', '3', '-i', video, *args, '-f', 'null', '-').stderr.decode(errors='ignore')
+    log = run(tool('ffmpeg'), '-hide_banner', '-loglevel', 'level+info', '-nostats', '-threads', '3', '-i', video, *args, '-f', 'null', '-').stderr.decode(errors='ignore')
+    damage = re.findall(r'\[(?:error|fatal)\] (.+)', log)
     tail = log.rsplit('Summary:', 1)[-1] if au else ''
     get = lambda k: (re.search(rf'{k}:\s+(-?[\d.]+|-inf)', tail) or [None, 'n/a'])[1]
     black = re.findall(r'black_start:([\d.]+) black_end:([\d.]+)', log)
-    return (f"{Path(video).name}: {v.get('width')}x{v.get('height')} {v.get('r_frame_rate')} {v.get('codec_name')} "
+    line = (f"{Path(video).name}: {v.get('width')}x{v.get('height')} {v.get('r_frame_rate')} {v.get('codec_name')} "
             f"{float(p['format']['duration']):.2f}s | audio {au['codec_name'] if au else 'NONE'} {get('I')} LUFS, "
             f"LRA {get('LRA')}, peak {get('Peak')} dBFS | black {', '.join(f'{s}-{e}' for s, e in black) or 'none'}")
+    return (f'{line} | DAMAGED: {len(damage)} decode errors, first: {damage[0][:120]}' if damage else line), not damage
 
 
 def check(a):
     with ThreadPoolExecutor(2) as pool:
-        for line in pool.map(check_one, a.videos):
-            print(line)
+        results = list(pool.map(check_one, a.videos))
+    for line, _ in results:
+        print(line)
+    return 0 if all(ok for _, ok in results) else 1
 
 
 def main(argv=None):

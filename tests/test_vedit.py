@@ -61,6 +61,22 @@ class Media(unittest.TestCase):
         r = self.cli('check', self.clip)
         self.assertRegex(r.stdout, r'270x480 30/1 h264 3\.0\d*s \| audio aac -\d+\.\d LUFS')
 
+    def test_damaged_export_fails(self):
+        whole = Path(self.tmp.name, 'whole.mp4'); half = Path(self.tmp.name, 'half.mp4')
+        subprocess.run([vedit.tool('ffmpeg'), '-v', 'error', '-i', self.clip, '-c', 'copy', '-movflags', '+faststart', str(whole)], check=True)
+        half.write_bytes(whole.read_bytes()[:whole.stat().st_size // 2])
+        r = self.cli('check', str(half), str(whole))
+        self.assertEqual(r.returncode, 1)
+        self.assertEqual(r.stdout.count('DAMAGED'), 1)
+        self.assertEqual(self.cli('check', str(whole)).returncode, 0)
+
+    def test_sheet_when_audio_outlasts_video(self):
+        clip = Path(self.tmp.name, 'long audio.mp4')
+        subprocess.run([vedit.tool('ffmpeg'), '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=s=270x480:r=30:d=4', '-f', 'lavfi', '-i',
+                        'sine=d=4.3', '-c:v', 'libx264', '-preset', 'ultrafast', '-c:a', 'aac', str(clip)], check=True)
+        r = self.cli('sheet', str(clip), str(Path(self.tmp.name, 's.jpg')), '--every', '0.5')
+        self.assertIn('8 frames', r.stdout, r.stderr)
+
     def test_missing_video_fails_cleanly(self):
         r = self.cli('check', 'nope.mp4')
         self.assertNotEqual(r.returncode, 0)
