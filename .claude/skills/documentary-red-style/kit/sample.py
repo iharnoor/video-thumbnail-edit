@@ -12,7 +12,7 @@ REPO = os.path.abspath(sys.argv[1])
 sys.path.insert(0, REPO + '/.claude/skills/documentary-red-style/kit')
 import documentaryred as dr
 from documentaryred import INK, RED, WHITE, W, H, FPS
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 FACES = REPO + '/styles/thumbnails/harnoor-faces/'
 OUT = REPO + '/styles/samples/documentary-red'

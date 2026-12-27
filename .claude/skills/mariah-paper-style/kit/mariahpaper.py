@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageChops
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '../../graph-paper-style/kit'))
 import graphpaper as gp
-from graphpaper import sans, heavy, font, cover, shadow, ROOT, W, H, FPS
+from graphpaper import sans, heavy, font, cover, shadow, ROOT, W, H
 
 ITALIC = ROOT + 'fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf'
 PAPER, PAPER_LO = (237, 227, 212), (214, 203, 187)      # measured #EDE3D4; creases about #D6CBBB
