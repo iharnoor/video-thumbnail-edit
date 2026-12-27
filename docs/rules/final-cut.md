@@ -2,7 +2,6 @@
 
 Moved word for word from [AGENTS.md](../../AGENTS.md). The shared rules there still apply.
 
-- **FCPXML times sit on the frame grid.** Snap every `offset` and `start`, b-roll source starts included, to the 1/30 s grid. Otherwise FCP warns "not on an edit frame boundary" for 23.976, 29.97 or 59.94 sources and for their connected children. Validate against FCP's own `FCPXMLv1_14.dtd`. Inside an `asset-clip`, `chapter-marker`s go after the connected clips, or the DTD check fails.
 - **When Harnoor re-exports from Final Cut, update his project directly.** His `~/Movies/FCP Exported/<name>.fcpxmld/Info.fcpxml` is the source of truth. Keep every spine clip, in/out and offset exactly, and swap or re-time only the graphics, captions and audio lanes. Write it next to the deliverables as `<name> - updated.fcpxml`, leave his export untouched, and check that the spine matches before handing it back. Rename the project inside it (e.g. "… - title") and drop the project `uid`, so importing it adds a new project instead of colliding with his; his export already carries the Custom LUT choice, so the grade survives.
 - **Adding to his re-export (Dec 11, 2026, 9cr long form).**
   - **Version:** Final Cut now exports FCPXML 1.15. To validate against the 1.14 DTD, swap only the version number in a temp copy.
