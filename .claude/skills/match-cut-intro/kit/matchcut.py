@@ -187,7 +187,7 @@ def main(cfg_path):
         labels.append('[w]')
     vf = (f"[1:v]split[a][b];[a]trim=end_frame={s0},setpts=PTS-STARTPTS[pre];"
           f"[b]trim=start_frame={s0 + n},setpts=PTS-STARTPTS[post];[pre][0:v][post]concat=n=3:v=1:a=0[v]")
-    af = f"[1:a]aresample=48000[n];" + ''.join(x + ';' for x in chains) + \
+    af = "[1:a]aresample=48000[n];" + ''.join(x + ';' for x in chains) + \
          f"[n]{''.join(labels)}amix=inputs={len(labels) + 1}:duration=first:normalize=0[out]"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(tmp), '-i', str(src), *ins,
                     '-filter_complex', vf + ';' + af, '-map', '[v]', '-map', '[out]', '-r', str(FPS),

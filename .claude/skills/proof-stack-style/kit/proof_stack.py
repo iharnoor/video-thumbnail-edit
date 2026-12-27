@@ -17,7 +17,7 @@ Self-contained (PIL + numpy). Every frame is a pure function of t.
   cta_pill(text, t)                  white "Comment X" pill with a dot
   write_lut(path)                    clean, near-neutral LUT for the camera (b-roll scenes carry their own look)
 """
-import math, os
+import os
 from functools import lru_cache
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance

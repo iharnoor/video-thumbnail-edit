@@ -7,7 +7,7 @@ bulb, eye, person, globe, clock, drive, larva, pupa, bars, price_tag, path_arrow
 Reference use: the Michał Januszewski podcast boards + reels (Oct 2026)."""
 import math, os, random
 from functools import lru_cache
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 # palette (warm & witty)
 INK, SKY, TOMATO, GREEN, YELLOW = (34, 30, 28), (124, 198, 255), (255, 93, 74), (46, 196, 110), (255, 224, 102)

@@ -27,7 +27,7 @@ This skill covers **speed and scope only**. For the look, read the repo's `rpn-s
 
 (6 spots: the 5 below plus `build.py` → `TITLE`, see **Opening title**.)
 
-`new_reel.py` copies `transcribe cut layout faces kit build finish audio assets stills` from the sister reel (default `img1843-rpn`: img1827's lean pipeline plus the opening-title layer, `title.mov` and the FCPXML "Title" lane) and renames the IMG ids. Then edit:
+`new_reel.py` copies `cut layout faces kit build finish audio assets stills` from the sister reel (default `img1843-rpn`, or the newest complete RPN build when that is missing: img1827's lean pipeline plus the opening-title layer, `title.mov` and the FCPXML "Title" lane) and renames the IMG ids. Then edit:
 1. **`cut.py` → `REELS`**: `(src, first_word, last_word, mode)` with modes `split` / `face` / `full`. Use `SKIP` for stumbles inside a range. Drop count-ins and retakes.
 2. **`kit.py`**: a **new accent** (unless Harnoor asks for "the previous X video style": then keep the sister's accent, seam, LUT and SFX untouched so it reads as a series, as IMG_1827 did) (used so far: amber, cyan, lilac, red, clay, magenta, lime, boot blue `#6F8CFF`, mint `#3DF5A0`, signal orange `#FF5A1F`), the canvas tint (`GRAPH/BOX/DOT` + the glow RGB in `floor`), and `diff_seam` (a seam motif tied to the topic, drawn in ~10 lines).
 3. **`assets.py` → `PNG`**: the page crop box + marker rects in raw capture px. To measure them, draw a 100 px grid, show the image at half size and **double the displayed coordinates**. Check by eye whether the mark lands on the right words.

@@ -1,40 +1,54 @@
 """/fast stage 1: set up a new fast RPN reel from the newest sister reel, in one go.
-  - copies the sister's pipeline scripts (transcribe cut layout faces kit build finish audio assets stills) into
+  - copies the sister's pipeline scripts (cut layout faces kit build finish audio assets stills) into
     videos/<slug>/scripts and renames the sister's IMG_/img ids to the new ones (you still edit beats, accent, seam)
   - points every scratch path at ~/.cache/fast-rpn (durable venv + Apple Vision face tool live there)
-  - extracts 16 kHz mono + AAC audio, runs the AssemblyAI transcript (key from ~/.config/assemblyai/config.json, never printed)
+  - extracts 16 kHz mono + AAC audio, runs the AssemblyAI transcript (key from ASSEMBLY_AI_KEY or ~/.zshrc, never printed)
   - prints the transcript with word indices and writes a frame strip (every 2 s) to spot object-in-hand beats
 Usage: ~/.cache/fast-rpn/venv/bin/python new_reel.py ~/Downloads/IMG_1805.MOV [--sister img1843-rpn]
 Run from anywhere. The repo is the one this kit lives in (.claude/skills/fast-rpn/kit -> repo root); set
 FAST_RPN_REPO to point at another checkout, e.g. when running the user-scope copy in ~/.claude/skills/fast/."""
 import json, os, re, shutil, subprocess, sys
 _here = os.path.dirname(os.path.abspath(__file__)); _root = os.path.abspath(os.path.join(_here, '../../../..'))
-REPO = os.environ.get('FAST_RPN_REPO') or (_root if os.path.isdir(f'{_root}/videos') else os.path.expanduser('~/Developer/personal edit/video-edit-fonts-styles'))
+REPO = os.environ.get('FAST_RPN_REPO') or (_root if os.path.isdir(f'{_root}/videos') else sys.exit('Set FAST_RPN_REPO to the repo root.'))
 CACHE = os.path.expanduser('~/.cache/fast-rpn'); os.makedirs(CACHE, exist_ok=True)
-src = os.path.abspath(os.path.expanduser(sys.argv[1])); sister = sys.argv[sys.argv.index('--sister') + 1] if '--sister' in sys.argv else 'img1843-rpn'
-num = re.search(r'IMG_(\d+)', src).group(1); slug = f'img{num}-rpn'; R = f'{REPO}/videos/{slug}'; SR = f'{REPO}/videos/{sister}'
+src = os.path.abspath(os.path.expanduser(sys.argv[1]))
+NEEDS = 'cut layout faces kit build finish audio assets stills'.split()
+def pick_sister(repo, own):
+    """img1843-rpn when this machine has it, else the newest complete RPN build. It isn't in git, so a fresh clone has no copy."""
+    fcp = os.path.expanduser('~/Movies/FCP')
+    has_lut = lambda d: os.path.isdir(f'{fcp}/{d}-graphics') and any(f.endswith('.cube') for f in os.listdir(f'{fcp}/{d}-graphics'))
+    ok = [d for d in os.listdir(f'{repo}/videos') if re.fullmatch(r'img\d+-rpn', d) and d != own
+          and all(os.path.exists(f'{repo}/videos/{d}/scripts/{f}.py') for f in NEEDS)]
+    if not ok: sys.exit(f'No complete imgNNNN-rpn build in {repo}/videos to copy. Pass --sister.')
+    ok = [d for d in ok if has_lut(d)] or ok
+    return 'img1843-rpn' if 'img1843-rpn' in ok else max(ok, key=lambda d: os.path.getmtime(f'{repo}/videos/{d}/scripts/build.py'))
+num = re.search(r'IMG_(\d+)', src).group(1); slug = f'img{num}-rpn'; R = f'{REPO}/videos/{slug}'
+sister = sys.argv[sys.argv.index('--sister') + 1] if '--sister' in sys.argv else pick_sister(REPO, slug); SR = f'{REPO}/videos/{sister}'
 snum = re.search(r'img(\d+)', sister).group(1)
+SG = os.path.expanduser(f'~/Movies/FCP/{sister}-graphics'); G = os.path.expanduser(f'~/Movies/FCP/{slug}-graphics')
+lut = sorted((f for f in os.listdir(SG) if f.endswith('.cube')), key=lambda f: (not f.startswith(f'img{snum}'), f)) if os.path.isdir(SG) else []
+if not lut and not os.path.exists(f'{G}/{slug}.cube'):   # finish.py grades with it, so stop before the paid transcript
+    sys.exit(f'No .cube grade in {SG}. Pass --sister with a build that has one, or save a grade as {G}/{slug}.cube.')
 for d in ('scripts', 'edit', 'audio', 'assets/logos', 'assets/burst', 'assets/dl', 'assets/cards', 'renders', 'fcp'): os.makedirs(f'{R}/{d}', exist_ok=True)
-G = os.path.expanduser(f'~/Movies/FCP/{slug}-graphics'); os.makedirs(G, exist_ok=True)
+os.makedirs(G, exist_ok=True)
 # FCP 13 showed "Missing Plug-in" on a QuickTime-exported H.264 MOV (IMG_1827: audio track first + 5 mebx metadata tracks)
 # and may not be allowed to read ~/Desktop. So every reel cuts from a lossless remux next to the graphics: video + audio only.
 clean = f'{G}/IMG_{num}_clean.MOV'
 if not os.path.exists(clean):
     subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', src, '-map', '0:v:0', '-map', '0:a:0', '-c', 'copy', '-map_metadata', '0', '-movflags', '+faststart', clean], check=True)
-for f in 'transcribe cut layout faces kit build finish audio assets stills'.split():
+for f in NEEDS:
     s = open(f'{SR}/scripts/{f}.py').read()
     s = s.replace(f'IMG_{snum}', f'IMG_{num}').replace(f'img{snum}', f'img{num}')
     s = re.sub(r"'/private/tmp/claude-501/[^']*/scratchpad'", "os.path.expanduser('~/.cache/fast-rpn')", s)
     s = re.sub(r"'/Users/harnoor/[^']*/IMG_%s\.MOV'" % num, lambda m: repr(clean), s)   # sister's source path, wherever it lived
     open(f'{R}/scripts/{f}.py', 'w').write(s)
-for f in os.listdir(f'{SR}/assets/logos'): shutil.copy2(f'{SR}/assets/logos/{f}', f'{R}/assets/logos/')
-lut = [f for f in os.listdir(os.path.expanduser(f'~/Movies/FCP/{sister}-graphics')) if f.endswith('.cube')]
-if lut: shutil.copy2(os.path.expanduser(f'~/Movies/FCP/{sister}-graphics/{lut[0]}'), f'{G}/{slug}.cube')
+for f in os.listdir(f'{SR}/assets/logos') if os.path.isdir(f'{SR}/assets/logos') else []: shutil.copy2(f'{SR}/assets/logos/{f}', f'{R}/assets/logos/')
+if lut: shutil.copy2(f'{SG}/{lut[0]}', f'{G}/{slug}.cube')
 run = lambda *c: subprocess.run(c, check=True)
 run('ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', src, '-ac', '1', '-ar', '16000', f'{R}/audio/src16k.wav')
 run('ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', src, '-vn', '-c:a', 'aac', '-b:a', '128k', f'{R}/audio/src.m4a')
 if not os.path.exists(f'{R}/edit/transcript.json'):
-    run(sys.executable, f'{R}/scripts/transcribe.py', f'{R}/audio/src.m4a', f'{R}/edit/transcript.json')
+    run(sys.executable, f'{_here}/transcribe.py', f'{R}/audio/src.m4a', f'{R}/edit/transcript.json')
 W = json.load(open(f'{R}/edit/transcript.json'))['words']
 print('\n' + ' '.join(f"{i}:{w['w']}@{w['s']:.2f}" for i, w in enumerate(W)))
 # frame strip, every 2 s, labelled (object-in-hand beats are full face)

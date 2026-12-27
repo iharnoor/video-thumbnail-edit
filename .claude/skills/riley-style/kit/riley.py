@@ -259,13 +259,6 @@ def tiles(base, items, t=1.0):
     return base
 
 
-def _tracked(d, xy, text, f, fill, track):
-    x, y = xy
-    for ch in text:
-        d.text((x, y), ch, font=f, fill=fill); x += d.textlength(ch, font=f) + track
-    return x
-
-
 def scramble(base, text, xy, t=1.0, size=64, per_char=1.2, settle=10, track=0.04, center=True, accent=None,
              accent_col=(255, 196, 186), out_t=None):
     """Caps label under a tile (Poppins Bold, white, soft shadow). Each letter cycles random glyphs at random sizes,

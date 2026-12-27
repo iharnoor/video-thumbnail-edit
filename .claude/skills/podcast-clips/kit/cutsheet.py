@@ -3,7 +3,6 @@ anything the envelope check flags. Each cell: 10 ms RMS envelope (dB) from 0.5 s
 after; red = ASR word end, blue = the cut (end of the kept piece), green = next word onset, grey = floor +4 dB.
 The kept audio is the white part left of the blue line. Usage: python3 cutsheet.py OUT.png"""
 import os, sys
-import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pieces import build, check, ENV, HOP, W, FPS, floor_at
