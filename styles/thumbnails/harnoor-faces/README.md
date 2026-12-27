@@ -8,6 +8,8 @@ Choose a photo by expression, then by setting or outfit. Keep its original propo
 
 Browse the [contact sheet](../leather-jacket-contact-sheet.jpg) or check the [source timestamps](../leather-jacket-frames.json). There are 36 frames and five separate cutouts.
 
+One later photo, not on the contact sheet: [Skeptical - Leather Jacket 04 - Hand on Chin.jpg](Skeptical%20-%20Leather%20Jacket%2004%20-%20Hand%20on%20Chin.jpg) (1114 × 2000), eyebrows raised, in front of the landscape painting.
+
 ## Portraits and thumbnail crops
 
 | Photo | Pixels |
