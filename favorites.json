@@ -231,7 +231,7 @@
     "name": "warm & witty",
     "default": true,
     "spec": ".claude/skills/warm-witty-style/SKILL.md",
-    "reference": "videos/travelopod/",
+    "reference": "https://github.com/iharnoor/video-thumbnail-edit/tree/9ed069a/videos/travelopod",
     "palette": {
       "stickyYellow": "#FFE066",
       "tomato": "#FF5D4A",

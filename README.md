@@ -217,7 +217,7 @@ One of my styles. **No style is the default (Dec 8, 2026):** each video gets the
 - **Grade:** a light corrective LUT that cools the warm indoor cast, on an FCP **adjustment layer** (Look Grade title plus Custom LUT) under the visuals.
 - **Deliverables:** an FCPXML (cuts, stickers, captions, music and SFX on separate lanes), a `.cube` LUT, an `.srt` and a preview MP4.
 
-Full spec for agents: [.claude/skills/warm-witty-style/SKILL.md](.claude/skills/warm-witty-style/SKILL.md). The reference build is a sponsored reel with its full toolkit: [videos/travelopod/](videos/travelopod/).
+Full spec for agents: [.claude/skills/warm-witty-style/SKILL.md](.claude/skills/warm-witty-style/SKILL.md). The reference build, a sponsored reel with its full toolkit, is kept in git history: [videos/travelopod/](https://github.com/iharnoor/video-thumbnail-edit/tree/9ed069a/videos/travelopod).
 
 ## Alternative style: editorial
 

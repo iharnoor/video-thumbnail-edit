@@ -4,7 +4,7 @@ Moved word for word from [AGENTS.md](../../AGENTS.md). The shared rules there st
 
 ## Warm & witty (one of the styles)
 
-Load [.claude/skills/warm-witty-style/SKILL.md](../../.claude/skills/warm-witty-style/SKILL.md) when it's the pick. It holds the full spec: palette, type, caption style, signature moves, pacing, sound, grade and deliverables. The reference build is [videos/travelopod/](../../videos/travelopod/).
+Load [.claude/skills/warm-witty-style/SKILL.md](../../.claude/skills/warm-witty-style/SKILL.md) when it's the pick. It holds the full spec: palette, type, caption style, signature moves, pacing, sound, grade and deliverables. The reference build is kept in git history: [videos/travelopod/](https://github.com/iharnoor/video-thumbnail-edit/tree/9ed069a/videos/travelopod).
 
 In short:
 - Make it visual, not text-heavy. Prefer **animated generic UI cards that act out the line** (fare ticker, itinerary, calendar, call screen, lock screen, comment box) over word pills. Put them in the chest band under the chin, timed to the payoff words; captions sit above the head.

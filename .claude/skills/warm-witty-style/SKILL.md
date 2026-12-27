@@ -1,11 +1,11 @@
 ---
 name: warm-witty-style
-description: Harnoor's "warm & witty" video style: animated generic UI cards that act out the line, lowercase Poppins captions with a sky-blue pill, paper boards. One of his styles, not a default (Dec 8, 2026). Use when he asks for it, or when it fits best: sponsored ads, travel and consumer stories that UI cards can act out. Covers the look, captions, motion, sound, music, grade, full-screen boards, split-screen UI visuals, and the reference toolkit in videos/travelopod/.
+description: Harnoor's "warm & witty" video style: animated generic UI cards that act out the line, lowercase Poppins captions with a sky-blue pill, paper boards. One of his styles, not a default (Dec 8, 2026). Use when he asks for it, or when it fits best: sponsored ads, travel and consumer stories that UI cards can act out. Covers the look, captions, motion, sound, music, grade, full-screen boards, split-screen UI visuals, and the reference toolkit (kept in git history).
 ---
 
 # Warm & witty
 
-One of Harnoor's styles. Since Dec 8, 2026 no style is the default, so pick this when he asks for it or when it fits the video best (AGENTS.md, **Picking a style**). The full reference build is **videos/travelopod/**: a sponsored 9:16 talking-head reel, Oct 2026.
+One of Harnoor's styles. Since Dec 8, 2026 no style is the default, so pick this when he asks for it or when it fits the video best (AGENTS.md, **Picking a style**). The reference build was a sponsored 9:16 talking-head reel, Oct 2026. Its folder, `videos/travelopod/`, was removed on Dec 27, 2026 and lives on in git history: [last version](https://github.com/iharnoor/video-thumbnail-edit/tree/9ed069a/videos/travelopod). To reuse its scripts, sounds or LUT, run `git archive 9ed069a videos/travelopod | tar -x -C <new project folder>` from the repo root. The `videos/travelopod/` paths below refer to that copy.
 
 **Core idea:** visual, not text-heavy. Show results as objects (stickers, drawings, UI) instead of sentences. **Default to an animated generic UI card that acts out the line** (a fare that counts up, an itinerary whose layover stretches, a calendar where the flight drags earlier, an incoming call, a 2 AM lock screen, a comment box typing the keyword). Use a word pill only when no UI can show the idea. **No sticky notes or handwritten text asides.** Harnoor's dry aside becomes a **visual aside**: a small drawn object, icon or mini illustration with a label of 3 words at most (see signature move 2). Harnoor is the builder who tries things, with dry asides told in pictures and a recurring verdict sticker.
 
@@ -141,7 +141,7 @@ Shared rules and the measurements behind them: [What makes it premium](../../../
    Validate it against FCP's DTD (`/Applications/Final Cut Pro.app/Contents/Frameworks/Interchange.framework/Versions/A/Resources/FCPXMLv1_14.dtd`; copy it to a path without spaces first).
 3. The LUT, `captions.srt`, and a `project.md` log.
 
-## Workflow and toolkit (`videos/travelopod/scripts/`)
+## Workflow and toolkit (`videos/travelopod/scripts/`, from git history)
 
 Paths at the top of each script are project-specific. Point `E`/`SRC` at the new project's `edit/` folder.
 
