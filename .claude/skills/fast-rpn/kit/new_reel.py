@@ -26,7 +26,7 @@ num = re.search(r'IMG_(\d+)', src).group(1); slug = f'img{num}-rpn'; R = f'{REPO
 sister = sys.argv[sys.argv.index('--sister') + 1] if '--sister' in sys.argv else pick_sister(REPO, slug); SR = f'{REPO}/videos/{sister}'
 snum = re.search(r'img(\d+)', sister).group(1)
 SG = os.path.expanduser(f'~/Movies/FCP/{sister}-graphics'); G = os.path.expanduser(f'~/Movies/FCP/{slug}-graphics')
-lut = sorted(f for f in os.listdir(SG) if f.endswith('.cube')) if os.path.isdir(SG) else []
+lut = sorted((f for f in os.listdir(SG) if f.endswith('.cube')), key=lambda f: (not f.startswith(f'img{snum}'), f)) if os.path.isdir(SG) else []
 if not lut and not os.path.exists(f'{G}/{slug}.cube'):   # finish.py grades with it, so stop before the paid transcript
     sys.exit(f'No .cube grade in {SG}. Pass --sister with a build that has one, or save a grade as {G}/{slug}.cube.')
 for d in ('scripts', 'edit', 'audio', 'assets/logos', 'assets/burst', 'assets/dl', 'assets/cards', 'renders', 'fcp'): os.makedirs(f'{R}/{d}', exist_ok=True)
