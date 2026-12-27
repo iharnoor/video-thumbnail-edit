@@ -17,6 +17,7 @@ Codex reads only the first 32 KB of this file, so job-specific rules live in `do
 | Writing or editing FCPXML, updating a project he re-exported, replacing audio, or missing source media | [docs/rules/final-cut.md](docs/rules/final-cut.md) |
 | Boards, a premium or profile-open reel, X or YouTube posts, or the Edits app | [docs/rules/reels.md](docs/rules/reels.md) |
 | Any thumbnail | [docs/rules/thumbnails.md](docs/rules/thumbnails.md) |
+| Harnoor types "/detailed" or asks for a detailed or professional-quality pass | [.claude/skills/detailed/SKILL.md](.claude/skills/detailed/SKILL.md), on top of the rows above |
 
 ## Never skip these
 
