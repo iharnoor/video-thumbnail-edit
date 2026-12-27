@@ -3,7 +3,7 @@ Generic content only (no brands, no faces). Run: python sample.py"""
 import os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, os.path.dirname(__file__))
-from papercard import PaperCard, Mark, motion, INK, MUTED, GREEN_INK, RED_PEN
+from papercard import PaperCard, Mark, INK, MUTED, GREEN_INK, RED_PEN
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../../..')) + '/'
 OUT = ROOT + 'styles/samples/premium-paper-cards/'

@@ -4,7 +4,7 @@ Every card here is drawn placeholder art ("sample lesson", made-up numbers) and 
 silhouette. In a real build the cards are the real product screenshots and the lower half is Harnoor."""
 import sys; sys.path.insert(0, sys.argv[1] + '/.claude/skills/toybox-style/kit')
 import toybox as tb
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
 OUT, SHOT = sys.argv[2], sys.argv[3]
 MONO = tb.font(tb.CHIP_FONT, 30)
