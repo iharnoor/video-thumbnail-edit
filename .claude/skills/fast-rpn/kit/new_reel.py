@@ -15,15 +15,22 @@ src = os.path.abspath(os.path.expanduser(sys.argv[1]))
 NEEDS = 'cut layout faces kit build finish audio assets stills'.split()
 def pick_sister(repo, own):
     """img1843-rpn when this machine has it, else the newest complete RPN build. It isn't in git, so a fresh clone has no copy."""
+    fcp = os.path.expanduser('~/Movies/FCP')
+    has_lut = lambda d: os.path.isdir(f'{fcp}/{d}-graphics') and any(f.endswith('.cube') for f in os.listdir(f'{fcp}/{d}-graphics'))
     ok = [d for d in os.listdir(f'{repo}/videos') if re.fullmatch(r'img\d+-rpn', d) and d != own
           and all(os.path.exists(f'{repo}/videos/{d}/scripts/{f}.py') for f in NEEDS)]
     if not ok: sys.exit(f'No complete imgNNNN-rpn build in {repo}/videos to copy. Pass --sister.')
+    ok = [d for d in ok if has_lut(d)] or ok
     return 'img1843-rpn' if 'img1843-rpn' in ok else max(ok, key=lambda d: os.path.getmtime(f'{repo}/videos/{d}/scripts/build.py'))
 num = re.search(r'IMG_(\d+)', src).group(1); slug = f'img{num}-rpn'; R = f'{REPO}/videos/{slug}'
 sister = sys.argv[sys.argv.index('--sister') + 1] if '--sister' in sys.argv else pick_sister(REPO, slug); SR = f'{REPO}/videos/{sister}'
 snum = re.search(r'img(\d+)', sister).group(1)
+SG = os.path.expanduser(f'~/Movies/FCP/{sister}-graphics'); G = os.path.expanduser(f'~/Movies/FCP/{slug}-graphics')
+lut = sorted(f for f in os.listdir(SG) if f.endswith('.cube')) if os.path.isdir(SG) else []
+if not lut and not os.path.exists(f'{G}/{slug}.cube'):   # finish.py grades with it, so stop before the paid transcript
+    sys.exit(f'No .cube grade in {SG}. Pass --sister with a build that has one, or save a grade as {G}/{slug}.cube.')
 for d in ('scripts', 'edit', 'audio', 'assets/logos', 'assets/burst', 'assets/dl', 'assets/cards', 'renders', 'fcp'): os.makedirs(f'{R}/{d}', exist_ok=True)
-G = os.path.expanduser(f'~/Movies/FCP/{slug}-graphics'); os.makedirs(G, exist_ok=True)
+os.makedirs(G, exist_ok=True)
 # FCP 13 showed "Missing Plug-in" on a QuickTime-exported H.264 MOV (IMG_1827: audio track first + 5 mebx metadata tracks)
 # and may not be allowed to read ~/Desktop. So every reel cuts from a lossless remux next to the graphics: video + audio only.
 clean = f'{G}/IMG_{num}_clean.MOV'
@@ -36,9 +43,7 @@ for f in NEEDS:
     s = re.sub(r"'/Users/harnoor/[^']*/IMG_%s\.MOV'" % num, lambda m: repr(clean), s)   # sister's source path, wherever it lived
     open(f'{R}/scripts/{f}.py', 'w').write(s)
 for f in os.listdir(f'{SR}/assets/logos') if os.path.isdir(f'{SR}/assets/logos') else []: shutil.copy2(f'{SR}/assets/logos/{f}', f'{R}/assets/logos/')
-SG = os.path.expanduser(f'~/Movies/FCP/{sister}-graphics')
-lut = [f for f in os.listdir(SG) if f.endswith('.cube')] if os.path.isdir(SG) else []
-if lut: shutil.copy2(os.path.expanduser(f'~/Movies/FCP/{sister}-graphics/{lut[0]}'), f'{G}/{slug}.cube')
+if lut: shutil.copy2(f'{SG}/{lut[0]}', f'{G}/{slug}.cube')
 run = lambda *c: subprocess.run(c, check=True)
 run('ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', src, '-ac', '1', '-ar', '16000', f'{R}/audio/src16k.wav')
 run('ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', src, '-vn', '-c:a', 'aac', '-b:a', '128k', f'{R}/audio/src.m4a')

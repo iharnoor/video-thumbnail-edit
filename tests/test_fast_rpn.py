@@ -35,6 +35,16 @@ class Setup(unittest.TestCase):
             self.assertIn('Pass --sister', r.stderr)
             self.assertEqual(os.listdir(f'{repo}/videos'), [])
 
+    def test_missing_grade_stops_before_any_work(self):
+        with tempfile.TemporaryDirectory() as repo:
+            d = Path(repo, 'videos/img0001-rpn/scripts'); d.mkdir(parents=True)
+            for f in 'cut layout faces kit build finish audio assets stills'.split():
+                (d / f'{f}.py').write_text('')
+            r = subprocess.run([sys.executable, KIT / 'new_reel.py', '/x/IMG_9999.MOV'], capture_output=True, text=True,
+                               env={**os.environ, 'FAST_RPN_REPO': repo, 'HOME': repo})
+            self.assertIn('No .cube grade', r.stderr)
+            self.assertEqual(os.listdir(f'{repo}/videos'), ['img0001-rpn'])
+
     def test_no_machine_specific_repo_path(self):
         for f in ('new_reel.py', 'run.sh'):
             self.assertNotIn('personal edit', (KIT / f).read_text())
