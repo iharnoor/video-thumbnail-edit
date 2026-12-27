@@ -18,6 +18,7 @@ class ReleaseTests(unittest.TestCase):
         shutil.copytree(ROOT / 'docs', self.root / 'docs')
         for name in ('font-downloads.json', 'favorites.json', 'free-alternatives.json'):
             shutil.copy(ROOT / name, self.root / name)
+        self.assets = len(json.loads((ROOT / 'font-downloads.json').read_text()))
 
     def mutate(self, name, change):
         path = self.root / name
@@ -26,7 +27,7 @@ class ReleaseTests(unittest.TestCase):
         path.write_text(json.dumps(data))
 
     def test_real_catalog(self):
-        self.assertEqual(len(validate(self.root)), 36)
+        self.assertEqual(len(validate(self.root)), self.assets)
 
     def test_corruption_with_same_length(self):
         path = self.root / 'fonts/poppins/Poppins-Bold.ttf'
@@ -87,7 +88,7 @@ class ReleaseTests(unittest.TestCase):
         with zipfile.ZipFile(first) as archive:
             self.assertIsNone(archive.testzip())
             self.assertNotIn('private-video.mov', archive.namelist())
-            self.assertEqual(len(archive.namelist()), 41)
+            self.assertEqual(len(archive.namelist()), self.assets + 5)  # fonts and licences, plus 3 catalogs, README.md and SHA256SUMS
             for line in archive.read('SHA256SUMS').decode().splitlines():
                 digest, name = line.split('  ', 1)
                 self.assertEqual(hashlib.sha256(archive.read(name)).hexdigest(), digest)
