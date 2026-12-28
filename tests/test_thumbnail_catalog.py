@@ -25,6 +25,7 @@ NEW_SLUGS = (
     'podcast-dual-logo-row',
     'github-repo-peeking-subject',
     'peeling-app-icon-reveal',
+    'pointing-stacked-boxes',
 )
 
 

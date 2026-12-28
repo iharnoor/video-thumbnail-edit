@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Fourteen layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
+Layouts saved for consideration. Add new templates here, not in SKILL.md. The rules in [SKILL.md](../SKILL.md) apply to all of them.
 
 ## Whiteboard Doodle Split · for consideration
 
@@ -169,3 +169,16 @@ The reference is a faceless tactile icon-reveal. When generating a thumbnail for
 - **Face.** Harnoor's own, on the side or peeking in, unless he asks for a faceless variant. The giant word never crosses his eyes or mouth.
 - **Type.** Giant bold bright-red lowercase sans across the upper half, layered behind the icon tile.
 - **Icon.** A large matte-black rounded-square 3D app-icon tile, a real hand peeling the bottom-right corner to a warm orange-red underglow, and red marker notes: an I-bar, a circle, and a curved arrow.
+
+## Pointing Subject + Stacked White/Red Text Boxes · for consideration
+
+Slug `pointing-stacked-boxes`. Spec: [styles/thumbnails/pointing-stacked-boxes/](../../../../styles/thumbnails/pointing-stacked-boxes/).
+
+The reference is Sajjaad Khader's "JOBS OF THE FUTURE" / "$542,000/YEAR" thumbnail. Layout only. Never paste that face, and never reuse that line or that salary figure. The feed still had a 19:34 badge; it was painted out of the saved reference.
+
+This is not Minimal Studio Statement. That layout puts a two-line statement in left negative space with no boxes. This one stacks a white headline box over a red stat box, and the subject points at them.
+
+- **When to pick it.** A future-facing list, ranking, or one hard number, with a close-up creator pointing at a two-tier stacked claim.
+- **Face.** Harnoor's own, close-up on the left half, smiling or smirking, pointing at the boxes. Never the sample creator's face.
+- **Type.** Bold black uppercase sans in a solid white box, stacked above bold white uppercase sans in a solid bright-red box.
+- **Gesture.** One pointing hand aimed at the stacked boxes. Don't mirror the photo to fix the gaze.

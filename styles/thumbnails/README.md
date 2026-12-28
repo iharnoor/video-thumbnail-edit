@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 29 thumbnail templates](contact-sheet.jpg)
+![All 30 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
 
@@ -37,6 +37,7 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="podcast-dual-logo-row/reference.jpg"><img src="podcast-dual-logo-row/reference.jpg" alt="Two-Host Podcast + Logo Row + Red CTA Box" width="240"></a> | **[Two-Host Podcast + Logo Row + Red CTA Box](podcast-dual-logo-row/README.md)**<br>`podcast-dual-logo-row` | A two-person podcast or interview about getting hired, with both speakers and a row of company logos |
 | <a href="github-repo-peeking-subject/reference.jpg"><img src="github-repo-peeking-subject/reference.jpg" alt="GitHub Repo Proof + Peeking Subject" width="240"></a> | **[GitHub Repo Proof + Peeking Subject](github-repo-peeking-subject/README.md)**<br>`github-repo-peeking-subject` | A GitHub repo video whose proof is the repo path, stars, and forks |
 | <a href="peeling-app-icon-reveal/reference.jpg"><img src="peeling-app-icon-reveal/reference.jpg" alt="Peeling App Icon Reveal + Giant Word Behind" width="240"></a> | **[Peeling App Icon Reveal + Giant Word Behind](peeling-app-icon-reveal/README.md)**<br>`peeling-app-icon-reveal` | A behind-the-scenes or design teardown, shown as a peeling app icon under a giant word |
+| <a href="pointing-stacked-boxes/reference.jpg"><img src="pointing-stacked-boxes/reference.jpg" alt="Pointing Subject + Stacked White/Red Text Boxes" width="240"></a> | **[Pointing Subject + Stacked White/Red Text Boxes](pointing-stacked-boxes/README.md)**<br>`pointing-stacked-boxes` | A future-facing list or ranking, with a close-up creator pointing at a stacked headline and a hard number |
 
 ## Viral formats
 
@@ -65,6 +66,6 @@ Ten formats and a closing example from Sam Gaudet's reel. Layout only.
 ## Add a template
 
 1. Save the picture as `<slug>/reference.jpg`, exactly 1280×720, with notes in `<slug>/README.md`.
-2. Add it to `catalog.json`.
+2. Add it to `catalog.json`. Put its short build notes in the skill's [labeled feed templates](../../.claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md), not in `SKILL.md`, which is close to its 24,000-byte limit.
 3. Unless its status is `approved`, also add its heading and 640×360 still to `viral-formats/viral-thumbnail-formats.excalidraw`.
 4. Run `python3 styles/thumbnails/build_gallery.py`, then `python3 -m unittest discover -s tests`.

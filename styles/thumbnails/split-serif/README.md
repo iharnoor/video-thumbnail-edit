@@ -30,7 +30,7 @@ Measured from the reference at 1280×720.
 - **Face:** his own, from [harnoor-faces](../harnoor-faces/). Start with `Talking - Blazer - Both Hands Raised.png` or `Talking - Indoors - Hand Gesture and Glasses.png`. Studio stills such as `Raised Brow - Beige Shirt - Studio.png` work when the gesture is already in the photo. Don't mirror the photo.
 - **Backdrop:** build the split studio behind him, or grade a real room toward teal on one side and warm ochre on the other. Keep the light warm on the face.
 - **Type:** Playfair Display (`fonts/playfairdisplay/PlayfairDisplay[wght].ttf`) at a high weight, white, sentence case. Instrument Serif is the fallback. No Poppins, no outline, no drop-shadow shout.
-- **Line:** a new question from his own video that the video backs up. Don't reuse "Why is AI moving so fast?"
+- **Line:** a new question from his own video that the video backs up, 6 words at most. Don't reuse "Why is AI moving so fast?"
 - **Check:** both stacks and his expression should all read at 160 px wide.
 
 The shared canvas, file size and margin rules are in the [thumbnail skill](../../../.claude/skills/viral-thumbnail-formats/SKILL.md).
