@@ -1,6 +1,6 @@
 ---
 name: witteveen-style
-description: 'Use when Harnoor says the Sam Witteveen style, "the Witteveen style" or Midnight Board, or for a faceless, narrated 16:9 long-form explainer.'
+description: 'Use when Harnoor says the Sam Witteveen style, "the Witteveen style", Midnight Board or "the dark board", or for a faceless, narrated 16:9 long-form explainer.'
 ---
 
 # Midnight Board (long form, 16:9; Sam Witteveen reference)

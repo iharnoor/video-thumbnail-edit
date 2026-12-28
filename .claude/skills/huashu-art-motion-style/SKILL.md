@@ -1,6 +1,6 @@
 ---
 name: huashu-art-motion-style
-description: 'Use only when Harnoor names Huashu, "the moving paintings style" or "a painting that moves", or picks it from hand-drawn-style.'
+description: 'Use only when Harnoor names Huashu, "the moving paintings style", "the art history style" or "a painting that moves", or picks it from hand-drawn-style.'
 ---
 
 # Huashu Art Motion (outside style)

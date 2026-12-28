@@ -94,6 +94,26 @@ class Skills(unittest.TestCase):
                             rf"(?<!\w){re.escape(re.sub(r'^the | (style|look)$', '', q.lower().replace('-', ' ')))}(?!\w)", row)]
         self.assertEqual(missing, [])
 
+    def test_plain_triggers_are_in_the_description_and_the_table(self):
+        """The quoted-phrase check can't see triggers written without quotes, so list those here."""
+        rows, missing = self.routing_rows(), []
+        for name, words in {
+            'fast-rpn': ['quick RPN', 'fast RPN', 'fast reel'],
+            'match-cut-intro': ['match cut', 'match intro', 'image burst'],
+            'premium-paper-cards': ['torn paper', 'paper cards'],
+            'podcast-clips': ['podcast', 'interview', 'two-person'],
+            'golden-vlog-style': ['vlog', 'trip', 'party'],
+            'avatar-video': ['avatar', 'digital twin', 'talking-head'],
+            'telepathy-style': ['Telepathy', 'Telepath UI', 'gesture-driven'],
+            'huashu-art-motion-style': ['Huashu', 'the art history style'],
+            'witteveen-style': ['Midnight Board', 'the dark board'],
+        }.items():
+            row = ' '.join(r for r in rows if f'`{name}`' in r).replace(f'`{name}`', '')
+            line = re.search(r'(?m)^description: (.*)$', self.skills[name]).group(1)
+            missing += [f'{name}: {w} ({where})' for w in words for where, text in (('table', row), ('description', line))
+                        if w.lower() not in text.lower()]
+        self.assertEqual(missing, [])
+
     def test_thinking_orbs_are_reachable_from_the_script(self):
         """The orb rule depends on what the script says, so the entry point has to name those words."""
         row = next(r for r in RULES.read_text().splitlines() if r.startswith('|') and 'Thinking Orbs' in r)
