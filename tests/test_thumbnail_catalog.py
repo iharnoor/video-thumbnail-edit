@@ -24,6 +24,7 @@ NEW_SLUGS = (
     'split-salary-bridge',
     'podcast-dual-logo-row',
     'github-repo-peeking-subject',
+    'peeling-app-icon-reveal',
 )
 
 
@@ -113,6 +114,12 @@ class ThumbnailCatalog(unittest.TestCase):
         github = (ROOT / 'styles/thumbnails/github-repo-peeking-subject/README.md').read_text()
         self.assertIn("Harnoor's own face, peeking up from the bottom edge", github)
         self.assertIn('looking upward at the repo title', github)
+
+    def test_peeling_icon_keeps_harnoor_face_unless_faceless(self):
+        text = (ROOT / 'styles/thumbnails/peeling-app-icon-reveal/README.md').read_text()
+        self.assertIn('faceless variant', text)
+        self.assertIn('peeking in', text)
+        self.assertIn('on the side', text)
 
 
 if __name__ == '__main__':

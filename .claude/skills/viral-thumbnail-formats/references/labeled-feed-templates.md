@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Thirteen layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
+Fourteen layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
 
 ## Whiteboard Doodle Split · for consideration
 
@@ -156,3 +156,16 @@ The reference is CyberFlow's "github/reverse-engineer" thumbnail. Layout only. N
 - **Face.** Replace the peeking anime character with Harnoor's own face, peeking up from the bottom edge and looking upward at the repo title. Never the sample creator's face.
 - **Type.** Huge bold black repo path across the top, underlined in red, with a stars and forks strip directly underneath.
 - **Backdrop.** The real GitHub repo page from his video.
+
+## Peeling App Icon Reveal + Giant Word Behind · for consideration
+
+Slug `peeling-app-icon-reveal`. Spec: [styles/thumbnails/peeling-app-icon-reveal/](../../../../styles/thumbnails/peeling-app-icon-reveal/).
+
+The reference is Enrico Tartarotti's "behind" thumbnail for the Linear behind-the-scenes video. Layout only. Never reuse that line, that Linear mark, or that hand. The feed still had a 32:56 badge; it was painted out of the saved reference.
+
+The reference is a faceless tactile icon-reveal. When generating a thumbnail for Harnoor's channel, composite Harnoor's face on the side or peeking in beside the peeling icon unless he explicitly asks for a faceless variant.
+
+- **When to pick it.** A behind-the-scenes, design teardown, or product reveal carried by one tactile object.
+- **Face.** Harnoor's own, on the side or peeking in, unless he asks for a faceless variant. The giant word never crosses his eyes or mouth.
+- **Type.** Giant bold bright-red lowercase sans across the upper half, layered behind the icon tile.
+- **Icon.** A large matte-black rounded-square 3D app-icon tile, a real hand peeling the bottom-right corner to a warm orange-red underglow, and red marker notes: an I-bar, a circle, and a curved arrow.
