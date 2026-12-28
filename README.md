@@ -41,6 +41,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 
 | Storyboard | Style | Say |
 | --- | --- | --- |
+| <a href="styles/storyboards/explainer.jpg"><img src="styles/storyboards/explainer.jpg" alt="Explainer storyboard" width="150"></a> | [Explainer](#explainer) | Explainer · default for presenter-led videos |
 | <a href="styles/storyboards/warm-witty.jpg"><img src="styles/storyboards/warm-witty.jpg" alt="Warm & witty storyboard" width="150"></a> | **[Warm & witty](.claude/skills/warm-witty-style/SKILL.md)**<br>Lowercase Poppins captions above the head, sky-blue key-word pill, animated UI cards in the chest band. | "warm and witty" |
 | <a href="styles/storyboards/split-stage.jpg"><img src="styles/storyboards/split-stage.jpg" alt="Split Stage, favourite storyboard" width="150"></a> | **[Split Stage, favourite](.claude/skills/split-stage-style/SKILL.md)**<br>Light stage on top with blue-outlined real pages; face low in the Kallaway card; blue Playfair italic key word. | "my fav style", Nick Saraev, Split Stage |
 | <a href="styles/storyboards/telepathy.jpg"><img src="styles/storyboards/telepathy.jpg" alt="Telepathy storyboard" width="150"></a> | **[Telepathy](.claude/skills/telepathy-style/SKILL.md)**<br>Alternate half-screen controls above the speaker with full-screen gestures and text selections. | Telepathy, Telepath UI |
@@ -109,6 +110,10 @@ The Rising Curve pair uses Harnoor’s own portrait. The viral formats collectio
 Credits: the outside-style sheets name their tool and licence on the sheet. anidoodle is Apache-2.0 (© 2026 Alex Greenshpun), huashu-art-motion is MIT, and the lemo-opuscar demo stills are CC BY 4.0 (Lemo-Opuscar by Lemomo (LemoLab)). The claude-animated-shorts panels are hand-drawn mocks; none of its reference frames are used.
 
 ## Style gallery
+
+[**Explainer**](#explainer) is the default for most presenter-led videos.
+
+<img src="styles/screenshots/explainer.jpg" alt="Explainer with a floating price comparison" width="180">
 
 Every named style, with a frame from its reference build. Click a name for its spec. All of them follow the shared checklist in [What makes it premium](#what-makes-it-premium).
 
@@ -201,11 +206,19 @@ On Nov 9, 2026 I asked for every style to be lifted to the level of two creators
 
 **Not measured:** what the references' music tracks and effects actually are, the RPN bed's tempo, either creator's voice chain (EQ, compressor and de-noise settings), and anything about how they sound on a phone speaker. Tempo ranges, instruments and the per-minute caps in each style are my editing judgement on top of the measurements. Two references is a small sample.
 
+## Explainer
+
+<img src="styles/screenshots/explainer.jpg" alt="Steady camera with the source below my face" width="270">
+
+My default for most presenter-led videos. I stay in place while the evidence appears below my face. My captions stay clear of the graphics. Explicit style requests and specialized formats still take priority.
+
+[Style guide](.claude/skills/explainer-style/SKILL.md) · [Storyboard](styles/storyboards/explainer.jpg)
+
 ## Main style: warm & witty
 
 <img src="styles/screenshots/warm-witty.jpg" alt="Warm & witty: Zoox reel" width="270">
 
-One of my styles. **No style is the default (Dec 8, 2026):** each video gets the style that suits it best, picked by fit unless I name one (see AGENTS.md, *Picking a style*). It's visual, not text-heavy. I'm the builder who actually tries things.
+An alternative for playful stories and UI-driven scenes.
 
 - **Animated UI cards first:** generic UI that acts out the line, such as a fare that counts up, an itinerary whose layover stretches, a calendar where the flight drags earlier, an incoming-call screen, a 2 AM lock screen, or a comment box typing the keyword.
 - **Stickers over the footage** where UI can't show the idea, in the chest band under my chin (captions sit above my head), each landing on its payoff word:

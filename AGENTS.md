@@ -59,9 +59,11 @@ Codex reads only the first 32 KB of this file, so job-specific rules live in `do
 - Give dialogue, music and each sound cue independent controls. Mute duplicate camera and screen audio when using cleaned dialogue.
 - Validate the XML against Final Cut's installed DTD. Open a new version and verify the actual timeline contains separate source clips, titles and audio. Check the first frame, a split shot and the reveal. A rendered preview only verifies the export.
 
-## Picking a style: best fit, no default
+## Picking a style
 
-**No style is the default (Harnoor, Dec 8, 2026: "don't have default styles like warm or witty pick based on best suitability from now").** When he names a style, use it. When he doesn't, pick the style that best suits the video's content, footage and tone from all the styles below. Don't ask him to choose. Say in one line which style you picked and why, write it in `project.md`, then build. A rough guide:
+Use [Explainer](.claude/skills/explainer-style/SKILL.md) by default for most presenter-led videos, especially shorts. Keep Harnoor in a steady full-width shot with graphics over the chest below his face. This is a single camera composition. The split-screen rules only apply when a split is chosen.
+
+Follow a named style or an existing approved project first. For formats that need a different layout, including long walkthroughs, screen-only demos and faceless pieces, choose by fit. Record the choice in project.md. Use the alternatives below when appropriate.
 - **Screen recordings or real pages carry the proof** (tools, demos, data): Sky Blue Split, RPN, Split Stage or Dark Stage.
 - **A news or explainer reel with few screens of his own:** Mist Board, Graph Paper or Proof Stack.
 - **Sponsored, travel or consumer stories that UI cards can act out:** warm & witty.
