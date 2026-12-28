@@ -22,6 +22,6 @@ Every numbered JPEG is exactly **1280×720** (16:9), cropped to the thumbnail ar
 
 `contact-sheet.jpg` is an index of those eleven files, each placed at 16:9. The numbered files are the references.
 
-`viral-thumbnail-formats.excalidraw` is the reference board: every format, with its number, name, a short layout recipe, and the still at 640×360 (16:9, not stretched). Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app.
+`viral-thumbnail-formats.excalidraw` is the reference board: every format, with its number, name, a short layout recipe, and the still at 640×360 (16:9, not stretched). Split Serif, saved for consideration, sits on the same board at 640×360. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app.
 
 The build rules are in [`.claude/skills/viral-thumbnail-formats/SKILL.md`](../../../.claude/skills/viral-thumbnail-formats/SKILL.md).

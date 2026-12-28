@@ -1,6 +1,6 @@
 ---
 name: viral-thumbnail-formats
-description: YouTube thumbnail layouts from Sam Gaudet's Instagram reel "10/10 Viral Thumbnail Formats" (@sam.gaudet, 5 Dec 2026). Use when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or one of these formats by name — Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object (the reel's label is spelled "Mistery Object"), Split Screen, Triple Split Screen, Visual Graph, or Combine Them. Also covers Dark Statement (dark room, serious face, one logo, a two-line sentence), which is saved for consideration. Every thumbnail uses Harnoor's own face from styles/thumbnails/harnoor-faces/. The Gaudet stills are layout references only. A thumbnail design reference, not a Final Cut edit style, and it does not replace warm & witty for the reel.
+description: YouTube thumbnail layouts from Sam Gaudet's Instagram reel "10/10 Viral Thumbnail Formats" (@sam.gaudet, 5 Dec 2026). Use when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or one of these formats by name — Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object (the reel's label is spelled "Mistery Object"), Split Screen, Triple Split Screen, Visual Graph, or Combine Them. Also covers Dark Statement (dark room, serious face, one logo, a two-line sentence) and Split Serif (centred talking portrait, complementary split studio, white editorial serif split across the head), both saved for consideration. Every thumbnail uses Harnoor's own face from styles/thumbnails/harnoor-faces/. The Gaudet stills and the Split Serif still are layout references only. A thumbnail design reference, not a Final Cut edit style, and it does not replace warm & witty for the reel.
 ---
 
 # Viral thumbnail formats
@@ -19,11 +19,24 @@ For the white background, right-facing leather jacket portrait, red headline blo
 
 For news or opinion videos, consider the [Dark Statement layout](../../../styles/thumbnails/dark-statement/README.md): a dark room, his serious face on the right, one company logo and a short two-line sentence on the left. Harnoor hasn’t approved a thumbnail in it yet.
 
+## Split Serif · for consideration
+
+For a calm explainer or a "why" question, consider the [Split Serif layout](../../../styles/thumbnails/split-serif/README.md). Harnoor hasn’t approved a thumbnail in it yet.
+
+The reference is the `@claude` (Anthropic) YouTube thumbnail "Why is AI moving so fast?". It is a layout reference only. Never paste that face, and never reuse that line.
+
+- **When to pick it.** A studio talking-head where the question is the hook. Skip it for charts, rankings, product demos and loud claims.
+- **Backdrop.** Complementary split studio: deep teal-blue on the left (`#2A4F63`), warm mustard-ochre wall and soft window light on the right (`#A4845B`). The architectural edge sits behind the head. Warm dark furniture in the foreground for depth.
+- **Face.** Harnoor's own, centred, mid-chest up, eye-level, about 40% of the width, hands and a small gesture in frame. Start with `Talking - Blazer - Both Hands Raised.png` or `Talking - Indoors - Hand Gesture and Glasses.png`. Don't mirror.
+- **Type.** White editorial serif, Playfair Display (`fonts/playfairdisplay/PlayfairDisplay[wght].ttf`) at a high weight, about 96–110 px. Instrument Serif is the fallback. This format is the exception to the Poppins rule. No outline, no pill, no arrow, no emoji.
+- **Line.** 6 words at most, split across the head. Left stack right-aligned toward the hair. Right stack left-aligned. A letter may tuck behind hair or a shoulder. Words never cross the eyes or the mouth.
+- **Check.** Both stacks and his expression read at 160 px wide. Keep the bottom-right 200×80 clear.
+
 ## His face, every thumbnail
 
 Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/): his face large on one side, the object or the screen on the other, one short line.
 
-The Sam Gaudet stills are style references only. Never treat those sample faces as Harnoor, and never paste one of them in as his photo.
+The Sam Gaudet stills, the Dark Statement still and the Split Serif still are style references only. Never treat those sample faces as Harnoor, and never paste one of them in as his photo.
 
 Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio.
 
@@ -46,7 +59,7 @@ A style learned from a creator gives the structure. His thumbnail uses his palet
 | Read test | The idea has to land at **160 px** wide (the sidebar). If it doesn't, remove a word or a device. |
 | Words | **6 words** on the image at most, besides numbers, years, a one-word source credit, and the one-word rank labels on Levels. The Levels bottom title still counts toward the six. |
 | Type sizes | Three only, and every size in a recipe sits in one of these bands. **Display** 96–150 px (the shout). **Secondary** 48–80 px (titles, years, captions, rank numbers). **Labels** 14–36 px (roles, diagram words, a quiet corner title, a source line). |
-| Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, when the format asks for it, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). |
+| Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, when the format asks for it, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). Split Serif is the exception: white Playfair Display, or Instrument Serif, with no outline. |
 | Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. |
 | Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. |
 | Margin | 40 px. Nothing important in the bottom-right **200×80**, where a duration chip sits on some YouTube surfaces. |
@@ -68,6 +81,8 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | Three pictures and a command | Triple Split Screen |
 | A process or a chain | Visual Graph |
 | A summary that needs more than one device | Combine Them |
+| A calm why or explainer, studio portrait | Split Serif |
+| News or opinion, one serious sentence | Dark Statement |
 
 ## 1 — Minimal
 
@@ -189,7 +204,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 - **Readable small.** It has to land at 160 px wide. If it doesn't, remove a word or a device before shrinking the type out of its band.
 - **Type clears the face.** Words sit beside the face or in a band that clears the eyes and mouth.
 - **The real thing when he names it.** A chart or a window is the real page or a drawn chart in this layout, not a screenshot of someone else's thumbnail.
-- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder.
+- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`.
 - **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. The badge on the reference stills stays, because cropping it off would break 16:9.
 
 ## References
@@ -199,7 +214,8 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 | [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/) | His face. Native aspect. Use one of these on every thumbnail. |
 | [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/) | Three finished thumbnails that already composite his face. |
 | [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/) | The 10 format stills, Combine Them, an index sheet, and a short credit. Layout only. |
-| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). |
+| [styles/thumbnails/split-serif/](../../../styles/thumbnails/split-serif/) | Split Serif reference, 1280×720. `@claude` / Anthropic layout only. |
+| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Split Serif sits on the same board, also at 640×360. |
 
 Every reference JPEG is exactly **1280×720**. The crop is the thumbnail artwork: no presenter, no reel format label, no YouTube title, avatar, or view count, and no red progress bar. A small duration badge in the corner is leftover player chrome. Leave it. Cropping it off would break 16:9 or clip the art. Do not stretch, pad, letterbox, or re-aspect these files. On the Excalidraw board each still sits in a 640×360 box, the same ratio, so the picture is not stretched.
 
