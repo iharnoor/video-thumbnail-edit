@@ -85,6 +85,91 @@ The reference is an object-only icon pile. When generating a thumbnail for Harno
 - **Type.** Big bold lowercase white sans across the upper third, plus one tilted muted-gold stamp word behind the pile.
 - **Pile.** A dense mound of colourful tilted glossy 3D app icons, topped by one hero icon.
 
+## Code Wall + Puzzled Creator + Floating Tech Logos · for consideration
+
+Slug `code-wall-puzzled-logos`. Spec: [styles/thumbnails/code-wall-puzzled-logos/](../../../../styles/thumbnails/code-wall-puzzled-logos/).
+
+The reference is Andrew Codesmith's "wtf is happening" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had an 8:29 badge and a thin right-edge scrollbar; the saved reference has neither.
+
+- **When to pick it.** A puzzled take on a confusing tech or job-market shift, in front of a code wall.
+- **Face.** Harnoor's own, centred, looking upward, with a puzzled hand-to-face pose. Never the sample creator's face.
+- **Type.** Bold lowercase white sans across the top.
+- **Logos.** Four large tool marks from his video, floated around the head.
+
+## Crash Chart + Slashed Big-Tech Logos + Red Highlight Word · for consideration
+
+Slug `crash-chart-slashed-logos`. Spec: [styles/thumbnails/crash-chart-slashed-logos/](../../../../styles/thumbnails/crash-chart-slashed-logos/).
+
+The reference is Maddy Zhang's "Lock the F**k in" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had an 11:15 badge, feed corners, and a carousel sliver; those were removed. The live YouTube thumbnail is a different image, so this reference follows the saved feed still.
+
+- **When to pick it.** A warning that a market or a set of companies is dropping.
+- **Face.** Harnoor's own, centred and stressed, hand on the cheek. Never the sample creator's face.
+- **Type.** Full-width white sans along the bottom, with one punch word in a red highlight box.
+- **Logos.** Four huge marks across the top, cut by one diagonal red strike, over a red crash chart.
+
+## Dark Tech Collage + Top Underlined Headline · for consideration
+
+Slug `dark-tech-collage-underline`. Spec: [styles/thumbnails/dark-tech-collage-underline/](../../../../styles/thumbnails/dark-tech-collage-underline/).
+
+The reference is Maddy Zhang's "Don't Waste Time" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had an 11:27 badge; the saved reference has none.
+
+This is not viral format Overwhelm. Overwhelm piles overlapping windows. This one keeps a black field and a symmetric artifact collage.
+
+- **When to pick it.** A technical stack, shown with the real tools, books, and boards.
+- **Face.** Harnoor's own, centred and smiling. Never the sample creator's face.
+- **Type.** Full-width bold white sans across the top, with a red underline under the final word.
+- **Collage.** Real artifacts from his video, balanced on both sides of him.
+
+## Split Before/After Salary Bridge · for consideration
+
+Slug `split-salary-bridge`. Spec: [styles/thumbnails/split-salary-bridge/](../../../../styles/thumbnails/split-salary-bridge/).
+
+The reference is Maddy Zhang's "$60K" / "$450K" thumbnail. Layout only. Never paste that face, and never reuse those figures unless they are his. The feed still had a 10:37 badge; the saved reference has none.
+
+This is not viral format Split Screen. Split Screen labels two eras. This one puts a before figure and an after figure on a vertical split, joined by a curved arrow over the head.
+
+- **When to pick it.** A before-and-after pay or skill jump.
+- **Face.** Harnoor's own, centred on the seam, smiling. Never the sample creator's face.
+- **Type.** Giant yellow figures with a black outline, one on each side.
+- **Bridge.** One thick red curved arrow over his head, plus one square icon under each figure.
+
+## Two-Host Podcast + Logo Row + Red CTA Box · for consideration
+
+Slug `podcast-dual-logo-row`. Spec: [styles/thumbnails/podcast-dual-logo-row/](../../../../styles/thumbnails/podcast-dual-logo-row/).
+
+The reference is the Aman Manazir and Maddy Zhang podcast thumbnail. Layout only. Never paste those faces, and never reuse that line. The feed still had a 35:22 badge and a thin right-edge scrollbar; the saved reference has neither.
+
+For a podcast about a third person or company, consider Podcast Trio Banner instead.
+
+- **When to pick it.** A two-person podcast or interview about getting hired.
+- **Face.** Harnoor is the host, or one of the two speakers. His face comes from `styles/thumbnails/harnoor-faces/`. Never the sample creator's face. The other speaker is the real guest, and only if Harnoor has the right to use that photo.
+- **Type.** Two-line lowercase white sans across the lower third, with the CTA in a red highlight box.
+- **Logos.** A row of white rounded-square company tiles across the top, behind the heads.
+
+## GitHub Repo Proof + Peeking Subject · for consideration
+
+Slug `github-repo-peeking-subject`. Spec: [styles/thumbnails/github-repo-peeking-subject/](../../../../styles/thumbnails/github-repo-peeking-subject/).
+
+The reference is CyberFlow's "github/reverse-engineer" thumbnail. Layout only. Never paste that character, never reuse that repo path, and never reuse those star and fork counts unless they are his and current. The feed still had a 9:58 badge; the saved reference has none.
+
+- **When to pick it.** A GitHub repo video whose proof is the repo page, the path, the stars, and the forks.
+- **Face.** Replace the peeking anime character with Harnoor's own face, peeking up from the bottom edge and looking upward at the repo title. Never the sample creator's face.
+- **Type.** Huge bold black repo path across the top, underlined in red, with a stars and forks strip directly underneath.
+- **Backdrop.** The real GitHub repo page from his video.
+
+## Peeling App Icon Reveal + Giant Word Behind · for consideration
+
+Slug `peeling-app-icon-reveal`. Spec: [styles/thumbnails/peeling-app-icon-reveal/](../../../../styles/thumbnails/peeling-app-icon-reveal/).
+
+The reference is Enrico Tartarotti's "behind" thumbnail for the Linear behind-the-scenes video. Layout only. Never reuse that line, that Linear mark, or that hand. The feed still had a 32:56 badge; it was painted out of the saved reference.
+
+The reference is a faceless tactile icon-reveal. When generating a thumbnail for Harnoor's channel, composite Harnoor's face on the side or peeking in beside the peeling icon unless he explicitly asks for a faceless variant.
+
+- **When to pick it.** A behind-the-scenes, design teardown, or product reveal carried by one tactile object.
+- **Face.** Harnoor's own, on the side or peeking in, unless he asks for a faceless variant. The giant word never crosses his eyes or mouth.
+- **Type.** Giant bold bright-red lowercase sans across the upper half, layered behind the icon tile.
+- **Icon.** A large matte-black rounded-square 3D app-icon tile, a real hand peeling the bottom-right corner to a warm orange-red underglow, and red marker notes: an I-bar, a circle, and a curved arrow.
+
 ## Pointing Subject + Stacked White/Red Text Boxes · for consideration
 
 Slug `pointing-stacked-boxes`. Spec: [styles/thumbnails/pointing-stacked-boxes/](../../../../styles/thumbnails/pointing-stacked-boxes/).

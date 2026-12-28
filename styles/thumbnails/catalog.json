@@ -24,141 +24,241 @@
       "id": "minimal",
       "label": "Minimal",
       "status": "reference",
-      "aliases": ["Minimal", "1"],
+      "aliases": [
+        "Minimal",
+        "1"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/01-minimal.jpg",
       "skill_section": "1 — Minimal",
-      "use_when": ["A number, a time, or a short promise"],
-      "triggers": ["minimal", "viral thumbnail", "58 sec"],
+      "use_when": [
+        "A number, a time, or a short promise"
+      ],
+      "triggers": [
+        "minimal",
+        "viral thumbnail",
+        "58 sec"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "landscape-minimal",
       "label": "Landscape Minimal",
       "status": "reference",
-      "aliases": ["Landscape Minimal", "2"],
+      "aliases": [
+        "Landscape Minimal",
+        "2"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/02-landscape-minimal.jpg",
       "skill_section": "2 — Landscape Minimal",
-      "use_when": ["A place, a person, or a scene"],
-      "triggers": ["landscape minimal", "full-bleed photo"],
+      "use_when": [
+        "A place, a person, or a scene"
+      ],
+      "triggers": [
+        "landscape minimal",
+        "full-bleed photo"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "whiteboard",
       "label": "Whiteboard",
       "status": "reference",
-      "aliases": ["Whiteboard", "3"],
+      "aliases": [
+        "Whiteboard",
+        "3"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/03-whiteboard.jpg",
       "skill_section": "3 — Whiteboard",
-      "related": ["whiteboard-doodle-split"],
-      "use_when": ["A system of ideas drawn as doodles behind the face"],
-      "triggers": ["whiteboard", "idiot proof"],
+      "related": [
+        "whiteboard-doodle-split"
+      ],
+      "use_when": [
+        "A system of ideas drawn as doodles behind the face"
+      ],
+      "triggers": [
+        "whiteboard",
+        "idiot proof"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "powerpoint",
       "label": "Powerpoint",
       "status": "reference",
-      "aliases": ["Powerpoint", "4"],
+      "aliases": [
+        "Powerpoint",
+        "4"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/04-powerpoint.jpg",
       "skill_section": "4 — Powerpoint",
-      "use_when": ["A trend told with one chart"],
-      "triggers": ["powerpoint", "slide chart"],
+      "use_when": [
+        "A trend told with one chart"
+      ],
+      "triggers": [
+        "powerpoint",
+        "slide chart"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "levels",
       "label": "Levels",
       "status": "reference",
-      "aliases": ["Levels", "5"],
+      "aliases": [
+        "Levels",
+        "5"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/05-levels.jpg",
       "skill_section": "5 — Levels",
-      "use_when": ["A ranking"],
-      "triggers": ["levels", "ranking columns"],
+      "use_when": [
+        "A ranking"
+      ],
+      "triggers": [
+        "levels",
+        "ranking columns"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "overwhelm",
       "label": "Overwhelm",
       "status": "reference",
-      "aliases": ["Overwhelm", "6"],
+      "aliases": [
+        "Overwhelm",
+        "6"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/06-overwhelm.jpg",
       "skill_section": "6 — Overwhelm",
-      "use_when": ["A complaint about clutter or tools"],
-      "triggers": ["overwhelm", "too many windows"],
-      "related": ["overwhelmed-floating-icons", "dark-icon-pile-stamp"],
+      "use_when": [
+        "A complaint about clutter or tools"
+      ],
+      "triggers": [
+        "overwhelm",
+        "too many windows"
+      ],
+      "related": [
+        "overwhelmed-floating-icons",
+        "dark-icon-pile-stamp",
+        "dark-tech-collage-underline"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "mystery-object",
       "label": "Mystery Object",
       "status": "reference",
-      "aliases": ["Mystery Object", "Mistery Object", "7"],
+      "aliases": [
+        "Mystery Object",
+        "Mistery Object",
+        "7"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/07-mystery-object.jpg",
       "skill_section": "7 — Mystery Object",
-      "use_when": ["A product, a pill, or a secret in the hand"],
-      "triggers": ["mystery object", "mistery object"],
+      "use_when": [
+        "A product, a pill, or a secret in the hand"
+      ],
+      "triggers": [
+        "mystery object",
+        "mistery object"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "split-screen",
       "label": "Split Screen",
       "status": "reference",
-      "aliases": ["Split Screen", "8"],
+      "aliases": [
+        "Split Screen",
+        "8"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/08-split-screen.jpg",
       "skill_section": "8 — Split Screen",
-      "use_when": ["Two eras, or a before and after"],
-      "triggers": ["split screen", "before and after"],
-      "face": "styles/thumbnails/harnoor-faces/"
+      "use_when": [
+        "Two eras, or a before and after"
+      ],
+      "triggers": [
+        "split screen",
+        "before and after"
+      ],
+      "face": "styles/thumbnails/harnoor-faces/",
+      "related": [
+        "split-salary-bridge"
+      ]
     },
     {
       "id": "triple-split-screen",
       "label": "Triple Split Screen",
       "status": "reference",
-      "aliases": ["Triple Split Screen", "9"],
+      "aliases": [
+        "Triple Split Screen",
+        "9"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/09-triple-split-screen.jpg",
       "skill_section": "9 — Triple Split Screen",
-      "use_when": ["Three pictures and a command"],
-      "triggers": ["triple split screen"],
+      "use_when": [
+        "Three pictures and a command"
+      ],
+      "triggers": [
+        "triple split screen"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "visual-graph",
       "label": "Visual Graph",
       "status": "reference",
-      "aliases": ["Visual Graph", "10"],
+      "aliases": [
+        "Visual Graph",
+        "10"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/10-visual-graph.jpg",
       "skill_section": "10 — Visual Graph",
-      "use_when": ["A process or a chain"],
-      "triggers": ["visual graph", "icon chain"],
+      "use_when": [
+        "A process or a chain"
+      ],
+      "triggers": [
+        "visual graph",
+        "icon chain"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "combine-them",
       "label": "Combine Them",
       "status": "reference",
-      "aliases": ["Combine Them", "11"],
+      "aliases": [
+        "Combine Them",
+        "11"
+      ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/11-combine-them.jpg",
       "skill_section": "Combine Them",
-      "use_when": ["A summary that needs more than one device, three at most"],
-      "triggers": ["combine them"],
+      "use_when": [
+        "A summary that needs more than one device, three at most"
+      ],
+      "triggers": [
+        "combine them"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "rising-curve",
       "label": "Rising Curve",
       "status": "approved",
-      "aliases": ["Rising Curve", "right-facing A/C"],
+      "aliases": [
+        "Rising Curve",
+        "right-facing A/C"
+      ],
       "readme": "styles/thumbnails/rising-curve/README.md",
       "reference": "styles/thumbnails/rising-curve/A.jpg",
       "references": [
@@ -166,45 +266,71 @@
         "styles/thumbnails/rising-curve/C.jpg"
       ],
       "skill_section": "Rising Curve · approved A/C pair",
-      "related": ["highlight-pill-hockey-stick"],
-      "use_when": ["Harnoor's approved white tutorial thumbnail: right-facing portrait, red headline block, icons on a curve"],
-      "triggers": ["rising curve", "Don't Waste Your Time", "Build Your First AI Agent"],
+      "related": [
+        "highlight-pill-hockey-stick"
+      ],
+      "use_when": [
+        "Harnoor's approved white tutorial thumbnail: right-facing portrait, red headline block, icons on a curve"
+      ],
+      "triggers": [
+        "rising curve",
+        "Don't Waste Your Time",
+        "Build Your First AI Agent"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "dark-statement",
       "label": "Dark Statement",
       "status": "for-consideration",
-      "aliases": ["Dark Statement"],
+      "aliases": [
+        "Dark Statement"
+      ],
       "readme": "styles/thumbnails/dark-statement/README.md",
       "reference": "styles/thumbnails/dark-statement/reference.jpg",
       "skill_section": "Dark Statement · for consideration",
-      "use_when": ["News or opinion, one serious sentence"],
-      "triggers": ["dark statement", "They crossed the line"],
+      "use_when": [
+        "News or opinion, one serious sentence"
+      ],
+      "triggers": [
+        "dark statement",
+        "They crossed the line"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "split-serif",
       "label": "Split Serif",
       "status": "for-consideration",
-      "aliases": ["Split Serif"],
+      "aliases": [
+        "Split Serif"
+      ],
       "readme": "styles/thumbnails/split-serif/README.md",
       "reference": "styles/thumbnails/split-serif/reference.jpg",
       "skill_section": "Split Serif · for consideration",
-      "use_when": ["A calm why or explainer, studio portrait"],
-      "triggers": ["split serif", "Why is AI moving so fast"],
+      "use_when": [
+        "A calm why or explainer, studio portrait"
+      ],
+      "triggers": [
+        "split serif",
+        "Why is AI moving so fast"
+      ],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
       "id": "whiteboard-doodle-split",
       "label": "Whiteboard Doodle Split",
       "status": "for-consideration",
-      "aliases": ["Whiteboard Doodle Split"],
+      "aliases": [
+        "Whiteboard Doodle Split"
+      ],
       "readme": "styles/thumbnails/whiteboard-doodle-split/README.md",
       "reference": "styles/thumbnails/whiteboard-doodle-split/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
       "skill_section": "Whiteboard Doodle Split · for consideration",
-      "related": ["whiteboard"],
+      "related": [
+        "whiteboard"
+      ],
       "source": {
         "creator": "Alex Hormozi",
         "title": "How To Make More Money Than You Deserve (My 2027 Framework)",
@@ -233,7 +359,9 @@
       "id": "whiteboard-framework-brand",
       "label": "Whiteboard Framework + Brand Header",
       "status": "for-consideration",
-      "aliases": ["Whiteboard Framework + Brand Header"],
+      "aliases": [
+        "Whiteboard Framework + Brand Header"
+      ],
       "readme": "styles/thumbnails/whiteboard-framework-brand/README.md",
       "reference": "styles/thumbnails/whiteboard-framework-brand/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
@@ -266,7 +394,9 @@
       "id": "floating-ui-cards-serif",
       "label": "Floating UI Cards + Top Serif",
       "status": "for-consideration",
-      "aliases": ["Floating UI Cards + Top Serif"],
+      "aliases": [
+        "Floating UI Cards + Top Serif"
+      ],
       "readme": "styles/thumbnails/floating-ui-cards-serif/README.md",
       "reference": "styles/thumbnails/floating-ui-cards-serif/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
@@ -300,7 +430,9 @@
       "id": "minimal-studio-statement",
       "label": "Minimal Studio Statement",
       "status": "for-consideration",
-      "aliases": ["Minimal Studio Statement"],
+      "aliases": [
+        "Minimal Studio Statement"
+      ],
       "readme": "styles/thumbnails/minimal-studio-statement/README.md",
       "reference": "styles/thumbnails/minimal-studio-statement/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
@@ -332,12 +464,16 @@
       "id": "highlight-pill-hockey-stick",
       "label": "Highlight Pill + Hockey-Stick Graph",
       "status": "for-consideration",
-      "aliases": ["Highlight Pill + Hockey-Stick Graph"],
+      "aliases": [
+        "Highlight Pill + Hockey-Stick Graph"
+      ],
       "readme": "styles/thumbnails/highlight-pill-hockey-stick/README.md",
       "reference": "styles/thumbnails/highlight-pill-hockey-stick/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
       "skill_section": "Highlight Pill + Hockey-Stick Graph · for consideration",
-      "related": ["rising-curve"],
+      "related": [
+        "rising-curve"
+      ],
       "source": {
         "creator": "Maddy Zhang",
         "title": "What I'd Learn Instead of Coding in 2027",
@@ -366,7 +502,10 @@
       "id": "podcast-trio-banner",
       "label": "Podcast Trio Banner",
       "status": "for-consideration",
-      "aliases": ["Podcast Trio Banner", "Podcast Trio"],
+      "aliases": [
+        "Podcast Trio Banner",
+        "Podcast Trio"
+      ],
       "readme": "styles/thumbnails/podcast-trio-banner/README.md",
       "reference": "styles/thumbnails/podcast-trio-banner/reference.jpg",
       "skill_section": "Podcast Trio Banner · for consideration",
@@ -385,7 +524,10 @@
         "headline": "two stacked alternating yellow and deep navy uppercase banner boxes across the top",
         "devices": "two foreground microphones framing the lower-centre subject"
       },
-      "face": "styles/thumbnails/harnoor-faces/"
+      "face": "styles/thumbnails/harnoor-faces/",
+      "related": [
+        "podcast-dual-logo-row"
+      ]
     },
     {
       "id": "overwhelmed-floating-icons",
@@ -465,6 +607,280 @@
         "devices": "dense mound of colorful tilted glossy 3D app icons topped by one hero icon, plus a large tilted muted-gold stamp word behind the right side of the pile"
       },
       "notes": "The feed still had a 10:27 duration badge and a thin right-edge scrollbar; both were painted out of the reference. The reference has no face. Generated thumbnails for Harnoor still use his face unless he asks for a faceless variant.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "code-wall-puzzled-logos",
+      "label": "Code Wall + Puzzled Creator + Floating Tech Logos",
+      "status": "for-consideration",
+      "aliases": [
+        "Code Wall + Puzzled Creator + Floating Tech Logos",
+        "Code Wall Puzzled Logos"
+      ],
+      "readme": "styles/thumbnails/code-wall-puzzled-logos/README.md",
+      "reference": "styles/thumbnails/code-wall-puzzled-logos/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Code Wall + Puzzled Creator + Floating Tech Logos · for consideration",
+      "source": {
+        "creator": "Andrew Codesmith",
+        "title": "Something Strange Is Happening To The Job Market",
+        "url": "https://www.youtube.com/watch?v=KRCZLILRI5g",
+        "on_image": "wtf is happening"
+      },
+      "use_when": [
+        "A puzzled take on a confusing tech or job-market shift, with a code wall and a few large tool logos",
+        "A lowercase white headline across the top and a centred creator looking upward"
+      ],
+      "triggers": [
+        "code-wall-puzzled-logos",
+        "Code Wall + Puzzled Creator + Floating Tech Logos",
+        "code wall thumbnail",
+        "wtf is happening"
+      ],
+      "layout": {
+        "background": "dark multi-column IDE code wall",
+        "face": "centred creator looking upward, finger to the lips",
+        "headline": "bold lowercase white sans across the top",
+        "devices": "four large floating tech logos around the head"
+      },
+      "notes": "The feed still had an 8:29 duration badge and a thin right-edge scrollbar; the saved reference has neither.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "crash-chart-slashed-logos",
+      "label": "Crash Chart + Slashed Big-Tech Logos + Red Highlight Word",
+      "status": "for-consideration",
+      "aliases": [
+        "Crash Chart + Slashed Big-Tech Logos + Red Highlight Word",
+        "Crash Chart Slashed Logos"
+      ],
+      "readme": "styles/thumbnails/crash-chart-slashed-logos/README.md",
+      "reference": "styles/thumbnails/crash-chart-slashed-logos/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Crash Chart + Slashed Big-Tech Logos + Red Highlight Word · for consideration",
+      "source": {
+        "creator": "Maddy Zhang",
+        "title": "Do This in 2027 and You'll Be Ahead of 99% Developers",
+        "url": "https://www.youtube.com/watch?v=wqtxWt8PT1g",
+        "on_image": "Lock the F**k in"
+      },
+      "use_when": [
+        "A warning that a market or a set of companies is dropping, shown as a crash chart and slashed logos",
+        "A full-width bottom headline with one punch word in a red highlight box"
+      ],
+      "triggers": [
+        "crash-chart-slashed-logos",
+        "Crash Chart + Slashed Big-Tech Logos + Red Highlight Word",
+        "crash chart thumbnail",
+        "slashed logos"
+      ],
+      "layout": {
+        "background": "black field with a glowing red downward crash grid",
+        "face": "centred stressed creator, hand on the cheek",
+        "headline": "full-width white sans along the bottom, punch word in a red highlight box",
+        "devices": "four huge logos across the top, cut by one diagonal red strike"
+      },
+      "notes": "Cropped from the feed still. The 11:15 badge, feed corners, and carousel sliver were removed. The live YouTube thumbnail is a different image, so this reference follows the saved feed still.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "dark-tech-collage-underline",
+      "label": "Dark Tech Collage + Top Underlined Headline",
+      "status": "for-consideration",
+      "aliases": [
+        "Dark Tech Collage + Top Underlined Headline",
+        "Dark Tech Collage"
+      ],
+      "readme": "styles/thumbnails/dark-tech-collage-underline/README.md",
+      "reference": "styles/thumbnails/dark-tech-collage-underline/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Dark Tech Collage + Top Underlined Headline · for consideration",
+      "related": [
+        "overwhelm"
+      ],
+      "source": {
+        "creator": "Maddy Zhang",
+        "title": "Learn Systems Programming Like a GENIUS and Not Waste Time",
+        "url": "https://www.youtube.com/watch?v=KZkpQTKW9zk",
+        "on_image": "Don't Waste Time"
+      },
+      "use_when": [
+        "A technical stack taught with a centred creator and a symmetric collage of tools, books, and boards",
+        "A full-width white headline with a red underline under the final word"
+      ],
+      "triggers": [
+        "dark-tech-collage-underline",
+        "Dark Tech Collage + Top Underlined Headline",
+        "systems programming thumbnail",
+        "tech collage"
+      ],
+      "layout": {
+        "background": "pure black field",
+        "face": "centred smiling creator",
+        "headline": "full-width bold white sans across the top, red underline under the final word",
+        "devices": "symmetric tech-artifact collage on both sides of the face"
+      },
+      "notes": "The feed still had an 11:27 duration badge; the saved reference has none. Different from Overwhelm, which piles overlapping windows.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "split-salary-bridge",
+      "label": "Split Before/After Salary Bridge",
+      "status": "for-consideration",
+      "aliases": [
+        "Split Before/After Salary Bridge",
+        "Salary Bridge"
+      ],
+      "readme": "styles/thumbnails/split-salary-bridge/README.md",
+      "reference": "styles/thumbnails/split-salary-bridge/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Split Before/After Salary Bridge · for consideration",
+      "related": [
+        "split-screen"
+      ],
+      "source": {
+        "creator": "Maddy Zhang",
+        "title": "Don't Become an AI Engineer in 2027 (Do This Instead)",
+        "url": "https://www.youtube.com/watch?v=LsBGATwMiL8",
+        "on_image": "$60K -> $450K"
+      },
+      "use_when": [
+        "A before-and-after pay or skill jump from one tool world to another",
+        "Two giant figures on a vertical split, joined by a curved arrow over the head"
+      ],
+      "triggers": [
+        "split-salary-bridge",
+        "Split Before/After Salary Bridge",
+        "salary bridge thumbnail",
+        "$60K -> $450K"
+      ],
+      "layout": {
+        "background": "vertical 50/50 split, dark code IDE on the left and light assistant UI on the right",
+        "face": "centred smiling creator straddling the seam",
+        "headline": "giant yellow black-outlined before and after figures, one on each side",
+        "devices": "thick red curved arrow over the head, plus one square icon under each figure"
+      },
+      "notes": "The feed still had a 10:37 duration badge; the saved reference has none. Different from Split Screen, which labels two eras.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "podcast-dual-logo-row",
+      "label": "Two-Host Podcast + Logo Row + Red CTA Box",
+      "status": "for-consideration",
+      "aliases": [
+        "Two-Host Podcast + Logo Row + Red CTA Box",
+        "Podcast Dual Logo Row"
+      ],
+      "readme": "styles/thumbnails/podcast-dual-logo-row/README.md",
+      "reference": "styles/thumbnails/podcast-dual-logo-row/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Two-Host Podcast + Logo Row + Red CTA Box · for consideration",
+      "related": [
+        "podcast-trio-banner"
+      ],
+      "source": {
+        "creator": "Aman Manazir and Maddy Zhang",
+        "title": "ex-Google Senior Engineer: How to Get Hired So Fast It Feels Illegal",
+        "url": "https://www.youtube.com/watch?v=8LrPEDriEkc",
+        "on_image": "if you have 0-3 yrs of experience, watch this!"
+      },
+      "use_when": [
+        "A two-person podcast or interview about getting hired, with both speakers and a row of company logos",
+        "A lower-third lowercase headline with the CTA in a red highlight box"
+      ],
+      "triggers": [
+        "podcast-dual-logo-row",
+        "Two-Host Podcast + Logo Row + Red CTA Box",
+        "two-host podcast thumbnail",
+        "watch this"
+      ],
+      "layout": {
+        "background": "warm studio two-host shot with broadcast mics",
+        "face": "two hosts; for Harnoor, he is the host or one of the two speakers",
+        "headline": "two-line lowercase white sans across the lower third, CTA in a red highlight box",
+        "devices": "horizontal row of white rounded-square company logo tiles across the top"
+      },
+      "notes": "The feed still had a 35:22 duration badge and a thin right-edge scrollbar; the saved reference has neither. Place Harnoor as the host or one of the two speakers.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "github-repo-peeking-subject",
+      "label": "GitHub Repo Proof + Peeking Subject",
+      "status": "for-consideration",
+      "aliases": [
+        "GitHub Repo Proof + Peeking Subject",
+        "GitHub Repo Peeking Subject"
+      ],
+      "readme": "styles/thumbnails/github-repo-peeking-subject/README.md",
+      "reference": "styles/thumbnails/github-repo-peeking-subject/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "GitHub Repo Proof + Peeking Subject · for consideration",
+      "source": {
+        "creator": "CyberFlow",
+        "title": "How to Reverse Engineer ANYTHING (Full Guide)",
+        "url": "https://www.youtube.com/watch?v=DiEJJLDwgf4",
+        "on_image": "github/reverse-engineer"
+      },
+      "use_when": [
+        "A GitHub repo video whose proof is the repo path, stars, and forks",
+        "A subject peeking up from the bottom edge and looking at the repo title"
+      ],
+      "triggers": [
+        "github-repo-peeking-subject",
+        "GitHub Repo Proof + Peeking Subject",
+        "github repo thumbnail",
+        "peeking subject"
+      ],
+      "layout": {
+        "background": "bright white GitHub repo page with file tree and sidebar topics",
+        "face": "head peeking up from the bottom edge, looking upward; for Harnoor, his own face replaces the sample character",
+        "headline": "huge bold black repo path across the top, underlined in red",
+        "devices": "stars and forks stat strip directly under the headline"
+      },
+      "notes": "The feed still had a 9:58 duration badge; the saved reference has none. Replace the peeking character with Harnoor's face looking upward at the repo title.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "peeling-app-icon-reveal",
+      "label": "Peeling App Icon Reveal + Giant Word Behind",
+      "status": "for-consideration",
+      "aliases": [
+        "Peeling App Icon Reveal + Giant Word Behind",
+        "Peeling App Icon Reveal",
+        "Peeling Icon"
+      ],
+      "readme": "styles/thumbnails/peeling-app-icon-reveal/README.md",
+      "reference": "styles/thumbnails/peeling-app-icon-reveal/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Peeling App Icon Reveal + Giant Word Behind · for consideration",
+      "related": [
+        "mystery-object",
+        "dark-icon-pile-stamp"
+      ],
+      "source": {
+        "creator": "Enrico Tartarotti",
+        "title": "Behind The Scenes Of Linear's INSANE Design (w. Linear Team)",
+        "url": "https://www.youtube.com/watch?v=icRjQePEa_A",
+        "on_image": "behind"
+      },
+      "use_when": [
+        "A behind-the-scenes or design teardown, shown as a peeling app icon under a giant word",
+        "A light pixel-grid studio, one lowercase red word behind a 3D icon tile, and a hand peeling a corner"
+      ],
+      "triggers": [
+        "peeling-app-icon-reveal",
+        "Peeling App Icon Reveal + Giant Word Behind",
+        "peeling icon",
+        "giant word behind",
+        "behind Linear thumbnail"
+      ],
+      "layout": {
+        "background": "bright white / light-grey subtle pixel/dot-grid studio",
+        "face": "reference is faceless; for Harnoor, composite his face on the side or peeking in beside the peeling icon unless he asks for a faceless variant",
+        "headline": "giant bold bright-red lowercase sans spanning the upper half, layered behind the icon tile",
+        "devices": "centred matte-black 3D app-icon tile, a real hand peeling the bottom-right corner to a warm orange-red underglow, and red marker I-bar, circle and curved arrow"
+      },
+      "notes": "The feed still had a 32:56 duration badge; it was painted out of the reference. The reference has no face. Generated thumbnails for Harnoor still use his face unless he asks for a faceless variant.",
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {

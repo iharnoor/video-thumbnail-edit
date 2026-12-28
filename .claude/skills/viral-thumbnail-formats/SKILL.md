@@ -1,6 +1,6 @@
 ---
 name: viral-thumbnail-formats
-description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnail style sheet, or a format by name: Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object, Split Screen, Triple Split Screen, Visual Graph, Combine Them, Dark Statement, Split Serif, Podcast Trio, Rising Curve, Whiteboard Doodle Split, Whiteboard Framework, Floating UI Cards, Minimal Studio Statement, Highlight Pill, Overwhelmed Creator, Dark Icon Pile, Pointing Stacked Boxes.'
+description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnail style sheet, or a format by name: Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object, Split Screen, Visual Graph, Combine Them, Dark Statement, Split Serif, Podcast Trio, Rising Curve, Floating UI Cards, Highlight Pill, Icon Pile, Pointing Boxes, Code Wall, Crash Chart, Tech Collage, Salary Bridge, Podcast Logo Row, GitHub Repo Peek, Peeling Icon, or any other catalog template.'
 ---
 
 # Viral thumbnail formats
@@ -11,7 +11,7 @@ Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a 
 
 **All templates on one page:** [styles/thumbnails/README.md](../../../styles/thumbnails/README.md).
 
-**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`, and `pointing-stacked-boxes`.
+**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`, `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, `peeling-app-icon-reveal`, and `pointing-stacked-boxes`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
@@ -43,7 +43,7 @@ For a podcast or interview episode discussing a third person or company, conside
 
 Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/): his face large on one side, the object or the screen on the other, one short line.
 
-The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the labeled feed stills are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo. For `dark-icon-pile-stamp`, the reference is an object-only icon pile; when generating a thumbnail for Harnoor's channel, composite his face or bust beside or peeking over the pile unless he explicitly asks for a faceless variant.
+The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the labeled feed stills are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo. Some references, such as the icon pile and the peeling icon, show no person. Composite his face in anyway unless he explicitly asks for a faceless variant. Each template's notes say where his face goes.
 
 Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio.
 
@@ -98,6 +98,13 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | Compounding skill, red highlight and hockey-stick curve | Highlight Pill + Hockey-Stick Graph |
 | Tool fatigue, exhausted creator, floating app icons | Overwhelmed Creator + Floating Icons |
 | App-store clutter or AI slop, dark icon pile and stamp | Dark Icon Pile + Tilted Stamp |
+| Puzzled take, code wall, floating tool logos | Code Wall + Puzzled Creator + Floating Tech Logos |
+| Crash chart, slashed logos, red highlight word | Crash Chart + Slashed Big-Tech Logos + Red Highlight Word |
+| Tech stack collage, underlined top headline | Dark Tech Collage + Top Underlined Headline |
+| Before/after salary jump on a split screen | Split Before/After Salary Bridge |
+| Two-host podcast, logo row, red CTA | Two-Host Podcast + Logo Row + Red CTA Box |
+| GitHub repo proof, subject peeking up | GitHub Repo Proof + Peeking Subject |
+| Behind-the-scenes, peeling app icon, giant word behind | Peeling App Icon Reveal + Giant Word Behind |
 | Future list or ranking, pointing subject and stacked white/red boxes | Pointing Subject + Stacked White/Red Text Boxes |
 | Approved white tutorial pair, right-facing portrait | Rising Curve |
 

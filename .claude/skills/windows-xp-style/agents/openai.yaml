@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows XP"
+  short_description: "Animate XP desktop actions throughout reels and walkthroughs"
+  default_prompt: "Use $windows-xp-style with $screen-edit for the Predictions 2027 desktop look."

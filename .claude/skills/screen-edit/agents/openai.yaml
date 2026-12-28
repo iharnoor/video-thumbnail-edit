@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screen Edit"
+  short_description: "Show each action and result in demos and reels"
+  default_prompt: "Use $screen-edit to edit this recording with synced captions and visuals that explain each step."
