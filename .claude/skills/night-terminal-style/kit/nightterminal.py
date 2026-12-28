@@ -59,6 +59,20 @@ def layer():
     return Image.new('RGBA', (W, H), (0, 0, 0, 0))
 
 
+def _over(frame, rgb, xy, mask):
+    """Lay colour on the frame through a mask. A clear RGBA frame keeps the true colour under soft
+    edges; a plain paste would mix it with the black behind and darken every exported overlay."""
+    if frame.mode != 'RGBA':
+        frame.paste(rgb, xy, mask)
+        return frame
+    src = rgb.convert('RGBA')
+    src.putalpha(mask)
+    tile = frame.crop((*xy, xy[0] + src.width, xy[1] + src.height))
+    tile.alpha_composite(src)
+    frame.paste(tile, xy)
+    return frame
+
+
 def put(frame, lay, blur=0.0, alpha=1.0, dx=0, dy=0):
     box = lay.getchannel('A').getbbox()
     if not box or alpha <= 0:
@@ -67,15 +81,10 @@ def put(frame, lay, blur=0.0, alpha=1.0, dx=0, dy=0):
     im = Image.new('RGBA', (box[2] - box[0] + 2 * p, box[3] - box[1] + 2 * p), (0, 0, 0, 0))
     im.paste(lay.crop(box), (p, p))
     if blur > 0.3:
-        a = im.getchannel('A')
-        flat = Image.composite(im.convert('RGB'), Image.new('RGB', im.size, (8, 10, 14)),
-                               a.point(lambda v: 255 if v > 8 else 0))
-        im = flat.filter(ImageFilter.GaussianBlur(blur)).convert('RGBA')
-        im.putalpha(a.filter(ImageFilter.GaussianBlur(blur)))
+        im = im.convert('RGBa').filter(ImageFilter.GaussianBlur(blur)).convert('RGBA')
     a = im.getchannel('A')
-    frame.paste(im.convert('RGB'), (box[0] - p + int(dx), box[1] - p + int(dy)),
-                a.point(lambda v: int(v * alpha)) if alpha < 1 else a)
-    return frame
+    return _over(frame, im.convert('RGB'), (box[0] - p + int(dx), box[1] - p + int(dy)),
+                 a.point(lambda v: int(v * alpha)) if alpha < 1 else a)
 
 
 @lru_cache(maxsize=8)
@@ -138,10 +147,11 @@ def subtitle(frame, text, y=278, k=1.0, x=MARGIN):
 def cyan(frame, text, x, y, size=CYAN_SZ, k=1.0, anchor='ls'):
     lay = layer()
     ImageDraw.Draw(lay).text((x, y), text, font=inter(size, 560), fill=CYAN, anchor=anchor)
-    s = 1 + 0.04 * (1 - ease(k))
-    if s != 1 and k < 1:
+    if k < 1:                                          # grows 0.96 to 1.0 about its anchor
+        s = 0.96 + 0.04 * ease(k)
+        lay = lay.transform((W, H), Image.AFFINE, (1 / s, 0, x - x / s, 0, 1 / s, y - y / s), Image.BICUBIC)
         return put(frame, lay, 4 * (1 - ease(k)), ease(k))
-    return put(frame, lay, 0, ease(k))
+    return put(frame, lay)
 
 
 def amber(frame, text, x, y, size=AMBER_SZ, k=1.0, anchor='ls'):
@@ -327,10 +337,10 @@ def callout_line(frame, src, text, dest=None):
     if dest is None:
         # Sit the label under the token so it does not cover the next log line.
         x1, y1 = x0, y0 + 52
-        if x0 + tw < W - 36:
-            anchor, tx = 'ls', x0
+        if x0 + 10 + tw < W - 36:
+            anchor, tx = 'ls', x0 + 10
         else:
-            anchor, tx = 'rs', min(W - 36, x0)
+            anchor, tx = 'rs', min(W - 36, x0 - 10)
     else:
         x1, y1 = dest
         anchor, tx = 'ls', x1 + 10
@@ -513,8 +523,9 @@ def checks_board(k=1.0, plate=None):
         d.text((MARGIN + 36, y + 118), key, font=inter(44, 600), fill=col, anchor='lm')
         if blocked:
             coral(f, 'Blocked', W - MARGIN - 36, y + 90, 36, kk, anchor='rs')
-            d.line((W - MARGIN - 220, y + 50, W - MARGIN - 160, y + 120), fill=CORAL, width=6)
-            d.line((W - MARGIN - 160, y + 50, W - MARGIN - 220, y + 120), fill=CORAL, width=6)
+            x = W - MARGIN - 36 - inter(36, 560).getlength('Blocked') - 28
+            d.line((x - 44, y + 55, x, y + 99), fill=CORAL, width=6)
+            d.line((x, y + 55, x - 44, y + 99), fill=CORAL, width=6)
         else:
             cyan(f, 'allowed', W - MARGIN - 36, y + 90, 36, kk, anchor='rs')
     return f
@@ -569,13 +580,13 @@ def whip(a, b, k, how='left'):
 
 
 def portal(src, dest, k, focus=(540, 900)):
-    """Deep zoom into a point on src, then cross-fade into dest."""
-    k = clamp(k)
+    """Deep zoom about a point on src, then cross-fade into dest from the zoomed-in shot."""
+    z = 1 + 3.2 * ease(k / 0.55)
+    x, y = focus[0] * (1 - 1 / z), focus[1] * (1 - 1 / z)
+    sx, sy = src.width / W, src.height / H
+    near = src.resize((W, H), Image.BICUBIC, box=(x * sx, y * sy, (x + W / z) * sx, (y + H / z) * sy))
     if k < 0.55:
-        z = 1 + 3.2 * ease(k / 0.55)
-        nw, nh = int(W * z), int(H * z)
-        big = src.resize((nw, nh), Image.BICUBIC)
-        cx, cy = int(focus[0] * z), int(focus[1] * z)
-        crop = big.crop((cx - W // 2, cy - H // 2, cx - W // 2 + W, cy - H // 2 + H))
-        return crop
-    return dissolve(src.resize((W, H)), dest, (k - 0.55) / 0.45)
+        return near
+    if dest.size != (W, H):
+        dest = dest.resize((W, H), Image.BICUBIC)
+    return dissolve(near, dest, (k - 0.55) / 0.45)

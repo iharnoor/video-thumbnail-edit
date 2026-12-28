@@ -9,6 +9,8 @@ Ten thumbnail layouts, plus the reel's closing "Combine Them" example, from Sam 
 
 Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or any format below by name. It specifies the still that sits on the video. It does not replace [warm & witty](../warm-witty-style/SKILL.md) or any other edit style for the reel itself.
 
+**All templates on one page:** [styles/thumbnails/README.md](../../../styles/thumbnails/README.md).
+
 **Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, and the five labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, and `highlight-pill-hockey-stick`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
@@ -30,8 +32,8 @@ The reference is the `@claude` (Anthropic) YouTube thumbnail "Why is AI moving s
 - **When to pick it.** A studio talking-head where the question is the hook. Skip it for charts, rankings, product demos and loud claims.
 - **Backdrop.** Complementary split studio: deep teal-blue on the left (`#2A4F63`), warm mustard-ochre wall and soft window light on the right (`#A4845B`). The architectural edge sits behind the head. Warm dark furniture in the foreground for depth.
 - **Face.** Harnoor's own, centred, mid-chest up, eye-level, about 40% of the width, hands and a small gesture in frame. Start with `Talking - Blazer - Both Hands Raised.png` or `Talking - Indoors - Hand Gesture and Glasses.png`. Don't mirror.
-- **Type.** White editorial serif, Playfair Display (`fonts/playfairdisplay/PlayfairDisplay[wght].ttf`) at a high weight, about 96–110 px. Instrument Serif is the fallback. This format is the exception to the Poppins rule. No outline, no pill, no arrow, no emoji.
-- **Line.** 6 words at most, split across the head. Left stack right-aligned toward the hair. Right stack left-aligned. A letter may tuck behind hair or a shoulder. Words never cross the eyes or the mouth.
+- **Type.** White editorial serif, Playfair Display (`fonts/playfairdisplay/PlayfairDisplay[wght].ttf`) at a high weight, about 96–110 px. Instrument Serif is the fallback. A serif headline is right here, not Poppins. No outline, no pill, no arrow, no emoji.
+- **Line.** 6 words at most, split across the head. Two staggered stacks: in each, the second line steps right. A letter may tuck behind hair or a shoulder. Words never cross the eyes or the mouth.
 - **Check.** Both stacks and his expression read at 160 px wide. Keep the bottom-right 200×80 clear.
 
 ## Labeled feed templates · for consideration
@@ -65,7 +67,7 @@ A style learned from a creator gives the structure. His thumbnail uses his palet
 | Read test | The idea has to land at **160 px** wide (the sidebar). If it doesn't, remove a word or a device. |
 | Words | **6 words** on the image at most, besides numbers, years, a one-word source credit, and the one-word rank labels on Levels. The Levels bottom title still counts toward the six. |
 | Type sizes | Three only, and every size in a recipe sits in one of these bands. **Display** 96–150 px (the shout). **Secondary** 48–80 px (titles, years, captions, rank numbers). **Labels** 14–36 px (roles, diagram words, a quiet corner title, a source line). |
-| Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, when the format asks for it, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). Split Serif is the exception: white Playfair Display, or Instrument Serif, with no outline. |
+| Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, when the format asks for it, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). Three formats use a serif headline with no outline instead: Split Serif and Floating UI Cards + Top Serif in white, Whiteboard Framework + Brand Header for its navy header. Use Playfair Display, or Instrument Serif. |
 | Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. |
 | Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. |
 | Margin | 40 px. Nothing important in the bottom-right **200×80**, where a duration chip sits on some YouTube surfaces. |
@@ -233,7 +235,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 | [styles/thumbnails/floating-ui-cards-serif/](../../../styles/thumbnails/floating-ui-cards-serif/) | Floating UI Cards + Top Serif, 1280×720. Ali Abdaal layout only. |
 | [styles/thumbnails/minimal-studio-statement/](../../../styles/thumbnails/minimal-studio-statement/) | Minimal Studio Statement, 1280×720. Big Think / Arthur Brooks layout only. |
 | [styles/thumbnails/highlight-pill-hockey-stick/](../../../styles/thumbnails/highlight-pill-hockey-stick/) | Highlight Pill + Hockey-Stick Graph, 1280×720. Maddy Zhang layout only. |
-| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Split Serif and the five labeled feed templates sit on the same board, also at 640×360. |
+| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Dark Statement, Split Serif and the five labeled feed templates sit on the same board, also at 640×360. |
 
 Every reference JPEG is exactly **1280×720**. The crop is the thumbnail artwork: no presenter, no reel format label, no YouTube title, avatar, or view count, and no red progress bar. A small duration badge in the corner is leftover player chrome. Leave it. Cropping it off would break 16:9 or clip the art. Do not stretch, pad, letterbox, or re-aspect these files. On the Excalidraw board each still sits in a 640×360 box, the same ratio, so the picture is not stretched.
 

@@ -27,7 +27,7 @@ Measured from the reference at 1280×720.
 | --- | --- |
 | Background | Ultra-clean warm off-white studio, about `#E8E4DC`, edge to edge. No props. |
 | Face | Right two-thirds. Head and shoulders, about x 620–1280. Eyes about 40% down. Hands and a gesture in the lower right. Looking into the lens, serious. |
-| Line | Tight bold condensed uppercase black, two lines, in the left negative space. About 72–96 px. The reference reads "YOU'RE AN" over "ADDICT", around x 187–560, y 208–417. Words never cross the face. |
+| Line | Tight bold condensed uppercase black, two lines, in the left negative space. About 72–96 px. The reference reads "YOU'RE AN" over "ADDICT", around x 186–660, y 208–417. Words never cross the face. |
 | Brand mark | A small quiet mark in the bottom-left corner. On Harnoor's thumbnail, use his own mark or leave the corner empty. Do not paste the Big Think "BT" mark. |
 | Colour | Black type on warm off-white. No accent pill, no arrow, no second headline. |
 | Empty space | Keep the bottom-right 200×80 clear for the duration badge. |

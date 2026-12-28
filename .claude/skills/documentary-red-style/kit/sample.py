@@ -36,6 +36,7 @@ def page(f, n, k=1.0):
 
 
 def foot(f):
+    """The source line in its light colour. Draw it after anyone standing on the bottom edge."""
     return dr.chrome(f, '', '', '', 'Sample script, own photos', dark=True)
 
 
@@ -45,7 +46,7 @@ def hook(t):
     dr.disc(f, 575, 1150, 455)
     dr.run(f, [('Start', 'light', INK, 0), ('with', 'light', INK, .13), ('a', 'light', INK, .26)], 350, t, center=True)
     dr.hero(f, [('bad', INK, .4), ('draft', INK, .62)], 548, t)
-    return dr.cutout(f, person('Shocked - Leather Jacket 02'), dy=310, scale=dr.push(t))
+    return foot(dr.cutout(f, person('Shocked - Leather Jacket 02'), dy=310, scale=dr.push(t)))
 
 
 def cut(t):
@@ -59,14 +60,14 @@ def cut(t):
 
 
 def still_fails(t):
-    f = foot(dr.room())
+    f = dr.room()
     dr.ghost(f, 'still', 640, t)
     dim = 1 - .5 * dr.smooth((t - .95) / .4)
     dr.cutout(f, person('Skeptical - Leather Jacket 02'), dy=170, scale=dr.push(t), light=dim)
     dr.run(f, [('And', 'light', WHITE, .3), ('it', 'light', WHITE, .42)], 330, t)
     dr.run(f, [('still', 'bold', WHITE, .55)], 422, t)
     dr.run(f, [("doesn't", 'light', WHITE, .85)], 1545, t, center=True)
-    return dr.hero(f, [('work', WHITE, 1.1)], 1720, t)
+    return foot(dr.hero(f, [('work', WHITE, 1.1)], 1720, t))
 
 
 def seats(f, level):
@@ -157,11 +158,11 @@ def again(t):
 
 
 def dont_need(t):
-    f = foot(dr.red_field())
+    f = dr.red_field()
     dr.ghost(f, "don't", 730, t, alpha=.13, col=WHITE)
     dr.cutout(f, person('Shocked - Leather Jacket 04'), dy=290, scale=dr.push(t))
     dr.run(f, [('You', 'light', WHITE, .3)], 330, t)
-    return dr.run(f, [("don't", 'bold', WHITE, .45, 150), ('need', 'light', WHITE, .75, 150)], 472, t)
+    return foot(dr.run(f, [("don't", 'bold', WHITE, .45, 150), ('need', 'light', WHITE, .75, 150)], 472, t))
 
 
 def perfect(t):
@@ -180,7 +181,7 @@ def close(t):
     dr.disc(f, 575, 1150, 455)
     dr.run(f, [('Just', 'light', INK, .45)], 350, t, center=True)
     dr.hero(f, [('post', INK, .65), ('it.', RED, .9)], 548, t)
-    return dr.cutout(f, person('Smile - Leather Jacket 04'), dy=330, scale=dr.push(t, dur=1.0))
+    return foot(dr.cutout(f, person('Smile - Leather Jacket 04'), dy=330, scale=dr.push(t, dur=1.0)))
 
 
 # (scene, seconds, transition into the NEXT scene, its length, file name, storyboard note)
