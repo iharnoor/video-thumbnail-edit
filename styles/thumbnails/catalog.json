@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "updated": "2026-12-28",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "aspect": "16:9"
+  },
+  "skill": ".claude/skills/viral-thumbnail-formats/SKILL.md",
+  "rules": "docs/rules/thumbnails.md",
+  "board": "styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw",
+  "face_rule": "Every generated thumbnail MUST use Harnoor's face from styles/thumbnails/harnoor-faces/. Never use the sample creator's face from a reference still.",
+  "how_to_pick": [
+    "Read this catalog before choosing a thumbnail layout.",
+    "Match the video's point to use_when and triggers.",
+    "If Harnoor names a slug or label, use that template.",
+    "If Rising Curve fits and he wants the approved tutorial pair, prefer rising-curve over highlight-pill-hockey-stick.",
+    "If Whiteboard and whiteboard-doodle-split both match, they are the same layout family. Load the labeled folder when the slug is whiteboard-doodle-split.",
+    "Open the template readme and reference, then follow the generation checklist.",
+    "Always composite Harnoor's face from styles/thumbnails/harnoor-faces/. Never paste a face from a reference still."
+  ],
+  "templates": [
+    {
+      "id": "minimal",
+      "label": "Minimal",
+      "status": "reference",
+      "aliases": ["Minimal", "1"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/01-minimal.jpg",
+      "skill_section": "1 — Minimal",
+      "use_when": ["A number, a time, or a short promise"],
+      "triggers": ["minimal", "viral thumbnail", "58 sec"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "landscape-minimal",
+      "label": "Landscape Minimal",
+      "status": "reference",
+      "aliases": ["Landscape Minimal", "2"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/02-landscape-minimal.jpg",
+      "skill_section": "2 — Landscape Minimal",
+      "use_when": ["A place, a person, or a scene"],
+      "triggers": ["landscape minimal", "full-bleed photo"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "whiteboard",
+      "label": "Whiteboard",
+      "status": "reference",
+      "aliases": ["Whiteboard", "3", "whiteboard-doodle-split"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/03-whiteboard.jpg",
+      "skill_section": "3 — Whiteboard",
+      "related": ["whiteboard-doodle-split"],
+      "use_when": ["A system of ideas drawn as doodles behind the face"],
+      "triggers": ["whiteboard", "idiot proof"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "powerpoint",
+      "label": "Powerpoint",
+      "status": "reference",
+      "aliases": ["Powerpoint", "4"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/04-powerpoint.jpg",
+      "skill_section": "4 — Powerpoint",
+      "use_when": ["A trend told with one chart"],
+      "triggers": ["powerpoint", "slide chart"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "levels",
+      "label": "Levels",
+      "status": "reference",
+      "aliases": ["Levels", "5"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/05-levels.jpg",
+      "skill_section": "5 — Levels",
+      "use_when": ["A ranking"],
+      "triggers": ["levels", "ranking columns"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "overwhelm",
+      "label": "Overwhelm",
+      "status": "reference",
+      "aliases": ["Overwhelm", "6"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/06-overwhelm.jpg",
+      "skill_section": "6 — Overwhelm",
+      "use_when": ["A complaint about clutter or tools"],
+      "triggers": ["overwhelm", "too many windows"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "mystery-object",
+      "label": "Mystery Object",
+      "status": "reference",
+      "aliases": ["Mystery Object", "Mistery Object", "7"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/07-mystery-object.jpg",
+      "skill_section": "7 — Mystery Object",
+      "use_when": ["A product, a pill, or a secret in the hand"],
+      "triggers": ["mystery object", "mistery object"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "split-screen",
+      "label": "Split Screen",
+      "status": "reference",
+      "aliases": ["Split Screen", "8"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/08-split-screen.jpg",
+      "skill_section": "8 — Split Screen",
+      "use_when": ["Two eras, or a before and after"],
+      "triggers": ["split screen", "before and after"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "triple-split-screen",
+      "label": "Triple Split Screen",
+      "status": "reference",
+      "aliases": ["Triple Split Screen", "9"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/09-triple-split-screen.jpg",
+      "skill_section": "9 — Triple Split Screen",
+      "use_when": ["Three pictures and a command"],
+      "triggers": ["triple split screen"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "visual-graph",
+      "label": "Visual Graph",
+      "status": "reference",
+      "aliases": ["Visual Graph", "10"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/10-visual-graph.jpg",
+      "skill_section": "10 — Visual Graph",
+      "use_when": ["A process or a chain"],
+      "triggers": ["visual graph", "icon chain"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "combine-them",
+      "label": "Combine Them",
+      "status": "reference",
+      "aliases": ["Combine Them", "11"],
+      "readme": "styles/thumbnails/viral-formats/README.md",
+      "reference": "styles/thumbnails/viral-formats/11-combine-them.jpg",
+      "skill_section": "Combine Them",
+      "use_when": ["A summary that needs more than one device, three at most"],
+      "triggers": ["combine them"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "rising-curve",
+      "label": "Rising Curve",
+      "status": "approved",
+      "aliases": ["Rising Curve", "right-facing A/C"],
+      "readme": "styles/thumbnails/rising-curve/README.md",
+      "reference": "styles/thumbnails/rising-curve/A.jpg",
+      "references": [
+        "styles/thumbnails/rising-curve/A.jpg",
+        "styles/thumbnails/rising-curve/C.jpg"
+      ],
+      "skill_section": "Rising Curve · approved A/C pair",
+      "related": ["highlight-pill-hockey-stick"],
+      "use_when": ["Harnoor's approved white tutorial thumbnail: right-facing portrait, red headline block, icons on a curve"],
+      "triggers": ["rising curve", "Don't Waste Your Time", "Build Your First AI Agent"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "dark-statement",
+      "label": "Dark Statement",
+      "status": "for-consideration",
+      "aliases": ["Dark Statement"],
+      "readme": "styles/thumbnails/dark-statement/README.md",
+      "reference": "styles/thumbnails/dark-statement/reference.jpg",
+      "skill_section": "Dark Statement · for consideration",
+      "use_when": ["News or opinion, one serious sentence"],
+      "triggers": ["dark statement", "They crossed the line"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "split-serif",
+      "label": "Split Serif",
+      "status": "for-consideration",
+      "aliases": ["Split Serif"],
+      "readme": "styles/thumbnails/split-serif/README.md",
+      "reference": "styles/thumbnails/split-serif/reference.jpg",
+      "skill_section": "Split Serif · for consideration",
+      "use_when": ["A calm why or explainer, studio portrait"],
+      "triggers": ["split serif", "Why is AI moving so fast"],
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "whiteboard-doodle-split",
+      "label": "Whiteboard Doodle Split",
+      "status": "for-consideration",
+      "aliases": ["Whiteboard Doodle Split"],
+      "readme": "styles/thumbnails/whiteboard-doodle-split/README.md",
+      "reference": "styles/thumbnails/whiteboard-doodle-split/reference.jpg",
+      "skill_section": "Whiteboard Doodle Split · for consideration",
+      "related": ["whiteboard"],
+      "source": {
+        "creator": "Alex Hormozi",
+        "title": "How To Make More Money Than You Deserve (My 2027 Framework)",
+        "url": "https://www.youtube.com/watch?v=pwZJcLZc3_Y",
+        "on_image": "IDIOT PROOF"
+      },
+      "use_when": [
+        "A map of categories or business types, with doodle icons behind a centred presenter",
+        "A two-word uppercase headline split across the head"
+      ],
+      "triggers": [
+        "whiteboard-doodle-split",
+        "Whiteboard Doodle Split",
+        "doodle whiteboard",
+        "IDIOT PROOF"
+      ],
+      "layout": {
+        "background": "clean white canvas",
+        "face": "centred presenter",
+        "headline": "bold black uppercase split headline flanking the head",
+        "devices": "hand-drawn black-ink doodle icons with tiny labels on both sides"
+      },
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "whiteboard-framework-brand",
+      "label": "Whiteboard Framework + Brand Header",
+      "status": "for-consideration",
+      "aliases": ["Whiteboard Framework + Brand Header"],
+      "readme": "styles/thumbnails/whiteboard-framework-brand/README.md",
+      "reference": "styles/thumbnails/whiteboard-framework-brand/reference.jpg",
+      "skill_section": "Whiteboard Framework + Brand Header · for consideration",
+      "source": {
+        "creator": "Eric Partaker",
+        "title": "Everything I Learned at McKinsey in 23 Minutes",
+        "url": "https://www.youtube.com/watch?v=wZTtiAcdSRo",
+        "on_image": "McKinsey & Company / Think like them"
+      },
+      "use_when": [
+        "A numbered method taught from a whiteboard",
+        "A prestige serif header plus a bottom overlay with one gold italic emphasis word"
+      ],
+      "triggers": [
+        "whiteboard-framework-brand",
+        "Whiteboard Framework + Brand Header",
+        "numbered whiteboard",
+        "Think like them"
+      ],
+      "layout": {
+        "background": "real whiteboard with a 3-step coloured-marker framework",
+        "face": "centred presenter in front of the board",
+        "headline": "prestige serif brand header across the top",
+        "devices": "bottom overlay mixing bold white sans with gold italic serif"
+      },
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "floating-ui-cards-serif",
+      "label": "Floating UI Cards + Top Serif",
+      "status": "for-consideration",
+      "aliases": ["Floating UI Cards + Top Serif"],
+      "readme": "styles/thumbnails/floating-ui-cards-serif/README.md",
+      "reference": "styles/thumbnails/floating-ui-cards-serif/reference.jpg",
+      "skill_section": "Floating UI Cards + Top Serif · for consideration",
+      "source": {
+        "creator": "Ali Abdaal",
+        "title": "Achieving Your Goals Is Hard Until You Build Systems Like This",
+        "url": "https://www.youtube.com/watch?v=rge7ggFAO88",
+        "on_image": "Boring, but it works"
+      },
+      "use_when": [
+        "A system the viewer can see as UI proof: a checklist and a tracker",
+        "A dark studio portrait with a full-width serif headline"
+      ],
+      "triggers": [
+        "floating-ui-cards-serif",
+        "Floating UI Cards + Top Serif",
+        "floating cards",
+        "Boring, but it works"
+      ],
+      "layout": {
+        "background": "dark moody studio",
+        "face": "centred presenter",
+        "headline": "full-width white serif across the top with one red accent word",
+        "devices": "two tilted floating UI proof cards"
+      },
+      "notes": "Never include a YouTube New pill or other player chrome. The feed still had a New badge; the reference has it removed.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "minimal-studio-statement",
+      "label": "Minimal Studio Statement",
+      "status": "for-consideration",
+      "aliases": ["Minimal Studio Statement"],
+      "readme": "styles/thumbnails/minimal-studio-statement/README.md",
+      "reference": "styles/thumbnails/minimal-studio-statement/reference.jpg",
+      "skill_section": "Minimal Studio Statement · for consideration",
+      "source": {
+        "creator": "Big Think Clips / Arthur Brooks",
+        "title": "Your phone addiction is keeping you from achieving flow state",
+        "url": "https://www.youtube.com/watch?v=KHd-luu3M8s",
+        "on_image": "YOU'RE AN ADDICT"
+      },
+      "use_when": [
+        "One blunt two-line statement is the whole hook",
+        "A clean studio portrait with the line in the left negative space"
+      ],
+      "triggers": [
+        "minimal-studio-statement",
+        "Minimal Studio Statement",
+        "YOU'RE AN ADDICT"
+      ],
+      "layout": {
+        "background": "warm off-white studio",
+        "face": "subject on the right two-thirds",
+        "headline": "tight bold condensed uppercase black two-line statement on the left",
+        "devices": "optional small corner brand mark"
+      },
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "highlight-pill-hockey-stick",
+      "label": "Highlight Pill + Hockey-Stick Graph",
+      "status": "for-consideration",
+      "aliases": ["Highlight Pill + Hockey-Stick Graph"],
+      "readme": "styles/thumbnails/highlight-pill-hockey-stick/README.md",
+      "reference": "styles/thumbnails/highlight-pill-hockey-stick/reference.jpg",
+      "skill_section": "Highlight Pill + Hockey-Stick Graph · for consideration",
+      "related": ["rising-curve"],
+      "source": {
+        "creator": "Maddy Zhang",
+        "title": "What I'd Learn Instead of Coding in 2027",
+        "url": "https://www.youtube.com/watch?v=q3U-KYNzCGM",
+        "on_image": "Become Irreplaceable"
+      },
+      "use_when": [
+        "A skill or habit that compounds after a flat start",
+        "A white field, left cutout, red highlight box, and a hockey-stick curve"
+      ],
+      "triggers": [
+        "highlight-pill-hockey-stick",
+        "Highlight Pill + Hockey-Stick Graph",
+        "Become Irreplaceable",
+        "hockey-stick thumbnail"
+      ],
+      "layout": {
+        "background": "clean white",
+        "face": "subject cutout on the left third",
+        "headline": "bold black headline with a solid red highlight box on the key word",
+        "devices": "exponential hockey-stick curve, curved arrow to the inflection dot, small icons on the baseline"
+      },
+      "face": "styles/thumbnails/harnoor-faces/"
+    }
+  ]
+}

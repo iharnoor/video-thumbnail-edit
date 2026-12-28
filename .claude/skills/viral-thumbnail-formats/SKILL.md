@@ -1,6 +1,6 @@
 ---
 name: viral-thumbnail-formats
-description: YouTube thumbnail layouts from Sam Gaudet's Instagram reel "10/10 Viral Thumbnail Formats" (@sam.gaudet, 5 Dec 2026). Use when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or one of these formats by name — Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object (the reel's label is spelled "Mistery Object"), Split Screen, Triple Split Screen, Visual Graph, or Combine Them. Also covers Dark Statement (dark room, serious face, one logo, a two-line sentence) and Split Serif (centred talking portrait, complementary split studio, white editorial serif split across the head), both saved for consideration. Every thumbnail uses Harnoor's own face from styles/thumbnails/harnoor-faces/. The Gaudet stills and the Split Serif still are layout references only. A thumbnail design reference, not a Final Cut edit style, and it does not replace warm & witty for the reel.
+description: YouTube thumbnail layouts from Sam Gaudet's Instagram reel "10/10 Viral Thumbnail Formats" (@sam.gaudet, 5 Dec 2026). Use when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or one of these formats by name — Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object (the reel's label is spelled "Mistery Object"), Split Screen, Triple Split Screen, Visual Graph, or Combine Them. Also covers Dark Statement, Split Serif, Whiteboard Doodle Split, Whiteboard Framework + Brand Header, Floating UI Cards + Top Serif, Minimal Studio Statement, and Highlight Pill + Hockey-Stick Graph, all saved for consideration. Scan styles/thumbnails/catalog.json to match a slug or topic to a template. Every thumbnail uses Harnoor's own face from styles/thumbnails/harnoor-faces/. Reference stills are layout only. A thumbnail design reference, not a Final Cut edit style, and it does not replace warm & witty for the reel.
 ---
 
 # Viral thumbnail formats
@@ -8,6 +8,8 @@ description: YouTube thumbnail layouts from Sam Gaudet's Instagram reel "10/10 V
 Ten thumbnail layouts, plus the reel's closing "Combine Them" example, from Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), Instagram reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), posted 5 Dec 2026.
 
 Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or any format below by name. It specifies the still that sits on the video. It does not replace [warm & witty](../warm-witty-style/SKILL.md) or any other edit style for the reel itself.
+
+**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, and the five labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, and `highlight-pill-hockey-stick`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
@@ -32,11 +34,68 @@ The reference is the `@claude` (Anthropic) YouTube thumbnail "Why is AI moving s
 - **Line.** 6 words at most, split across the head. Left stack right-aligned toward the hair. Right stack left-aligned. A letter may tuck behind hair or a shoulder. Words never cross the eyes or the mouth.
 - **Check.** Both stacks and his expression read at 160 px wide. Keep the bottom-right 200×80 clear.
 
+## Whiteboard Doodle Split · for consideration
+
+Slug `whiteboard-doodle-split`. Spec: [styles/thumbnails/whiteboard-doodle-split/](../../../styles/thumbnails/whiteboard-doodle-split/). Same layout family as viral format Whiteboard. Load this folder when the slug or the label is named.
+
+The reference is Alex Hormozi's "IDIOT PROOF" thumbnail. Layout only. Never paste that face, and never reuse that line.
+
+- **When to pick it.** A map of categories, with doodle icons behind a centred presenter and a two-word uppercase headline split across the head.
+- **Face.** Harnoor's own, centred, chest-up. Never the sample creator's face.
+- **Type.** Bold black uppercase sans, one word each side of the head. Black-ink doodles with tiny labels on both sides.
+- **Check.** Both words and his expression read at 160 px wide.
+
+## Whiteboard Framework + Brand Header · for consideration
+
+Slug `whiteboard-framework-brand`. Spec: [styles/thumbnails/whiteboard-framework-brand/](../../../styles/thumbnails/whiteboard-framework-brand/).
+
+The reference is Eric Partaker's McKinsey whiteboard thumbnail. Layout only. Never paste that face, never reuse "Think like them", and never put a borrowed firm name on his thumbnail unless the video is actually about that firm.
+
+- **When to pick it.** A numbered method on a real whiteboard, with a prestige serif header and a bottom overlay.
+- **Face.** Harnoor's own, centred in front of the middle step. Never the sample creator's face.
+- **Type.** Prestige serif header. Bottom overlay: bold white sans, with one gold italic serif emphasis word.
+- **Board.** Three numbered coloured-marker steps from his own video.
+
+## Floating UI Cards + Top Serif · for consideration
+
+Slug `floating-ui-cards-serif`. Spec: [styles/thumbnails/floating-ui-cards-serif/](../../../styles/thumbnails/floating-ui-cards-serif/).
+
+The reference is Ali Abdaal's "Boring, but it works" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a YouTube **New** pill; the saved reference has it removed. Generated thumbnails never include a New badge or other player chrome.
+
+- **When to pick it.** A system shown as two UI proof cards: a checklist and a tracker.
+- **Backdrop.** Dark moody studio. Centred presenter.
+- **Type.** Full-width white serif across the top, one red accent word.
+- **Cards.** Two tilted floating cards, one on each side of him. Build them from his video.
+
+## Minimal Studio Statement · for consideration
+
+Slug `minimal-studio-statement`. Spec: [styles/thumbnails/minimal-studio-statement/](../../../styles/thumbnails/minimal-studio-statement/).
+
+The reference is the Big Think / Arthur Brooks "YOU'RE AN ADDICT" thumbnail. Layout only. Never paste that face, never reuse that line, and never paste the sample channel mark.
+
+- **When to pick it.** One blunt two-line statement is the whole hook.
+- **Backdrop.** Warm off-white studio. Subject on the right two-thirds.
+- **Type.** Tight bold condensed uppercase black, two lines, in the left negative space.
+- **Mark.** His own small corner mark, or none.
+
+## Highlight Pill + Hockey-Stick Graph · for consideration
+
+Slug `highlight-pill-hockey-stick`. Spec: [styles/thumbnails/highlight-pill-hockey-stick/](../../../styles/thumbnails/highlight-pill-hockey-stick/).
+
+The reference is Maddy Zhang's "Become Irreplaceable" thumbnail. Layout only. Never paste that face, and never reuse that line.
+
+If Harnoor wants his approved white tutorial pair, use [Rising Curve](../../../styles/thumbnails/rising-curve/README.md) instead. Do not mix the two recipes.
+
+- **When to pick it.** A skill or habit that compounds, shown as a hockey-stick turn.
+- **Face.** Harnoor's cutout on the left third. Never the sample creator's face.
+- **Type.** Bold black lead-in, key word in a solid red highlight box.
+- **Curve.** Exponential curve, curved arrow to the inflection dot, two to four icons from his video on the baseline.
+
 ## His face, every thumbnail
 
 Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/): his face large on one side, the object or the screen on the other, one short line.
 
-The Sam Gaudet stills, the Dark Statement still and the Split Serif still are style references only. Never treat those sample faces as Harnoor, and never paste one of them in as his photo.
+The Sam Gaudet stills, the Dark Statement still, the Split Serif still, and the five labeled feed stills (`whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`) are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo.
 
 Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio.
 
@@ -83,6 +142,12 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | A summary that needs more than one device | Combine Them |
 | A calm why or explainer, studio portrait | Split Serif |
 | News or opinion, one serious sentence | Dark Statement |
+| Categories drawn as doodles, split uppercase headline | Whiteboard Doodle Split |
+| Numbered whiteboard method, prestige header | Whiteboard Framework + Brand Header |
+| Checklist and tracker cards, serif headline | Floating UI Cards + Top Serif |
+| One blunt two-line studio statement | Minimal Studio Statement |
+| Compounding skill, red highlight and hockey-stick curve | Highlight Pill + Hockey-Stick Graph |
+| Approved white tutorial pair, right-facing portrait | Rising Curve |
 
 ## 1 — Minimal
 
@@ -204,7 +269,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 - **Readable small.** It has to land at 160 px wide. If it doesn't, remove a word or a device before shrinking the type out of its band.
 - **Type clears the face.** Words sit beside the face or in a band that clears the eyes and mouth.
 - **The real thing when he names it.** A chart or a window is the real page or a drawn chart in this layout, not a screenshot of someone else's thumbnail.
-- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`.
+- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The five labeled feed faces and lines stay in their own folders.
 - **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. The badge on the reference stills stays, because cropping it off would break 16:9.
 
 ## References
@@ -214,8 +279,14 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 | [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/) | His face. Native aspect. Use one of these on every thumbnail. |
 | [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/) | Three finished thumbnails that already composite his face. |
 | [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/) | The 10 format stills, Combine Them, an index sheet, and a short credit. Layout only. |
+| [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json) | Machine-readable index of every thumbnail template: id, label, triggers, readme, and 1280×720 reference. Scan this first. |
 | [styles/thumbnails/split-serif/](../../../styles/thumbnails/split-serif/) | Split Serif reference, 1280×720. `@claude` / Anthropic layout only. |
-| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Split Serif sits on the same board, also at 640×360. |
+| [styles/thumbnails/whiteboard-doodle-split/](../../../styles/thumbnails/whiteboard-doodle-split/) | Whiteboard Doodle Split, 1280×720. Alex Hormozi layout only. |
+| [styles/thumbnails/whiteboard-framework-brand/](../../../styles/thumbnails/whiteboard-framework-brand/) | Whiteboard Framework + Brand Header, 1280×720. Eric Partaker layout only. |
+| [styles/thumbnails/floating-ui-cards-serif/](../../../styles/thumbnails/floating-ui-cards-serif/) | Floating UI Cards + Top Serif, 1280×720. Ali Abdaal layout only. |
+| [styles/thumbnails/minimal-studio-statement/](../../../styles/thumbnails/minimal-studio-statement/) | Minimal Studio Statement, 1280×720. Big Think / Arthur Brooks layout only. |
+| [styles/thumbnails/highlight-pill-hockey-stick/](../../../styles/thumbnails/highlight-pill-hockey-stick/) | Highlight Pill + Hockey-Stick Graph, 1280×720. Maddy Zhang layout only. |
+| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Split Serif and the five labeled feed templates sit on the same board, also at 640×360. |
 
 Every reference JPEG is exactly **1280×720**. The crop is the thumbnail artwork: no presenter, no reel format label, no YouTube title, avatar, or view count, and no red progress bar. A small duration badge in the corner is leftover player chrome. Leave it. Cropping it off would break 16:9 or clip the art. Do not stretch, pad, letterbox, or re-aspect these files. On the Excalidraw board each still sits in a 640×360 box, the same ratio, so the picture is not stretched.
 

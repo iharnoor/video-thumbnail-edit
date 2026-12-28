@@ -2,7 +2,7 @@
 
 Choose a photo by expression, then by setting or outfit. Keep its original proportions. The three face crops retain the background around the face. Files ending in ` - Cutout.png` have transparent backgrounds.
 
-[Finished Thumbnails](Finished%20Thumbnails/) shows how Harnoor places his face alongside a headline or product. Use [viral formats](../viral-formats/), [Dark Statement](../dark-statement/) and [Split Serif](../split-serif/) for layout references only.
+[Finished Thumbnails](Finished%20Thumbnails/) shows how Harnoor places his face alongside a headline or product. Every generated thumbnail MUST use a face from this folder, never the sample creator's face from a reference still. Scan [the thumbnail catalog](../catalog.json) to pick a layout. Use [viral formats](../viral-formats/), [Dark Statement](../dark-statement/), [Split Serif](../split-serif/), [Whiteboard Doodle Split](../whiteboard-doodle-split/), [Whiteboard Framework + Brand Header](../whiteboard-framework-brand/), [Floating UI Cards + Top Serif](../floating-ui-cards-serif/), [Minimal Studio Statement](../minimal-studio-statement/) and [Highlight Pill + Hockey-Stick Graph](../highlight-pill-hockey-stick/) for layout references only.
 
 ## Leather jacket
 

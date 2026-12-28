@@ -1,6 +1,8 @@
 # Viral thumbnail formats — reference stills
 
-Third-party reference for thumbnail layout. These are not Harnoor's thumbnails, and the titles and faces in them are not his to reuse. Every thumbnail uses his face from [../harnoor-faces/](../harnoor-faces/).
+Third-party reference for thumbnail layout. These are not Harnoor's thumbnails, and the titles and faces in them are not his to reuse. Every generated thumbnail MUST use Harnoor's face from [../harnoor-faces/](../harnoor-faces/), never the sample creator's face from a reference still.
+
+Scan [../catalog.json](../catalog.json) to match a slug or topic to any thumbnail template in this repo, including these eleven stills and the labeled folders beside them.
 
 **Source.** Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), Instagram reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), posted 5 Dec 2026.
 
@@ -22,6 +24,6 @@ Every numbered JPEG is exactly **1280×720** (16:9), cropped to the thumbnail ar
 
 `contact-sheet.jpg` is an index of those eleven files, each placed at 16:9. The numbered files are the references.
 
-`viral-thumbnail-formats.excalidraw` is the reference board: every format, with its number, name, a short layout recipe, and the still at 640×360 (16:9, not stretched). Split Serif, saved for consideration, sits on the same board at 640×360. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app.
+`viral-thumbnail-formats.excalidraw` is the reference board: every format, with its number, name, a short layout recipe, and the still at 640×360 (16:9, not stretched). Split Serif and the five labeled feed templates (`whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`), all saved for consideration, sit on the same board at 640×360. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app.
 
 The build rules are in [`.claude/skills/viral-thumbnail-formats/SKILL.md`](../../../.claude/skills/viral-thumbnail-formats/SKILL.md).
