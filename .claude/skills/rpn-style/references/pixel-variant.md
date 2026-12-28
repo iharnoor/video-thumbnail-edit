@@ -88,7 +88,7 @@ Learned from a reference reel Harnoor sent (structure only, none of its content)
 
 ### Object-in-hand beats: no visuals (Starship, Nov 15)
 
-Harnoor's rule: when he holds up or points at a physical object, the shot is **full face at scale 1, whole frame, no graphics**. The object and his hands are the visual. Move the caption above his head (about y 210) so it clears the object. Confirm each such beat on 3 stills. Splits go only on lines that aren't about the object (the event, a stat, a post). On the Starship reel that came out as about 34% split and 66% face, which is right for an object-led take.
+Harnoor's rule: when he holds up or points at a physical object, the shot is **full face at scale 1, whole frame, no graphics**. Captions stay, and so does the opening title when this is the first shot; keep both clear of his face and the object. The object and his hands are the visual. Move the caption above his head (about y 210) so it clears the object. Confirm each such beat on 3 stills. Splits go only on lines that aren't about the object (the event, a stat, a post). On the Starship reel that came out as about 34% split and 66% face, which is right for an object-led take.
 
 ### Harnoor's FCP pass on IMG_0045: cut and ending (Nov 28 2026)
 

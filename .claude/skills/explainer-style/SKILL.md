@@ -1,6 +1,6 @@
 ---
 name: explainer-style
-description: Use when Harnoor asks for Explainer, or for any presenter-led video, especially a vertical short, where he names no style. This is the default. Not for long walkthroughs, screen-only demos or faceless pieces.
+description: Use when Harnoor asks for Explainer, or for any presenter-led video, especially a vertical short, where he names no style. This is the default. Not for split screens, long walkthroughs, screen-only demos or faceless pieces.
 ---
 
 # Explainer

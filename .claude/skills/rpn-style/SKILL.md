@@ -9,9 +9,9 @@ description: 'Use when Harnoor says RPN, "the RPN style" or "like the rpn reel",
 
 Added Dec 27, 2026. Where instructions differ, follow this order: these preferences, then the [pixel variant](references/pixel-variant.md), then the reference measurements below. A reel that continues an existing series keeps that series' accent. Explainer remains the usual presenter-led default. Use RPN when requested.
 
-- Open on the live face with a clear visual hook above it. For price comparisons, show the amounts together immediately and label estimates or conditions. Animate one custom illustration that explains the comparison.
+- Open on the live face with a clear visual hook above it. When he holds up or points at an object in the opening, the object is the hook: full face, whole frame, only the title and captions, clear of his face and the object. For price comparisons, show the amounts together immediately and label estimates or conditions. Animate one custom illustration that explains the comparison.
 - Keep labels to one to three words where possible. Let the voice explain. Preserve running captions, sources, dates and necessary qualifiers.
-- Use a near-black field, white type, one restrained green accent and generous space. Carry one subtle detail from the opening illustration into later graphics. Ease each motion and hold figures still long enough to read.
+- Use a near-black field, white type, one restrained accent (green unless he asks for another colour or the series has its own) and generous space. Carry one subtle detail from the opening illustration into later graphics. Ease each motion and hold figures still long enough to read.
 - Show the actual post early. For the detail view, keep the author and tweet UI on a plain dark background. Enlarge the relevant chart rows above the presenter. Avoid blurred duplicates, side fills and extra banners. Match every value and row to the original.
 - Check the exported opening, transitions and chart close-ups at phone size. Keep the head intact and captions on the split, clear of eyes, figures and illustrations. Listen across repeated-take cuts and check the music again near the end.
 - When Harnoor skips the shareable recap, go straight to the filmed close.
