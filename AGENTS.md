@@ -13,7 +13,8 @@ Antigravity cuts a rule file at 24,000 bytes and Codex stops at 32 KB, so job-sp
 | When | Read |
 |---|---|
 | Harnoor names a style, or you are picking one | **Which skill to load** below, then that skill's `SKILL.md` |
-| He wants an outside, hand-drawn or avatar look, asks for style ideas, or you are adding a style or using Thinking Orbs | [docs/rules/styles.md](docs/rules/styles.md) |
+| He wants an outside, hand-drawn or avatar look, asks for style ideas, or you are adding a style | [docs/rules/styles.md](docs/rules/styles.md) |
+| A script line has AI thinking, searching, connecting or building, or your last two or three graphics projects had no Thinking Orbs | **Thinking Orbs** in [docs/rules/styles.md](docs/rules/styles.md), and include an orb moment |
 | 16:9, a walkthrough, a podcast, a corner cam or a screen recording with its own audio | [docs/rules/long-form.md](docs/rules/long-form.md) |
 | Writing or editing FCPXML, updating a project he re-exported, replacing audio, or missing source media | [docs/rules/final-cut.md](docs/rules/final-cut.md) |
 | Boards, a premium or profile-open reel, X or YouTube posts, or the Edits app | [docs/rules/reels.md](docs/rules/reels.md) |
@@ -92,7 +93,7 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 | Screen Share, Light Stage, Paper Podcast, Paper Explainer | the README's **Long-form styles** gallery |
 | Hand drawn, doodle explainer, whiteboard, chalkboard, Vox, 3Blue1Brown, manim, animated explainer | `hand-drawn-style` |
 | Huashu, "the moving paintings style", "a painting that moves" | `huashu-art-motion-style` |
-| anidoodle, "hand-drawn that draws itself" | `anidoodle-style` |
+| anidoodle, "the doodle style", "hand-drawn that draws itself", a drawing timelapse | `anidoodle-style` |
 | "Animated shorts", "cartoon short", claude-animated-shorts | `animated-shorts-style` |
 | Visuals look "basic", "premium visuals" or screenshots, torn paper, "look cool" (on top of the current style) | `premium-paper-cards` |
 | Avatar, digital twin, "make me say X" | `avatar-video` |

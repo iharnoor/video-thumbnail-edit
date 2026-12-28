@@ -74,6 +74,13 @@ class ThumbnailCatalog(unittest.TestCase):
             labels = [e.get('text') for e in board['elements'] if e['type'] == 'text']
             self.assertIn(slug, labels)
 
+    def test_skill_sections_are_headings_in_the_skill_file(self):
+        catalog = json.loads((ROOT / 'styles/thumbnails/catalog.json').read_text())
+        for t in catalog['templates']:
+            text = (ROOT / t.get('skill', catalog['skill'])).read_text()
+            headings = [line.lstrip('# ') for line in text.splitlines() if line.startswith('#')]
+            self.assertIn(t['skill_section'], headings, t['id'])
+
     def test_raw_feed_screenshot_is_not_in_the_repo(self):
         hits = list((ROOT / 'styles/thumbnails').rglob('*9969*'))
         hits += list((ROOT / 'styles/thumbnails').rglob('*feed*'))

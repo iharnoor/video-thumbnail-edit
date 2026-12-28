@@ -87,11 +87,18 @@ class Skills(unittest.TestCase):
         """Tools that don't list skills only see the table, so it needs the same quoted phrases."""
         rows, missing = self.routing_rows(), []
         for name, text in self.skills.items():
-            row = ' '.join(r for r in rows if f'`{name}`' in r).lower().replace('-', ' ')
+            row = ' '.join(r for r in rows if f'`{name}`' in r).lower().replace('-', ' ').replace(f'`{name}`'.replace('-', ' '), '')
             when = re.search(r'(?m)^description: (.*)$', text).group(1).split('. ')[0]   # first sentence: the triggers
             missing += [f'{name}: {q}' for q in re.findall(r'"([^"]+)"', when.replace("''", "'"))
-                        if name != 'detailed' and re.sub(r'^the | (style|look)$', '', q.lower().replace('-', ' ')) not in row]
+                        if name != 'detailed' and not re.search(   # whole words: "doodle" is not in "anidoodle"
+                            rf"(?<!\w){re.escape(re.sub(r'^the | (style|look)$', '', q.lower().replace('-', ' ')))}(?!\w)", row)]
         self.assertEqual(missing, [])
+
+    def test_thinking_orbs_are_reachable_from_the_script(self):
+        """The orb rule depends on what the script says, so the entry point has to name those words."""
+        row = next(r for r in RULES.read_text().splitlines() if r.startswith('|') and 'Thinking Orbs' in r)
+        for word in ('thinking', 'searching', 'connecting', 'building', 'docs/rules/styles.md'):
+            self.assertIn(word, row)
 
     def test_skills_point_to_where_the_outside_styles_rule_lives(self):
         for name, text in self.skills.items():
