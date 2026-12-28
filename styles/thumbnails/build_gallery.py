@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-FONT = ROOT / 'fonts/Poppins/Poppins-Bold.ttf'
+FONT = ROOT / 'fonts/poppins/Poppins-Bold.ttf'
 COLS, CELL_W, CELL_H, LABEL_H, GAP = 4, 480, 270, 56, 24
 
 GROUPS = (
@@ -54,7 +54,7 @@ def templates():
 
 
 def local(path):
-    return os.path.relpath(ROOT / path, HERE)
+    return Path(os.path.relpath(ROOT / path, HERE)).as_posix()
 
 
 def gallery():
@@ -87,7 +87,7 @@ def contact_sheet():
         with Image.open(ROOT / t['reference']) as image:
             sheet.paste(image.convert('RGB').resize((CELL_W, CELL_H), Image.LANCZOS), (x, y))
         size = 24
-        while draw.textlength(t['label'], font=ImageFont.truetype(str(FONT), size)) > CELL_W:
+        while size > 10 and draw.textlength(t['label'], font=ImageFont.truetype(str(FONT), size)) > CELL_W:
             size -= 1
         draw.text((x, y + CELL_H + 10), t['label'], font=ImageFont.truetype(str(FONT), size), fill='#1e1e1e')
     return sheet

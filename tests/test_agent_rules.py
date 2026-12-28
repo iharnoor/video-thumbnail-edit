@@ -111,7 +111,7 @@ class Skills(unittest.TestCase):
             row = ' '.join(r for r in rows if f'`{name}`' in r).replace(f'`{name}`', '')
             line = re.search(r'(?m)^description: (.*)$', self.skills[name]).group(1)
             missing += [f'{name}: {w} ({where})' for w in words for where, text in (('table', row), ('description', line))
-                        if w.lower() not in text.lower()]
+                        if not re.search(rf'(?<!\w){re.escape(w.lower())}(?!\w)', text.lower())]
         self.assertEqual(missing, [])
 
     def test_thinking_orbs_are_reachable_from_the_script(self):
