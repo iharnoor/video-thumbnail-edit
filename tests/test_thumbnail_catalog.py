@@ -29,7 +29,7 @@ class ThumbnailCatalog(unittest.TestCase):
             'minimal', 'landscape-minimal', 'whiteboard', 'powerpoint', 'levels',
             'overwhelm', 'mystery-object', 'split-screen', 'triple-split-screen',
             'visual-graph', 'combine-them', 'rising-curve', 'dark-statement',
-            'split-serif', *NEW_SLUGS,
+            'split-serif', 'podcast-trio-banner', *NEW_SLUGS,
         ):
             self.assertIn(needed, ids)
         self.assertIn(FACE_RULE, self.catalog['face_rule'])

@@ -1,4 +1,5 @@
 import importlib.util
+import io
 import json
 import re
 import unittest
@@ -52,8 +53,10 @@ class ThumbnailGallery(unittest.TestCase):
 
     def test_contact_sheet_has_a_cell_for_every_template(self):
         builder = load_builder()
-        expected = builder.contact_sheet()
-        with Image.open(THUMBS / 'contact-sheet.jpg') as sheet:
+        buf = io.BytesIO()
+        builder.contact_sheet().save(buf, format='JPEG', quality=88)
+        buf.seek(0)
+        with Image.open(buf) as expected, Image.open(THUMBS / 'contact-sheet.jpg') as sheet:
             self.assertEqual(sheet.size, builder.sheet_size(len(self.templates)))
             diff = ImageChops.difference(sheet.convert('RGB'), expected.convert('RGB'))
             for i in range(len(self.templates)):
@@ -81,7 +84,7 @@ class ThumbnailGallery(unittest.TestCase):
             names = {t['id'].lower(), t['label'].lower()}
             headings = [
                 e for e in texts
-                if re.sub(r'^\d+\s+', '', e.get('text', '').splitlines()[0]).strip().lower() in names
+                if re.sub(r'^\d+\s+', '', e.get('text', '').strip()).lower() in names
             ]
             self.assertTrue(headings, f"{t['id']}: missing active heading on Excalidraw board")
             paired = [

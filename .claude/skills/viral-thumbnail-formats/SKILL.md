@@ -1,6 +1,6 @@
 ---
 name: viral-thumbnail-formats
-description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnail style sheet, or a format by name: Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object, Split Screen, Triple Split Screen, Visual Graph, Combine Them, Dark Statement, Split Serif, Rising Curve, Whiteboard Doodle Split, Whiteboard Framework, Floating UI Cards, Minimal Studio Statement, Highlight Pill.'
+description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnail style sheet, or a format by name: Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object, Split Screen, Triple Split Screen, Visual Graph, Combine Them, Dark Statement, Split Serif, Podcast Trio Banner, Rising Curve, Whiteboard Doodle Split, Whiteboard Framework, Floating UI Cards, Minimal Studio Statement, Highlight Pill.'
 ---
 
 # Viral thumbnail formats
@@ -11,7 +11,7 @@ Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a 
 
 **All templates on one page:** [styles/thumbnails/README.md](../../../styles/thumbnails/README.md).
 
-**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, and the five labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, and `highlight-pill-hockey-stick`.
+**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the five labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, and `highlight-pill-hockey-stick`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
@@ -36,6 +36,10 @@ The reference is the `@claude` (Anthropic) YouTube thumbnail "Why is AI moving s
 - **Line.** 6 words at most, split across the head. Two staggered stacks: in each, the second line steps right. A letter may tuck behind hair or a shoulder. Words never cross the eyes or the mouth.
 - **Check.** Both stacks and his expression read at 160 px wide. Keep the bottom-right 200×80 clear.
 
+## Podcast Trio Banner · for consideration
+
+For a podcast or interview episode discussing a third person or company, consider the [Podcast Trio Banner layout](../../../styles/thumbnails/podcast-trio-banner/README.md): angled bright yellow flanks around a dark maroon centre, host and guest on the sides with broadcast mics, the third subject framed lower-centre, and a two-line stacked yellow-and-navy uppercase question banner across the top. Harnoor hasn't approved a thumbnail in it yet. Use Harnoor's face, the real guest, the real subject, and a new 3–5 word line.
+
 ## Labeled feed templates · for consideration
 
 **Required reading before using one:** [references/labeled-feed-templates.md](references/labeled-feed-templates.md) covers Whiteboard Doodle Split, Whiteboard Framework + Brand Header, Floating UI Cards + Top Serif, Minimal Studio Statement, Highlight Pill + Hockey-Stick Graph.
@@ -44,7 +48,7 @@ The reference is the `@claude` (Anthropic) YouTube thumbnail "Why is AI moving s
 
 Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/): his face large on one side, the object or the screen on the other, one short line.
 
-The Sam Gaudet stills, the Dark Statement still, the Split Serif still, and the five labeled feed stills (`whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`) are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo.
+The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the five labeled feed stills (`whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`) are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo.
 
 Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio.
 
