@@ -1,6 +1,6 @@
 ---
 name: anidoodle-style
-description: Pointer and house rules for the outside style "anidoodle" (alexgreensh/anidoodle, Apache-2.0). Hand-drawn art written as code in 32 styles (pencil and watercolour, coloured pencil, marker comic, risograph, woodcut, sumi-e, chalkboard, cyanotype blueprint, cut paper, embroidery, pixel art, toy brick and more), where every picture draws itself mark by mark in the order an artist works. It renders stills, draw-on films, loops, alpha WebM/APNG stickers and launch films in 9:16 or 16:9. Use only when Harnoor asks for anidoodle, "the doodle style", "hand-drawn that draws itself" or a drawing timelapse, or picks it from an outside-styles suggestion. Never a default.
+description: 'Use only when Harnoor names anidoodle, "the doodle style", "hand-drawn that draws itself" or a drawing timelapse, or picks it from hand-drawn-style.'
 ---
 
 # anidoodle (outside style)

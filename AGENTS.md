@@ -12,7 +12,8 @@ Codex reads only the first 32 KB of this file, so job-specific rules live in `do
 
 | When | Read |
 |---|---|
-| Harnoor names a style, says "my fav style" (Split Stage), "/fast" (Fast RPN) or "cartoon" (Toybox), wants an outside, hand-drawn or avatar look, or you are picking a style | [docs/rules/styles.md](docs/rules/styles.md), then that style's `SKILL.md` |
+| Harnoor names a style, or you are picking one | **Which skill to load** below, then that skill's `SKILL.md` |
+| He wants an outside, hand-drawn or avatar look, asks for style ideas, or you are adding a style or using Thinking Orbs | [docs/rules/styles.md](docs/rules/styles.md) |
 | 16:9, a walkthrough, a podcast, a corner cam or a screen recording with its own audio | [docs/rules/long-form.md](docs/rules/long-form.md) |
 | Writing or editing FCPXML, updating a project he re-exported, replacing audio, or missing source media | [docs/rules/final-cut.md](docs/rules/final-cut.md) |
 | Boards, a premium or profile-open reel, X or YouTube posts, or the Edits app | [docs/rules/reels.md](docs/rules/reels.md) |
@@ -23,7 +24,7 @@ Codex reads only the first 32 KB of this file, so job-specific rules live in `do
 
 - **No text over the face (every style).** Captions, titles, word art and emphasis words sit above the head, on a split seam or on the chest, never over the eyes or mouth. Mariah Paper's proof cards may cover the face for a moment; words never do.
 - **Every short has running captions (shorts only; long form has none).** Use the chosen style's caption, on its own "Captions" lane, plus an SRT, even when the reference reel had none. Harnoor, Dec 8, 2026, after two Mist Board reels shipped without them: "remember to add captions next time". Mist Board's caption spec is in its skill.
-- **Every short opens with a title by 2 s (shorts only; long form gets none).** 4–5 words max, the hook in words, on its own FCPXML lane named "Title" (plus an alpha `.mov`) so Harnoor can turn it off. Look and layout per style; for RPN see its "Opening title" section. **If he asks for a hook line he never says on camera** ("It's over" on the Claude Mac apps reels, Dec 2026), check the transcript first, then ask: a text title only, a pickup or an avatar line. He chose the text title, so that's the default.
+- **Every short opens with a title by 2 s (shorts only; long form gets none).** 4–5 words max, the hook in words, on its own FCPXML lane named "Title" (plus an alpha `.mov`) so Harnoor can turn it off. Look and layout per style; for RPN see "Opening title" in its [pixel variant](.claude/skills/rpn-style/references/pixel-variant.md). **If he asks for a hook line he never says on camera** ("It's over" on the Claude Mac apps reels, Dec 2026), check the transcript first, then ask: a text title only, a pickup or an avatar line. He chose the text title, so that's the default.
 - **Don't crop in on his face.** On split shots his head (hair to chin) is about 70% of the lower half, with collar and shoulders in frame (his own FCP fix: scale 0.925, not 1.065). Fill side strips with blur, never zoom in to hide them. Full face pieces stay as they are. **On Sky Blue Split this has been replaced by his own crop** (CMU reel, Dec 8, 2026): the camera fills the full width at scale 1.00756, position (0.159, −28.248), on every split shot. The seam trims the top of his hair and his eyes sit about 45% down the lower half. See the skill.
 - **Layer everything (shorts and long form).** Every overlay is its own connected clip on its own named FCPXML lane, so Harnoor can disable, move, re-time or edit any one in Final Cut without touching the rest. That covers the title, captions, each graphics run, every chip, note and lower third, each match-cut burst, post and screenshot cards, and on long form **the corner cam too** (its own alpha `.mov` or a masked camera clip, never baked into the screen clip), with the screen recording on its own lane, punched in with `adjust-transform` on the real source where possible. Music and SFX sit on their own lanes. Never bake text or the cam into the camera or screen clip, and never merge two overlays into one clip. The preview MP4 is the only full composite. Harnoor, Nov 27, 2026: "overlay has to be in a separate layer in Final Cut Pro, so I can make changes to every layer".
 - **Never overwrite media Final Cut has imported (every edit).** Once Harnoor has opened an FCPXML, its graphics `.mov`s (title, captions, overlays) are frozen. Final Cut keeps the copy it imported and shows a red "Missing Clip" in playback and export when a file is re-rendered under the same name. Put every change into new file names (e.g. `Title v2.mov`) and a new versioned project ("… - fixed"), then open that. Found on the Air India lounge reels (Dec 9, 2026): a re-rendered title and arrow came out as Missing Clip in his export.
@@ -58,6 +59,46 @@ Codex reads only the first 32 KB of this file, so job-specific rules live in `do
 - **FCPXML times sit on the frame grid.** Snap every `offset` and `start`, b-roll source starts included, to the 1/30 s grid. Otherwise FCP warns "not on an edit frame boundary" for 23.976, 29.97 or 59.94 sources and for their connected children. Validate against FCP's own `FCPXMLv1_14.dtd`. Inside an `asset-clip`, `chapter-marker`s go after the connected clips, or the DTD check fails.
 - Give dialogue, music and each sound cue independent controls. Mute duplicate camera and screen audio when using cleaned dialogue.
 - Validate the XML against Final Cut's installed DTD. Open a new version and verify the actual timeline contains separate source clips, titles and audio. Check the first frame, a split shot and the reveal. A rendered preview only verifies the export.
+
+## Which skill to load
+
+Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, then load that skill before building. If your tool doesn't list these skills, open the file directly. Read any file it marks as required reading too.
+
+| Harnoor says | Load |
+|---|---|
+| Explainer and most presenter-led videos | `explainer-style` |
+| "My fav style", "my favorite", Split Stage, Nick Saraev, **Kallaway crop** (the default on split shots) | `split-stage-style` |
+| RPN, "like the rpn reel" | `rpn-style` |
+| `/fast <video>`, "do it fast", a quick RPN | `fast-rpn` |
+| "The cartoon style", cartoonish, the blue paper style, Toybox | `toybox-style` |
+| Vlog, playful reel, Golden Vlog, the Neighborsgiving style | `golden-vlog-style` |
+| Sky Blue Split, the avatar-reel look, the ESP32 look | `sky-blue-split-style` |
+| Dark Stage, "the mix", "split stage x proof stack", "like the Kimi reel" | `dark-stage-style` |
+| Proof Stack, the "fav style.mp4" example look | `proof-stack-style` |
+| Minimal Proof, "minimal captions", the Looki style, the Anthropic residency reel or style | `minimal-proof-style` |
+| Warm & witty | `warm-witty-style` |
+| Editorial, magazine, "the premium look" | `editorial-style` |
+| Dark, cinematic, moody | `dark-cinematic-style` |
+| Graph Paper, "the grid explainer reel" | `graph-paper-style` |
+| Mariah Paper, "the crumpled paper reel" | `mariah-paper-style` |
+| Mist Board, Visual Using, "the visual-first explainer" | `mist-board-style` |
+| Documentary Red, "the documentary style", "the On failure reel" | `documentary-red-style` |
+| Night Terminal, "faceless tech documentary" (9:16) | `night-terminal-style` |
+| Telepathy, Telepath UI | `telepathy-style` |
+| Studio, or a walkthrough with no style named | [docs/studio-walkthrough.md](docs/studio-walkthrough.md) |
+| Night Desk, Typecraft, herdr, a darker, punchier dev review | `night-desk-style` |
+| Riley, Riley Brown, Desk Notes, a bright, friendly AI-tool video | `riley-style` |
+| Sam Witteveen, Midnight Board, "the dark board", a faceless narrated 16:9 explainer | `witteveen-style` |
+| Screen Share, Light Stage, Paper Podcast, Paper Explainer | the README's **Long-form styles** gallery |
+| Hand drawn, doodle explainer, whiteboard, chalkboard, Vox, 3Blue1Brown, manim, animated explainer | `hand-drawn-style` |
+| Huashu, "a painting that moves" | `huashu-art-motion-style` |
+| anidoodle, art that draws itself | `anidoodle-style` |
+| "Animated shorts", "cartoon short", claude-animated-shorts | `animated-shorts-style` |
+| Visuals look basic, premium screenshots, torn paper (on top of the current style) | `premium-paper-cards` |
+| Avatar, digital twin, "make me say X" | `avatar-video` |
+| Match cut, image burst, a more intense opener | `match-cut-intro` |
+| A podcast or two-person conversation | `podcast-clips` |
+| Any thumbnail | `viral-thumbnail-formats` |
 
 ## Picking a style
 

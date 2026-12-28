@@ -138,7 +138,7 @@ Every long-form look I've used, with a frame from its build. All long form follo
 | [![Studio chapter reveal](styles/screenshots/long-studio.jpg)](docs/studio-walkthrough.md) |
 | Keep the full opening, show the real app and reveal each step on a five-card chart. See the [Final Cut layer map](docs/studio-walkthrough.md#final-cut-layer-map) for editable privacy controls. |
 
-| [Screen Share](#long-form-screen-share-default) | [Light Stage](#long-form-light-stage) | [Paper Podcast](#long-form-paper-podcast) | [Night Desk-Typecraft](#long-form-night-desk-typecraft) (new) |
+| [Screen Share](#long-form-screen-share-classic) | [Light Stage](#long-form-light-stage) | [Paper Podcast](#long-form-paper-podcast) | [Night Desk-Typecraft](#long-form-night-desk-typecraft) (new) |
 | --- | --- | --- | --- |
 | <img src="styles/screenshots/long-screen-share.jpg" alt="Screen Share" width="220"> | <img src="styles/screenshots/long-light-stage.jpg" alt="Light Stage" width="220"> | <img src="styles/screenshots/long-paper-podcast.jpg" alt="Paper Podcast" width="220"> | <img src="styles/screenshots/long-night-desk.jpg" alt="Night Desk-Typecraft" width="220"> |
 | **[Paper Explainer](#long-form-paper-explainer)** | **[Riley](#long-form-riley)** (new) | **[Midnight Board](#long-form-midnight-board-sam-witteveen-reference)** (new) |  |

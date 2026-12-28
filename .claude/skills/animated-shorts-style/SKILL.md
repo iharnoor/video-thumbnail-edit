@@ -1,6 +1,6 @@
 ---
 name: animated-shorts-style
-description: Pointer and house rules for the outside style "Claude Animated Shorts" (mromidev/claude-animated-shorts, MIT). 55–70 s vertical animated story shorts with 2D ink-outlined characters in a colourful 3D town, lens blur, gliding cameras, a march score and SFX, rendered with three.js inside Remotion. Use only when Harnoor says "animated shorts", "cartoon short" or names the repo. Never a default. "The cartoon style" is Toybox, not this.
+description: 'Use only when Harnoor says "animated shorts", "cartoon short" or names claude-animated-shorts. "The cartoon style" means toybox-style.'
 ---
 
 # Claude Animated Shorts (outside style)

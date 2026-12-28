@@ -1,6 +1,6 @@
 ---
 name: night-desk-style
-description: Harnoor's "Night Desk-Typecraft" long-form 16:9 style (learned Nov 2026 from Typecraft's "I LOVE the herdr desktop app" video). It alternates a full-frame talking head at the desk, with punch-ins on cuts, and full-frame dark-mode screen recording with a yellow-outlined portrait corner cam. Big one-word keyword slams land beside the head, chapter cards sit on a dark scanline wall ("CODE to CALL"), and neon diagram boards with spaced mono titles carry the how-it-works beats. Red boxes mark what he points at, under a moody night grade. No captions; loose cuts close to the raw take. Use when Harnoor asks for Night Desk, Night Desk-Typecraft, "the Typecraft style", "the herdr style", "the dark dev review look" or a darker, more energetic long form (Screen Share stays the default long form).
+description: 'Use when Harnoor says "the Typecraft style", "the herdr style", Night Desk or "the dark dev review look", or for a darker, energetic 16:9 long-form dev review with Harnoor''s face. For faceless 9:16, use night-terminal-style.'
 ---
 
 # Night Desk-Typecraft (long form, 16:9)

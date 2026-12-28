@@ -1,6 +1,6 @@
 ---
 name: huashu-art-motion-style
-description: Pointer and house rules for the outside style "Huashu Art Motion" (alchaincyf/huashu-art-motion, MIT). Art-history styles drawn in code that actually move (Van Gogh flow-field strokes, Monet, Seurat, Matisse cut paper, ink wash, pop art, 8-bit, vaporwave and more), plus explainer grammars (whiteboard, Vox collage, 3Blue1Brown-style morphs, kinetic type, Keynote UI, finance charts) rendered from a JSON cue spec, in portrait or landscape, with optional alpha. Use only when Harnoor asks for Huashu, "huashu art motion", "the moving paintings style" or "make it look like a painting that moves", or picks it from an outside-styles suggestion. Never a default.
+description: 'Use only when Harnoor names Huashu, "the moving paintings style" or "a painting that moves", or picks it from hand-drawn-style.'
 ---
 
 # Huashu Art Motion (outside style)

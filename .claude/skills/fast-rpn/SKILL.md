@@ -1,13 +1,13 @@
 ---
 name: fast-rpn
-description: Harnoor's FAST RPN-pixel reel workflow, a finished 9:16 reel in about 12 minutes. It reuses the newest sister reel's pipeline, adds a match-cut burst at ~2 s and 2–4 key visuals at most (the source page that proves the claim, plus a number or logo card), and keeps everything else full face with captions. Use when Harnoor types "/fast <video>", or asks for a "quick RPN", "fast RPN", "do it fast" or "fast reel" edit of a talking-head clip.
+description: 'Use when Harnoor types "/fast <video>" or asks for a quick RPN, fast RPN, "do it fast" or a fast reel from a talking-head clip.'
 ---
 
 # /fast: quick RPN-pixel reel
 
 The first build was IMG_1805, "Jensen Huang is back as Nvidia CEO" (Nov 23, 2026): **11.5 min** from start to a DTD-valid FCPXML opened in Final Cut. The reference project is `videos/img1805-rpn/` (`project.md` has the cut, the fact-check and the timings).
 
-This skill covers **speed and scope only**. For the look, read the repo's `rpn-style` skill (RPN pixel variant section). For the burst, read [`match-cut-intro`](../match-cut-intro/SKILL.md). Don't restate their rules here.
+This skill covers **speed and scope only**. For the look, read [`rpn-style`](../rpn-style/SKILL.md) and its [pixel variant](../rpn-style/references/pixel-variant.md). For the burst, read [`match-cut-intro`](../match-cut-intro/SKILL.md). Don't restate their rules here.
 
 ## Stage order (with IMG_1805 times)
 
