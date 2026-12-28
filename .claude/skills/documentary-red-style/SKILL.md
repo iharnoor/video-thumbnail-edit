@@ -1,13 +1,13 @@
 ---
 name: documentary-red-style
-description: Harnoor's "Documentary Red" short-form video style, learned from a reference reel (Dec 2026). A spoken quote or story cut like a 20-second documentary in three colours. Warm paper with a thin header, page number and source line for the setup and the resolution, a near-black room for the heavy middle, one crimson. Black-and-white cutouts stand on a perfect red disc, the captions are the design (thin small lead-ins, one huge heavy key word), and an object acts out each key word (a card is sliced on "cut", lamps go out, balls pour, a word is struck through). Boards whip past with motion blur or open through a red circle, and the last line holds still. Use when Harnoor asks for Documentary Red, "the documentary style", "paper, black and red" or "the On failure reel" (no style is the default, so also pick it when it fits the video best).
+description: 'Use when Harnoor says "the documentary style", "paper, black and red", Documentary Red or "the On failure reel", or for a short built on a spoken quote, speech or life story.'
 ---
 
 # Documentary Red (from a reference reel)
 
 Learned from one Instagram reel Harnoor linked on Dec 25, 2026 ([vibha.in.progress, posted Dec 24](https://www.instagram.com/reel/DhVKgvfNlo1/)). It films a monitor where an AI chat edits a 2009 Barack Obama speech, and this style is the edited clip on that monitor, not the reel around it. The reel, the rectified panel and the notes are never committed. This skill takes the techniques only: none of the speech, footage, frames, picture plates or lines.
 
-No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
+Explainer is the usual default for presenter-led videos. Use this when Harnoor asks for it, or when it suits the format better (see AGENTS.md, **Picking a style**).
 
 **Core idea:** the words are the picture. Nobody explains anything. The voice says a line, the line is set in type as it is spoken, and one object does literally what the key word says. The light tells the story: paper while things are fine, a dark room when they are not, paper again when it resolves. Best for one short strong thought with a turn in it: a quote, a speech clip, a lesson from a failure, the emotional open of a longer piece. 15–40 s. Not for tutorials, demos or news with many named things, because there is nowhere to show a real screen.
 

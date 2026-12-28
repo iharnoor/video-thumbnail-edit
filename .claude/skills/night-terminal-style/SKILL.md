@@ -1,13 +1,13 @@
 ---
 name: night-terminal-style
-description: Harnoor's "Night Terminal" short-form style, learned from a reference reel (Dec 2026). A faceless 9:16 tech documentary. Voiceover over a filmed night-desk laptop, real terminal and console proof, near-black diagram boards with cyan, amber and coral labels, and night B-roll. White sentence-case captions sit in the lower third. Use when Harnoor asks for Night Terminal, "night terminal", "the night terminal style" or "faceless tech documentary" (no style is the default, so also pick it when it fits the video best). Distinct from Night Desk, which is 16:9 long form with a talking head.
+description: 'Use when Harnoor says Night Terminal or "faceless tech documentary", or for a faceless 9:16 tech story told with voiceover, terminals and night footage. For 16:9 with Harnoor''s face, use night-desk-style.'
 ---
 
 # Night Terminal (from a reference reel)
 
 Learned from one Instagram reel Harnoor linked on Dec 27, 2026 ([rick.theengineer, reel DhMPNIjtRe_](https://www.instagram.com/reel/DhMPNIjtRe_/)): a 176 s faceless experiment documentary. The reel, the transcript and the notes are never committed. This skill takes the techniques only: none of the footage, frames, lines, product names or the SSH / honeypot story.
 
-No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
+Explainer is the usual default for presenter-led videos. Use this when Harnoor asks for it, or when it suits the format better (see AGENTS.md, **Picking a style**).
 
 **Core idea:** nobody is on camera. The voice tells a small experiment, the picture proves it (a laptop on a night desk, a real terminal, a real console), and a near-black board explains the mechanism with semantic colour: cyan for his own assets and positive flows, amber for outside actors and warnings, coral only for a hard stop. Best for a first-person tech experiment, a "what happens if I leave this running" reel, or a narrated walk through logs and a diagram. 60–180 s. Not for talking-head tutorials, vlogs, or a quote with a turn (that is Documentary Red). Not Night Desk: that is 16:9 long form with his face and a yellow corner cam.
 

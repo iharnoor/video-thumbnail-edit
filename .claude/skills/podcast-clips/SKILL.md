@@ -1,6 +1,6 @@
 ---
 name: podcast-clips
-description: How Harnoor's podcast recordings are edited, both into 9:16 reels and into a full 16:9 episode. Covers picking reel moments from a speaker-labelled transcript, Vision face-centred reframing (one static crop per speaker run, stacked two-shot for exchanges), cuts that never clip a word ("let that word finish"), fact-check-before-build, Ocular Sounds SFX and beat-driven beds, and the full-episode recipe (30 s captioned cold open, then no captions). It sits on top of a visual style (Minimal Proof by default). Use whenever Harnoor hands over a podcast, interview or two-person conversation, asks for "reels from this podcast", or asks to edit the full episode.
+description: 'Use when Harnoor hands over a podcast, interview or two-person conversation, asks for "reels from this podcast", or wants the full episode edited.'
 ---
 
 # Podcast clips and episodes

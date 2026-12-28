@@ -1,6 +1,6 @@
 ---
 name: anidoodle-style
-description: Pointer and house rules for the outside style "anidoodle" (alexgreensh/anidoodle, Apache-2.0). Hand-drawn art written as code in 32 styles (pencil and watercolour, coloured pencil, marker comic, risograph, woodcut, sumi-e, chalkboard, cyanotype blueprint, cut paper, embroidery, pixel art, toy brick and more), where every picture draws itself mark by mark in the order an artist works. It renders stills, draw-on films, loops, alpha WebM/APNG stickers and launch films in 9:16 or 16:9. Use only when Harnoor asks for anidoodle, "the doodle style", "hand-drawn that draws itself" or a drawing timelapse, or picks it from an outside-styles suggestion. Never a default.
+description: 'Use only when Harnoor names anidoodle, "the doodle style", "hand-drawn that draws itself" or a drawing timelapse, or picks it from hand-drawn-style.'
 ---
 
 # anidoodle (outside style)
@@ -15,7 +15,7 @@ description: Pointer and house rules for the outside style "anidoodle" (alexgree
 
 ## When to use it
 
-- **By name only.** Harnoor asks for anidoodle, "the doodle style", a drawing timelapse or "hand-drawn that draws itself". Or the outside-styles step in AGENTS.md suggests it and he picks it.
+- **By name only.** Harnoor asks for anidoodle, "the doodle style", a drawing timelapse or "hand-drawn that draws itself". Or the outside-styles step in [docs/rules/styles.md](../../../docs/rules/styles.md) suggests it and he picks it.
 - **Good fits:** a "how it works" beat drawn as a chalkboard or blueprint; a full-screen board where an idea sketches itself while he explains it; a small alpha sticker (an object drawing itself) in the chest band; a 9:16 launch-style film for one of his builds.
 - **Bad fits:** proof beats. Real pages, posts, apps and products always get the real capture.
 - Pick one of the 32 styles per piece (its `references/styles.md` has a guide for choosing one) and keep it for the whole video.

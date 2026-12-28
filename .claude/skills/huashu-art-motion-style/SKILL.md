@@ -1,6 +1,6 @@
 ---
 name: huashu-art-motion-style
-description: Pointer and house rules for the outside style "Huashu Art Motion" (alchaincyf/huashu-art-motion, MIT). Art-history styles drawn in code that actually move (Van Gogh flow-field strokes, Monet, Seurat, Matisse cut paper, ink wash, pop art, 8-bit, vaporwave and more), plus explainer grammars (whiteboard, Vox collage, 3Blue1Brown-style morphs, kinetic type, Keynote UI, finance charts) rendered from a JSON cue spec, in portrait or landscape, with optional alpha. Use only when Harnoor asks for Huashu, "huashu art motion", "the moving paintings style" or "make it look like a painting that moves", or picks it from an outside-styles suggestion. Never a default.
+description: 'Use only when Harnoor names Huashu, "the moving paintings style", "the art history style" or "a painting that moves", or picks it from hand-drawn-style.'
 ---
 
 # Huashu Art Motion (outside style)
@@ -18,7 +18,7 @@ Gallery frames: [styles/screenshots/huashu-art-motion-9x16.jpg](../../../styles/
 
 ## When to use it
 
-- **By name only.** Harnoor asks for Huashu, huashu art motion, "moving paintings" or "the art history style". Or the outside-styles step in AGENTS.md suggests it and he picks it.
+- **By name only.** Harnoor asks for Huashu, huashu art motion, "moving paintings" or "the art history style". Or the outside-styles step in [docs/rules/styles.md](../../../docs/rules/styles.md) suggests it and he picks it.
 - **Good fits:** an art, history or "through the ages" beat; a 3–8 s full-screen board where one idea becomes a painting; a transition between sections that changes the era; a whiteboard or kinetic-type explainer clip when the house style has no drawn version.
 - **Bad fits:** proof beats. Real pages, posts, apps and products always get the real capture, never a painting of them.
 - Use one recipe per piece unless Harnoor asks to mix them. The exception is a deliberate "through the eras" sequence.

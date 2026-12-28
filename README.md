@@ -138,7 +138,7 @@ Every long-form look I've used, with a frame from its build. All long form follo
 | [![Studio chapter reveal](styles/screenshots/long-studio.jpg)](docs/studio-walkthrough.md) |
 | Keep the full opening, show the real app and reveal each step on a five-card chart. See the [Final Cut layer map](docs/studio-walkthrough.md#final-cut-layer-map) for editable privacy controls. |
 
-| [Screen Share](#long-form-screen-share-default) | [Light Stage](#long-form-light-stage) | [Paper Podcast](#long-form-paper-podcast) | [Night Desk-Typecraft](#long-form-night-desk-typecraft) (new) |
+| [Screen Share](#long-form-screen-share-classic) | [Light Stage](#long-form-light-stage) | [Paper Podcast](#long-form-paper-podcast) | [Night Desk-Typecraft](#long-form-night-desk-typecraft) (new) |
 | --- | --- | --- | --- |
 | <img src="styles/screenshots/long-screen-share.jpg" alt="Screen Share" width="220"> | <img src="styles/screenshots/long-light-stage.jpg" alt="Light Stage" width="220"> | <img src="styles/screenshots/long-paper-podcast.jpg" alt="Paper Podcast" width="220"> | <img src="styles/screenshots/long-night-desk.jpg" alt="Night Desk-Typecraft" width="220"> |
 | **[Paper Explainer](#long-form-paper-explainer)** | **[Riley](#long-form-riley)** (new) | **[Midnight Board](#long-form-midnight-board-sam-witteveen-reference)** (new) |  |
@@ -360,7 +360,7 @@ Full spec and kit: [.claude/skills/rpn-style/SKILL.md](.claude/skills/rpn-style/
 
 ### Fast RPN reel (`/fast`)
 
-The pixel variant, built in about 12 minutes from the newest sister reel's scripts (first used on IMG_1805, Nov 23, 2026). It keeps a 4–5 word opening title on its own FCPXML lane, a match-cut burst at about 2 s, 2–4 key visuals (the page that proves the claim, a number card, a logo card) and full face with captions everywhere else. Each reel gets a new accent and a seam tied to its topic. Workflow and kit: [.claude/skills/fast-rpn/SKILL.md](.claude/skills/fast-rpn/SKILL.md). It looks like the RPN screenshot above.
+The pixel variant, built in about 12 minutes from the newest sister reel's scripts (first used on IMG_1805, Nov 23, 2026). It keeps a 4–5 word opening title on its own FCPXML lane, a match-cut burst at about 2 s, 2–4 key visuals (the page that proves the claim, a number card, a logo card) and full face with captions everywhere else. New reels use one green accent unless Harnoor asks for another colour, a continuing series keeps its own, and the seam is tied to the topic. Workflow and kit: [.claude/skills/fast-rpn/SKILL.md](.claude/skills/fast-rpn/SKILL.md). It looks like the RPN screenshot above.
 
 ## Alternative style: Graph Paper (from a reference reel)
 
@@ -494,7 +494,7 @@ Full spec: [.claude/skills/sky-blue-split-style/SKILL.md](.claude/skills/sky-blu
 
 <img src="styles/screenshots/golden-vlog.jpg" alt="Golden Vlog: real-photo dish cutouts with a white edge over the footage, small caption with a marker swipe" width="270">
 
-My favourite style for vlogs and playful reels, from the Neighborsgiving potluck reel v2 (Nov 25, 2026). The goal is that it looks like a creator made it on a phone, not a template. Use it when I ask for Golden Vlog, "vlog style", a vlog, a playful reel or "the Neighborsgiving style". Warm & witty stays the default for everything else.
+My favourite style for vlogs and playful reels, from the Neighborsgiving potluck reel v2 (Nov 25, 2026). The goal is that it looks like a creator made it on a phone, not a template. Use it when I ask for Golden Vlog, "vlog style", a vlog, a playful reel or "the Neighborsgiving style". For other presenter-led videos, Explainer is the usual default.
 - **Footage first:** at most 3 handmade overlays per reel: a white marker arrow or circle with 1–3 handwritten words (Gaegu), real-photo cutouts lifted from my own frames with macOS Vision and given a white edge, and a phone-style text sticker for credits. No UI cards, pills, drawn icons or gradients.
 - **Opening title:** at most 4 words from 0 s to about 3 s, on its own "Title" lane: a bold line, then a serif-italic word and the punch word on a yellow marker swipe ("biggest potluck *in* **SF**"), tilted −3°, on the chest band below the face. Sample: [styles/samples/golden-vlog/5_title.jpg](styles/samples/golden-vlog/5_title.jpg).
 - **Captions:** small lowercase Poppins SemiBold (54 px), off centre and slightly tilted. The emphasis changes per beat: a yellow marker swipe, a big Instrument Serif italic word, or plain bold. Never over faces.
@@ -967,7 +967,7 @@ These come from [@0xMovez](https://x.com/0xMovez)'s X article ["How to build mot
 
 ## AI film stack (references)
 
-This is a full pipeline for code-made films, one tool per stage. Follow each link for setup. These are references for when a piece needs more than our house styles. Keep warm & witty, editorial, dark cinematic, Proof Stack and Split Stage as the defaults for reels.
+This is a full pipeline for code-made films, one tool per stage. Follow each link for setup. These are references for when a piece needs more than our house styles. For reels, start from the house styles, with Explainer as the usual default.
 
 ```
 ┣  STORY

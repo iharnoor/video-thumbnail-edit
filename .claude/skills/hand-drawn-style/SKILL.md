@@ -1,11 +1,11 @@
 ---
 name: hand-drawn-style
-description: Entry point for hand-drawn and animated-explainer looks, organised as seven categories Harnoor picks from - draw-on doodle, chalkboard and blueprint, whiteboard explainer, painterly motion, Vox collage, maths and diagram morphs, and whole-film looks. Each category names its outside tool (anidoodle, huashu-art-motion, vox-director, 3b1b/manim, lemo-opuscar), its install and a sample frame. Use when Harnoor asks for "hand drawn", "hand-drawn style", "doodle explainer", "Vox style", "3Blue1Brown style", "manim style", "whiteboard", "chalkboard" or an "animated explainer". Never a default; warm & witty stays the default.
+description: 'Use when Harnoor asks for hand drawn, 3Blue1Brown, manim, Vox, whiteboard, chalkboard, a doodle explainer or an animated explainer without naming a tool. Start here before anidoodle-style, huashu-art-motion-style or animated-shorts-style.'
 ---
 
 # Hand-drawn style (choose a category)
 
-Seven hand-drawn or explainer looks, each built with an outside repo. **Never a default.** Pick by fit (AGENTS.md, **Picking a style**): Golden Vlog for vlogs and Screen Share for long form.
+Seven hand-drawn or explainer looks, each built with an outside repo. **Never a default.** Pick by fit (AGENTS.md, **Picking a style**): Golden Vlog for vlogs and Studio for long-form walkthroughs.
 
 ## How to use this skill
 
@@ -56,7 +56,7 @@ Full house rules: [huashu-art-motion-style](../huashu-art-motion-style/SKILL.md)
 - A headless `-s` still did not finish on this Mac (Nov 25, 2026; it likely waited on an OpenGL window). Test-render once with `-w` before planning around it, and fall back to the huashu `t1_3b1b` grammar if it doesn't work.
 
 ### lemo-opuscar (category 7)
-This stays as its AGENTS.md bullet: [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar), [gallery](https://lemomo-ai.github.io/lemo-opuscar/). Install it only once he picks a look: `claude plugin marketplace add lemomo-ai/lemo-opuscar`, then `claude plugin install lemo-opuscar@lemolab`.
+Its rules are in [docs/rules/styles.md](../../../docs/rules/styles.md): [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar), [gallery](https://lemomo-ai.github.io/lemo-opuscar/). Install it only once he picks a look: `claude plugin marketplace add lemomo-ai/lemo-opuscar`, then `claude plugin install lemo-opuscar@lemolab`.
 - Its code is MIT. Its demo films, posters and stills are CC BY 4.0, so credit "Lemo-Opuscar by Lemomo (LemoLab)" with links to the repo and licence. Its docs and prompts are CC BY-NC 4.0, with extra permission for your own films, client films included.
 - Clawd, the Claude app interface and six TTS voice tracks are excluded from its licences.
 

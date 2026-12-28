@@ -1,6 +1,6 @@
 ---
 name: explainer-style
-description: Use Explainer by default for Harnoor’s presenter-led videos, especially vertical explainers, unless he names another style or the format requires a different layout. Keep the camera steady with illustrations, facts and sources below his face.
+description: Use when Harnoor asks for Explainer, or for any presenter-led video, especially a vertical short, where he names no style. This is the default. Not for split screens, long walkthroughs, screen-only demos or faceless pieces.
 ---
 
 # Explainer
