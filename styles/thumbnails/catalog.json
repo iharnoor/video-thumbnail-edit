@@ -922,6 +922,49 @@
       },
       "notes": "The feed still had a 19:34 duration badge; it was painted out of the reference.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "whiteboard-wall-yellow-punch",
+      "label": "Whiteboard Wall + Pointing Creator + Yellow Punch Word",
+      "status": "for-consideration",
+      "aliases": [
+        "Whiteboard Wall + Pointing Creator + Yellow Punch Word",
+        "Whiteboard Wall Yellow Punch"
+      ],
+      "readme": "styles/thumbnails/whiteboard-wall-yellow-punch/README.md",
+      "reference": "styles/thumbnails/whiteboard-wall-yellow-punch/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Whiteboard Wall + Pointing Creator + Yellow Punch Word · for consideration",
+      "related": [
+        "whiteboard-framework-brand",
+        "whiteboard",
+        "whiteboard-doodle-split"
+      ],
+      "source": {
+        "creator": "Eric Partaker",
+        "title": "I've Coached 1,000+ CEOs And Learned This",
+        "url": "https://www.youtube.com/watch?v=XX_kS3HebxQ",
+        "on_image": "Stop Working Harder"
+      },
+      "use_when": [
+        "A framework, business system, productivity method, or X-rules explainer drawn as a full-wall numbered board",
+        "A pointing creator in front of the board, with one punch word in a yellow highlight box"
+      ],
+      "triggers": [
+        "whiteboard-wall-yellow-punch",
+        "Whiteboard Wall + Pointing Creator + Yellow Punch Word",
+        "whiteboard wall",
+        "yellow punch word",
+        "Stop Working Harder"
+      ],
+      "layout": {
+        "background": "full-bleed wall-sized hand-drawn whiteboard with numbered sections and dashed dividers",
+        "face": "centred waist-up creator pointing toward the camera; for Harnoor, his own face is the pointing creator",
+        "headline": "huge bold white sans across the bottom third, punch word in black on a solid yellow highlight box",
+        "devices": "numbered marker sections, charts, and doodles filling the wall behind him"
+      },
+      "notes": "The feed still had a 24:45 duration badge; it was painted out of the reference. Different from whiteboard-framework-brand, which uses a prestige serif brand header and a gold italic overlay. Generated thumbnails for Harnoor MUST use his own face from styles/thumbnails/harnoor-faces/ as the pointing creator, never the sample creator's face.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }

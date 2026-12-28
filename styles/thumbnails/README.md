@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 30 thumbnail templates](contact-sheet.jpg)
+![All 31 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
 
@@ -38,6 +38,7 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="github-repo-peeking-subject/reference.jpg"><img src="github-repo-peeking-subject/reference.jpg" alt="GitHub Repo Proof + Peeking Subject" width="240"></a> | **[GitHub Repo Proof + Peeking Subject](github-repo-peeking-subject/README.md)**<br>`github-repo-peeking-subject` | A GitHub repo video whose proof is the repo path, stars, and forks |
 | <a href="peeling-app-icon-reveal/reference.jpg"><img src="peeling-app-icon-reveal/reference.jpg" alt="Peeling App Icon Reveal + Giant Word Behind" width="240"></a> | **[Peeling App Icon Reveal + Giant Word Behind](peeling-app-icon-reveal/README.md)**<br>`peeling-app-icon-reveal` | A behind-the-scenes or design teardown, shown as a peeling app icon under a giant word |
 | <a href="pointing-stacked-boxes/reference.jpg"><img src="pointing-stacked-boxes/reference.jpg" alt="Pointing Subject + Stacked White/Red Text Boxes" width="240"></a> | **[Pointing Subject + Stacked White/Red Text Boxes](pointing-stacked-boxes/README.md)**<br>`pointing-stacked-boxes` | A future-facing list or ranking, with a close-up creator pointing at a stacked headline and a hard number |
+| <a href="whiteboard-wall-yellow-punch/reference.jpg"><img src="whiteboard-wall-yellow-punch/reference.jpg" alt="Whiteboard Wall + Pointing Creator + Yellow Punch Word" width="240"></a> | **[Whiteboard Wall + Pointing Creator + Yellow Punch Word](whiteboard-wall-yellow-punch/README.md)**<br>`whiteboard-wall-yellow-punch` | A framework, business system, productivity method, or X-rules explainer drawn as a full-wall numbered board |
 
 ## Viral formats
 

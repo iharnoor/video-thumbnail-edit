@@ -182,3 +182,16 @@ This is not Minimal Studio Statement. That layout puts a two-line statement in l
 - **Face.** Harnoor's own, close-up on the left half, smiling or smirking, pointing at the boxes. Never the sample creator's face.
 - **Type.** Bold black uppercase sans in a solid white box, stacked above bold white uppercase sans in a solid bright-red box.
 - **Gesture.** One pointing hand aimed at the stacked boxes. Don't mirror the photo to fix the gaze.
+
+## Whiteboard Wall + Pointing Creator + Yellow Punch Word · for consideration
+
+Slug `whiteboard-wall-yellow-punch`. Spec: [styles/thumbnails/whiteboard-wall-yellow-punch/](../../../../styles/thumbnails/whiteboard-wall-yellow-punch/).
+
+The reference is Eric Partaker's "Stop Working Harder" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 24:45 badge; it was painted out of the saved reference.
+
+This is not Whiteboard Framework + Brand Header. That layout uses a prestige serif brand header, three coloured-marker columns, and a gold italic overlay. This one is a full-wall numbered framework grid, a pointing creator, and a yellow-box punch word.
+
+- **When to pick it.** A framework, business system, productivity method, or "X rules" explainer that can sit as a numbered wall behind him.
+- **Face.** Harnoor's own, centred, waist-up, pointing toward the camera. Never the sample creator's face.
+- **Type.** Huge bold white sans across the bottom third. One punch word in black on a solid yellow highlight box.
+- **Board.** Numbered marker sections from his video, separated by dashed dividers.

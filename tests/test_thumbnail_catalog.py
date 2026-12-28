@@ -26,6 +26,7 @@ NEW_SLUGS = (
     'github-repo-peeking-subject',
     'peeling-app-icon-reveal',
     'pointing-stacked-boxes',
+    'whiteboard-wall-yellow-punch',
 )
 
 
@@ -121,6 +122,12 @@ class ThumbnailCatalog(unittest.TestCase):
         self.assertIn('faceless variant', text)
         self.assertIn('peeking in', text)
         self.assertIn('on the side', text)
+
+    def test_whiteboard_wall_uses_harnoor_as_pointing_creator(self):
+        text = (ROOT / 'styles/thumbnails/whiteboard-wall-yellow-punch/README.md').read_text()
+        self.assertIn('pointing creator', text)
+        self.assertIn('whiteboard-framework-brand', text)
+        self.assertIn('never the sample creator', text)
 
 
 if __name__ == '__main__':
