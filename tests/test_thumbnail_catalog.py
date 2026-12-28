@@ -18,6 +18,7 @@ NEW_SLUGS = (
     'podcast-trio-banner',
     'overwhelmed-floating-icons',
     'dark-icon-pile-stamp',
+    'ripped-newspaper-banner',
 )
 
 
@@ -94,6 +95,7 @@ class ThumbnailCatalog(unittest.TestCase):
         hits += list((ROOT / 'styles/thumbnails').rglob('*feed*'))
         hits += list((ROOT / 'styles/thumbnails').rglob('*two-thumbnails*'))
         hits += list((ROOT / 'styles/thumbnails').rglob('*2026-12-27*'))
+        hits += list((ROOT / 'styles/thumbnails').rglob('*68d00e51*'))
         self.assertEqual(hits, [])
 
     def test_dark_icon_pile_keeps_harnoor_face_unless_faceless(self):

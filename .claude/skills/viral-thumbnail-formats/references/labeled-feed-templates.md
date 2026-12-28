@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Seven layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
+Eight layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
 
 ## Whiteboard Doodle Split · for consideration
 
@@ -84,3 +84,14 @@ The reference is an object-only icon pile. When generating a thumbnail for Harno
 - **Face.** Harnoor's own, beside or peeking over the pile, unless he asks for a faceless variant.
 - **Type.** Big bold lowercase white sans across the upper third, plus one tilted muted-gold stamp word behind the pile.
 - **Pile.** A dense mound of colourful tilted glossy 3D app icons, topped by one hero icon.
+
+## Ripped Newspaper + Highlighted Top Banner · for consideration
+
+Slug `ripped-newspaper-banner`. Spec: [styles/thumbnails/ripped-newspaper-banner/](../../../../styles/thumbnails/ripped-newspaper-banner/).
+
+The reference is Sandeep Swadia's "IGNORE IT ALL" / "NEW AI" / "MODEL" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 16:28 badge and a thin right-edge scrollbar; both were painted out of the saved reference.
+
+- **When to pick it.** Ignore the noise around a new model or AI news, shown as a newspaper ripped in two.
+- **Face.** Harnoor's own, centred, calm or deadpan, holding one torn half in each hand. Never the sample creator's face.
+- **Type.** Full-width uppercase white sans across the top, behind the head. A solid vivid-purple block sits behind the first word only. The rest of the line stays plain white with a drop shadow.
+- **Prop.** A physical newspaper ripped cleanly in two, bold condensed black labels on each half.

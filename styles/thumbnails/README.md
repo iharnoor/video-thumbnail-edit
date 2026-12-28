@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 22 thumbnail templates](contact-sheet.jpg)
+![All 23 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
 
@@ -30,6 +30,7 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="podcast-trio-banner/reference.jpg"><img src="podcast-trio-banner/reference.jpg" alt="Podcast Trio Banner" width="240"></a> | **[Podcast Trio Banner](podcast-trio-banner/README.md)**<br>`podcast-trio-banner` | A podcast or interview episode discussing a third person, company, or big departure |
 | <a href="overwhelmed-floating-icons/reference.jpg"><img src="overwhelmed-floating-icons/reference.jpg" alt="Overwhelmed Creator + Floating Icons" width="240"></a> | **[Overwhelmed Creator + Floating Icons](overwhelmed-floating-icons/README.md)**<br>`overwhelmed-floating-icons` | Tool fatigue or random learning, shown as an exhausted creator with floating app icons |
 | <a href="dark-icon-pile-stamp/reference.jpg"><img src="dark-icon-pile-stamp/reference.jpg" alt="Dark Icon Pile + Tilted Stamp" width="240"></a> | **[Dark Icon Pile + Tilted Stamp](dark-icon-pile-stamp/README.md)**<br>`dark-icon-pile-stamp` | App-store clutter or AI slop, shown as a dark mound of glossy app icons |
+| <a href="ripped-newspaper-banner/reference.jpg"><img src="ripped-newspaper-banner/reference.jpg" alt="Ripped Newspaper + Highlighted Top Banner" width="240"></a> | **[Ripped Newspaper + Highlighted Top Banner](ripped-newspaper-banner/README.md)**<br>`ripped-newspaper-banner` | Ignore the noise around a new model or AI news, shown as a newspaper ripped in two |
 
 ## Viral formats
 

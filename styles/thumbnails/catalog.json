@@ -466,6 +466,36 @@
       },
       "notes": "The feed still had a 10:27 duration badge and a thin right-edge scrollbar; both were painted out of the reference. The reference has no face. Generated thumbnails for Harnoor still use his face unless he asks for a faceless variant.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "ripped-newspaper-banner",
+      "label": "Ripped Newspaper + Highlighted Top Banner",
+      "status": "for-consideration",
+      "aliases": ["Ripped Newspaper + Highlighted Top Banner", "Ripped Newspaper Banner"],
+      "readme": "styles/thumbnails/ripped-newspaper-banner/README.md",
+      "reference": "styles/thumbnails/ripped-newspaper-banner/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Ripped Newspaper + Highlighted Top Banner · for consideration",
+      "source": {
+        "creator": "Sandeep Swadia",
+        "title": "I'm Begging You: Fall Behind on AI",
+        "url": "https://www.youtube.com/watch?v=d0b2sxvGz88",
+        "on_image": "IGNORE IT ALL / NEW AI | MODEL",
+        "feed_title": "Feel Behind On AI? Please Watch This."
+      },
+      "use_when": [
+        "Ignore the noise around a new model or AI news, shown as a newspaper ripped in two",
+        "A dark studio portrait with a full-width uppercase headline and a purple highlight on the first word"
+      ],
+      "triggers": ["ripped-newspaper-banner", "Ripped Newspaper + Highlighted Top Banner", "ripped newspaper", "IGNORE IT ALL", "NEW AI MODEL"],
+      "layout": {
+        "background": "moody dark studio with warm orange bokeh on the left",
+        "face": "centred calm creator holding a newspaper ripped in two",
+        "headline": "full-width uppercase white sans across the top, solid purple block behind the first word",
+        "devices": "physical newspaper ripped cleanly in two, bold condensed labels on each half"
+      },
+      "notes": "The feed still had a 16:28 duration badge and a thin right-edge scrollbar; both were painted out of the reference.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }
