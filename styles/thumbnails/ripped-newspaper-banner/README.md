@@ -41,7 +41,7 @@ Measured from the reference at 1280×720.
 | Highlight | Solid vivid purple about `#9350F2`, tight to the first word, with a little padding |
 | Newsprint labels | Archivo Black or Poppins Black, `#111111`, bold condensed, about 64–80 px |
 | Field | Dark studio, warm left about `#24180C`, cool right about `#243039` |
-| Accent | One purple highlight. No second accent. |
+| Accent | One purple highlight, about `#9350F2`. This row replaces the shared Accent and Field colours. No second accent. |
 
 ## Making it Harnoor's
 

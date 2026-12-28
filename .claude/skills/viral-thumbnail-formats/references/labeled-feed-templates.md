@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Eight layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
+Eight layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them. When a layout's own Typography and colour table names an accent or a field, that table replaces the shared Accent and Field rows.
 
 ## Whiteboard Doodle Split · for consideration
 

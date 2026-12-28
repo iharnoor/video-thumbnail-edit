@@ -72,8 +72,8 @@ A style learned from a creator gives the structure. His thumbnail uses his palet
 | Words | **6 words** on the image at most, besides numbers, years, a one-word source credit, and the one-word rank labels on Levels. The Levels bottom title still counts toward the six. |
 | Type sizes | Three only, and every size in a recipe sits in one of these bands. **Display** 96–150 px (the shout). **Secondary** 48–80 px (titles, years, captions, rank numbers). **Labels** 14–36 px (roles, diagram words, a quiet corner title, a source line). |
 | Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, when the format asks for it, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). Three formats use a serif headline with no outline instead: Split Serif and Floating UI Cards + Top Serif in white, Whiteboard Framework + Brand Header for its navy header. Use Playfair Display, or Instrument Serif. |
-| Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. |
-| Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. |
+| Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. A labeled template's Typography and colour table replaces this row. |
+| Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. A labeled template's Typography and colour table replaces this row. |
 | Margin | 40 px. Nothing important in the bottom-right **200×80**, where a duration chip sits on some YouTube surfaces. |
 | Face | Harnoor's face, from `styles/thumbnails/harnoor-faces/`. Type sits beside the face or in a band that clears the eyes and mouth. It never crosses them. |
 | Chrome | No logo lockup, no fake player, no "NEW" badge, no duration chip, unless that format's recipe lists it. |
