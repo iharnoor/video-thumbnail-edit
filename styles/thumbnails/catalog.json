@@ -839,6 +839,49 @@
       },
       "notes": "The feed still had a 9:58 duration badge; the saved reference has none. Replace the peeking character with Harnoor's face looking upward at the repo title.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "peeling-app-icon-reveal",
+      "label": "Peeling App Icon Reveal + Giant Word Behind",
+      "status": "for-consideration",
+      "aliases": [
+        "Peeling App Icon Reveal + Giant Word Behind",
+        "Peeling App Icon Reveal",
+        "Peeling Icon"
+      ],
+      "readme": "styles/thumbnails/peeling-app-icon-reveal/README.md",
+      "reference": "styles/thumbnails/peeling-app-icon-reveal/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Peeling App Icon Reveal + Giant Word Behind · for consideration",
+      "related": [
+        "mystery-object",
+        "dark-icon-pile-stamp"
+      ],
+      "source": {
+        "creator": "Enrico Tartarotti",
+        "title": "Behind The Scenes Of Linear's INSANE Design (w. Linear Team)",
+        "url": "https://www.youtube.com/watch?v=icRjQePEa_A",
+        "on_image": "behind"
+      },
+      "use_when": [
+        "A behind-the-scenes or design teardown, shown as a peeling app icon under a giant word",
+        "A light pixel-grid studio, one lowercase red word behind a 3D icon tile, and a hand peeling a corner"
+      ],
+      "triggers": [
+        "peeling-app-icon-reveal",
+        "Peeling App Icon Reveal + Giant Word Behind",
+        "peeling icon",
+        "giant word behind",
+        "behind Linear thumbnail"
+      ],
+      "layout": {
+        "background": "bright white / light-grey subtle pixel/dot-grid studio",
+        "face": "reference is faceless; for Harnoor, composite his face on the side or peeking in beside the peeling icon unless he asks for a faceless variant",
+        "headline": "giant bold bright-red lowercase sans spanning the upper half, layered behind the icon tile",
+        "devices": "centred matte-black 3D app-icon tile, a real hand peeling the bottom-right corner to a warm orange-red underglow, and red marker I-bar, circle and curved arrow"
+      },
+      "notes": "The feed still had a 32:56 duration badge; it was painted out of the reference. The reference has no face. Generated thumbnails for Harnoor still use his face unless he asks for a faceless variant.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }
