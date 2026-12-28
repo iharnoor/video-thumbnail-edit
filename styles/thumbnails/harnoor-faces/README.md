@@ -2,7 +2,7 @@
 
 Choose a photo by expression, then by setting or outfit. Keep its original proportions. The three face crops retain the background around the face. Files ending in ` - Cutout.png` have transparent backgrounds.
 
-[Finished Thumbnails](Finished%20Thumbnails/) shows how Harnoor places his face alongside a headline or product. Use [viral formats](../viral-formats/) for layout references only.
+[Finished Thumbnails](Finished%20Thumbnails/) shows how Harnoor places his face alongside a headline or product. Use [viral formats](../viral-formats/), [Dark Statement](../dark-statement/) and [Split Serif](../split-serif/) for layout references only.
 
 ## Leather jacket
 
