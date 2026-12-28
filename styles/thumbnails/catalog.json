@@ -30,7 +30,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/01-minimal.jpg",
-      "skill_section": "1 — Minimal",
+      "skill_section": "1 \u2014 Minimal",
       "use_when": [
         "A number, a time, or a short promise"
       ],
@@ -51,7 +51,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/02-landscape-minimal.jpg",
-      "skill_section": "2 — Landscape Minimal",
+      "skill_section": "2 \u2014 Landscape Minimal",
       "use_when": [
         "A place, a person, or a scene"
       ],
@@ -71,7 +71,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/03-whiteboard.jpg",
-      "skill_section": "3 — Whiteboard",
+      "skill_section": "3 \u2014 Whiteboard",
       "related": [
         "whiteboard-doodle-split"
       ],
@@ -94,7 +94,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/04-powerpoint.jpg",
-      "skill_section": "4 — Powerpoint",
+      "skill_section": "4 \u2014 Powerpoint",
       "use_when": [
         "A trend told with one chart"
       ],
@@ -114,7 +114,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/05-levels.jpg",
-      "skill_section": "5 — Levels",
+      "skill_section": "5 \u2014 Levels",
       "use_when": [
         "A ranking"
       ],
@@ -134,7 +134,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/06-overwhelm.jpg",
-      "skill_section": "6 — Overwhelm",
+      "skill_section": "6 \u2014 Overwhelm",
       "use_when": [
         "A complaint about clutter or tools"
       ],
@@ -160,7 +160,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/07-mystery-object.jpg",
-      "skill_section": "7 — Mystery Object",
+      "skill_section": "7 \u2014 Mystery Object",
       "use_when": [
         "A product, a pill, or a secret in the hand"
       ],
@@ -180,7 +180,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/08-split-screen.jpg",
-      "skill_section": "8 — Split Screen",
+      "skill_section": "8 \u2014 Split Screen",
       "use_when": [
         "Two eras, or a before and after"
       ],
@@ -203,7 +203,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/09-triple-split-screen.jpg",
-      "skill_section": "9 — Triple Split Screen",
+      "skill_section": "9 \u2014 Triple Split Screen",
       "use_when": [
         "Three pictures and a command"
       ],
@@ -222,7 +222,7 @@
       ],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/10-visual-graph.jpg",
-      "skill_section": "10 — Visual Graph",
+      "skill_section": "10 \u2014 Visual Graph",
       "use_when": [
         "A process or a chain"
       ],
@@ -265,7 +265,7 @@
         "styles/thumbnails/rising-curve/A.jpg",
         "styles/thumbnails/rising-curve/C.jpg"
       ],
-      "skill_section": "Rising Curve · approved A/C pair",
+      "skill_section": "Rising Curve \u00b7 approved A/C pair",
       "related": [
         "highlight-pill-hockey-stick"
       ],
@@ -288,7 +288,7 @@
       ],
       "readme": "styles/thumbnails/dark-statement/README.md",
       "reference": "styles/thumbnails/dark-statement/reference.jpg",
-      "skill_section": "Dark Statement · for consideration",
+      "skill_section": "Dark Statement \u00b7 for consideration",
       "use_when": [
         "News or opinion, one serious sentence"
       ],
@@ -307,7 +307,7 @@
       ],
       "readme": "styles/thumbnails/split-serif/README.md",
       "reference": "styles/thumbnails/split-serif/reference.jpg",
-      "skill_section": "Split Serif · for consideration",
+      "skill_section": "Split Serif \u00b7 for consideration",
       "use_when": [
         "A calm why or explainer, studio portrait"
       ],
@@ -327,7 +327,7 @@
       "readme": "styles/thumbnails/whiteboard-doodle-split/README.md",
       "reference": "styles/thumbnails/whiteboard-doodle-split/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Whiteboard Doodle Split · for consideration",
+      "skill_section": "Whiteboard Doodle Split \u00b7 for consideration",
       "related": [
         "whiteboard"
       ],
@@ -365,7 +365,7 @@
       "readme": "styles/thumbnails/whiteboard-framework-brand/README.md",
       "reference": "styles/thumbnails/whiteboard-framework-brand/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Whiteboard Framework + Brand Header · for consideration",
+      "skill_section": "Whiteboard Framework + Brand Header \u00b7 for consideration",
       "source": {
         "creator": "Eric Partaker",
         "title": "Everything I Learned at McKinsey in 23 Minutes",
@@ -400,7 +400,7 @@
       "readme": "styles/thumbnails/floating-ui-cards-serif/README.md",
       "reference": "styles/thumbnails/floating-ui-cards-serif/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Floating UI Cards + Top Serif · for consideration",
+      "skill_section": "Floating UI Cards + Top Serif \u00b7 for consideration",
       "source": {
         "creator": "Ali Abdaal",
         "title": "Achieving Your Goals Is Hard Until You Build Systems Like This",
@@ -436,7 +436,7 @@
       "readme": "styles/thumbnails/minimal-studio-statement/README.md",
       "reference": "styles/thumbnails/minimal-studio-statement/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Minimal Studio Statement · for consideration",
+      "skill_section": "Minimal Studio Statement \u00b7 for consideration",
       "source": {
         "creator": "Big Think Clips / Arthur Brooks",
         "title": "Your phone addiction is keeping you from achieving flow state",
@@ -470,7 +470,7 @@
       "readme": "styles/thumbnails/highlight-pill-hockey-stick/README.md",
       "reference": "styles/thumbnails/highlight-pill-hockey-stick/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Highlight Pill + Hockey-Stick Graph · for consideration",
+      "skill_section": "Highlight Pill + Hockey-Stick Graph \u00b7 for consideration",
       "related": [
         "rising-curve"
       ],
@@ -508,7 +508,7 @@
       ],
       "readme": "styles/thumbnails/podcast-trio-banner/README.md",
       "reference": "styles/thumbnails/podcast-trio-banner/reference.jpg",
-      "skill_section": "Podcast Trio Banner · for consideration",
+      "skill_section": "Podcast Trio Banner \u00b7 for consideration",
       "use_when": [
         "A podcast or interview episode discussing a third person, company, or big departure"
       ],
@@ -540,7 +540,7 @@
       "readme": "styles/thumbnails/overwhelmed-floating-icons/README.md",
       "reference": "styles/thumbnails/overwhelmed-floating-icons/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Overwhelmed Creator + Floating Icons · for consideration",
+      "skill_section": "Overwhelmed Creator + Floating Icons \u00b7 for consideration",
       "related": [
         "overwhelm"
       ],
@@ -580,7 +580,7 @@
       "readme": "styles/thumbnails/dark-icon-pile-stamp/README.md",
       "reference": "styles/thumbnails/dark-icon-pile-stamp/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Dark Icon Pile + Tilted Stamp · for consideration",
+      "skill_section": "Dark Icon Pile + Tilted Stamp \u00b7 for consideration",
       "related": [
         "overwhelm"
       ],
@@ -620,7 +620,7 @@
       "readme": "styles/thumbnails/code-wall-puzzled-logos/README.md",
       "reference": "styles/thumbnails/code-wall-puzzled-logos/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Code Wall + Puzzled Creator + Floating Tech Logos · for consideration",
+      "skill_section": "Code Wall + Puzzled Creator + Floating Tech Logos \u00b7 for consideration",
       "source": {
         "creator": "Andrew Codesmith",
         "title": "Something Strange Is Happening To The Job Market",
@@ -657,7 +657,7 @@
       "readme": "styles/thumbnails/crash-chart-slashed-logos/README.md",
       "reference": "styles/thumbnails/crash-chart-slashed-logos/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Crash Chart + Slashed Big-Tech Logos + Red Highlight Word · for consideration",
+      "skill_section": "Crash Chart + Slashed Big-Tech Logos + Red Highlight Word \u00b7 for consideration",
       "source": {
         "creator": "Maddy Zhang",
         "title": "Do This in 2027 and You'll Be Ahead of 99% Developers",
@@ -694,7 +694,7 @@
       "readme": "styles/thumbnails/dark-tech-collage-underline/README.md",
       "reference": "styles/thumbnails/dark-tech-collage-underline/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Dark Tech Collage + Top Underlined Headline · for consideration",
+      "skill_section": "Dark Tech Collage + Top Underlined Headline \u00b7 for consideration",
       "related": [
         "overwhelm"
       ],
@@ -734,7 +734,7 @@
       "readme": "styles/thumbnails/split-salary-bridge/README.md",
       "reference": "styles/thumbnails/split-salary-bridge/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Split Before/After Salary Bridge · for consideration",
+      "skill_section": "Split Before/After Salary Bridge \u00b7 for consideration",
       "related": [
         "split-screen"
       ],
@@ -774,7 +774,7 @@
       "readme": "styles/thumbnails/podcast-dual-logo-row/README.md",
       "reference": "styles/thumbnails/podcast-dual-logo-row/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Two-Host Podcast + Logo Row + Red CTA Box · for consideration",
+      "skill_section": "Two-Host Podcast + Logo Row + Red CTA Box \u00b7 for consideration",
       "related": [
         "podcast-trio-banner"
       ],
@@ -814,7 +814,7 @@
       "readme": "styles/thumbnails/github-repo-peeking-subject/README.md",
       "reference": "styles/thumbnails/github-repo-peeking-subject/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "GitHub Repo Proof + Peeking Subject · for consideration",
+      "skill_section": "GitHub Repo Proof + Peeking Subject \u00b7 for consideration",
       "source": {
         "creator": "CyberFlow",
         "title": "How to Reverse Engineer ANYTHING (Full Guide)",
@@ -852,7 +852,7 @@
       "readme": "styles/thumbnails/peeling-app-icon-reveal/README.md",
       "reference": "styles/thumbnails/peeling-app-icon-reveal/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Peeling App Icon Reveal + Giant Word Behind · for consideration",
+      "skill_section": "Peeling App Icon Reveal + Giant Word Behind \u00b7 for consideration",
       "related": [
         "mystery-object",
         "dark-icon-pile-stamp"
@@ -894,7 +894,7 @@
       "readme": "styles/thumbnails/pointing-stacked-boxes/README.md",
       "reference": "styles/thumbnails/pointing-stacked-boxes/reference.jpg",
       "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
-      "skill_section": "Pointing Subject + Stacked White/Red Text Boxes · for consideration",
+      "skill_section": "Pointing Subject + Stacked White/Red Text Boxes \u00b7 for consideration",
       "related": [
         "minimal-studio-statement"
       ],
@@ -921,6 +921,240 @@
         "devices": "two-tier stacked rectangular text boxes on the right half"
       },
       "notes": "The feed still had a 19:34 duration badge; it was painted out of the reference.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "start-using-this-logo-chain",
+      "label": "Start Using This + Logo Chain + Rising Chart",
+      "status": "for-consideration",
+      "aliases": [
+        "Start Using This + Logo Chain + Rising Chart",
+        "Start Using This Logo Chain"
+      ],
+      "readme": "styles/thumbnails/start-using-this-logo-chain/README.md",
+      "reference": "styles/thumbnails/start-using-this-logo-chain/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Start Using This + Logo Chain + Rising Chart \u00b7 for consideration",
+      "related": [
+        "visual-graph"
+      ],
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "The NEXT Wave of AI Agents is Already Here",
+        "url": "https://www.youtube.com/watch?v=LMwmGtMTa_o",
+        "on_image": "Start Using This"
+      },
+      "use_when": [
+        "A start-using-this tool hook, shown as a logo chain that ends on a rising chart",
+        "A light blurred UI field, a two-line black headline, and a hand-drawn arrow to the last tile"
+      ],
+      "triggers": [
+        "start-using-this-logo-chain",
+        "Start Using This + Logo Chain + Rising Chart",
+        "start using this",
+        "logo chain thumbnail"
+      ],
+      "layout": {
+        "background": "light blurred UI / docs field",
+        "face": "smiling creator bottom-left",
+        "headline": "bold black two-line sans in the upper centre-right",
+        "devices": "dotted warm logo chain, hand-drawn arrow to a glowing end tile, rising green candlestick chart on the right edge"
+      },
+      "notes": "Identified from a feed still that had a 10:59 badge, rounded corners, and a neighbouring sliver. The saved reference is the public 1280\u00d7720 YouTube thumbnail, with no player chrome. Orange/green accents replace the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "corkboard-pinned-sign",
+      "label": "Corkboard Pinned Sign + COPY HIM",
+      "status": "for-consideration",
+      "aliases": [
+        "Corkboard Pinned Sign + COPY HIM",
+        "Corkboard Pinned Sign"
+      ],
+      "readme": "styles/thumbnails/corkboard-pinned-sign/README.md",
+      "reference": "styles/thumbnails/corkboard-pinned-sign/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Corkboard Pinned Sign + COPY HIM \u00b7 for consideration",
+      "related": [
+        "copy-him-guest-box"
+      ],
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "Stop Building Claude Projects Nobody Wants. Copy Alexandr Wang Instead",
+        "url": "https://www.youtube.com/watch?v=ZAe1nZKChfE",
+        "on_image": "COPY HIM"
+      },
+      "use_when": [
+        "A copy-this-person hook on a corkboard, with a taped paper sign and pinned tool tiles",
+        "A left subject and a huge black two-line caps shout on a white sign with an orange border"
+      ],
+      "triggers": [
+        "corkboard-pinned-sign",
+        "Corkboard Pinned Sign + COPY HIM",
+        "corkboard thumbnail",
+        "COPY HIM sign"
+      ],
+      "layout": {
+        "background": "brown corkboard",
+        "face": "subject on the left; for Harnoor, his own face fills this COPY HIM guest slot unless he says to feature the guest",
+        "headline": "huge black caps on a taped white paper sign with an orange border",
+        "devices": "pinned app-icon tiles with red push pins around the sign"
+      },
+      "notes": "Identified from a feed still that had an 18:26 badge. The saved reference is the public 1280\u00d7720 YouTube thumbnail. Use Harnoor's face in the guest slot unless he says to feature the guest. Orange border replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "glow-node-graph-caption",
+      "label": "Glow Node Graph + Bottom Caption",
+      "status": "for-consideration",
+      "aliases": [
+        "Glow Node Graph + Bottom Caption",
+        "Glow Node Graph"
+      ],
+      "readme": "styles/thumbnails/glow-node-graph-caption/README.md",
+      "reference": "styles/thumbnails/glow-node-graph-caption/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Glow Node Graph + Bottom Caption \u00b7 for consideration",
+      "related": [
+        "visual-graph"
+      ],
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "Stanford's Graph Method Explained: How to 10x Your Claude Productivity",
+        "url": "https://www.youtube.com/watch?v=5nB8Rs4l0_M",
+        "on_image": "This Sh*t Works"
+      },
+      "use_when": [
+        "A graph or agent-network method that works, shown as a glowing node graph behind a centred face",
+        "A dark field, a red-orange radial glow, and one bold white bottom caption"
+      ],
+      "triggers": [
+        "glow-node-graph-caption",
+        "Glow Node Graph + Bottom Caption",
+        "glow graph thumbnail",
+        "node graph caption"
+      ],
+      "layout": {
+        "background": "dark field with a red-orange radial glow",
+        "face": "centred smiling creator",
+        "headline": "bold white bottom caption across the lower third",
+        "devices": "white-line node graph fanning out on both sides, plus one logo tile"
+      },
+      "notes": "Identified from a feed still that had a 13:10 badge, a right-edge scrollbar, and a 13 chapters row. The saved reference is the public 1280\u00d7720 YouTube thumbnail. Red-orange glow replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "desk-laptop-arrow-banner",
+      "label": "Desk Laptop + Arrow + Highlight Banner",
+      "status": "for-consideration",
+      "aliases": [
+        "Desk Laptop + Arrow + Highlight Banner",
+        "Desk Laptop Arrow Banner"
+      ],
+      "readme": "styles/thumbnails/desk-laptop-arrow-banner/README.md",
+      "reference": "styles/thumbnails/desk-laptop-arrow-banner/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Desk Laptop + Arrow + Highlight Banner \u00b7 for consideration",
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "Ask Claude These 5 Questions, You'll NEVER Waste Time Again",
+        "url": "https://www.youtube.com/watch?v=fFktpPMQzjI",
+        "on_image": "GET SH*T DONE"
+      },
+      "use_when": [
+        "A desk demo with the creator at a laptop and one command across the top",
+        "A bright room, a curved arrow pointing at the laptop, and the last word in an orange box"
+      ],
+      "triggers": [
+        "desk-laptop-arrow-banner",
+        "Desk Laptop + Arrow + Highlight Banner",
+        "desk laptop thumbnail",
+        "laptop arrow thumbnail"
+      ],
+      "layout": {
+        "background": "bright room with a desk",
+        "face": "creator seated at the desk, looking at the laptop",
+        "headline": "bold white caps across the top, last word in a red-orange box",
+        "devices": "curved white hand-drawn arrow pointing down at the laptop"
+      },
+      "notes": "Identified from a feed still that had a 22:37 badge. The saved reference is the public 1280\u00d7720 YouTube thumbnail. Orange highlight box replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "copy-him-guest-box",
+      "label": "Copy Him Guest + Orange Box",
+      "status": "for-consideration",
+      "aliases": [
+        "Copy Him Guest + Orange Box",
+        "Copy Him Guest Box"
+      ],
+      "readme": "styles/thumbnails/copy-him-guest-box/README.md",
+      "reference": "styles/thumbnails/copy-him-guest-box/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Copy Him Guest + Orange Box \u00b7 for consideration",
+      "related": [
+        "corkboard-pinned-sign"
+      ],
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "How Claude Code's Creator Starts EVERY Project",
+        "url": "https://www.youtube.com/watch?v=KWrsLqnB6vA",
+        "on_image": "COPY HIM"
+      },
+      "use_when": [
+        "A copy-this-builder hook, with the person on the left and a two-line shout on the right",
+        "A dark code field and HIM in a solid orange box"
+      ],
+      "triggers": [
+        "copy-him-guest-box",
+        "Copy Him Guest + Orange Box",
+        "copy him thumbnail",
+        "orange HIM box"
+      ],
+      "layout": {
+        "background": "dark blurred code field",
+        "face": "guest on the left; for Harnoor, his own face fills this COPY HIM guest slot unless he says to feature the guest",
+        "headline": "huge white COPY over HIM in a solid orange box",
+        "devices": "optional small tool pin on the jacket"
+      },
+      "notes": "Identified from a feed still that had a 12:17 badge, a right-edge scrollbar, and a 7 chapters row. The saved reference is the public 1280\u00d7720 YouTube thumbnail. Use Harnoor's face in the guest slot unless he says to feature the guest. Orange box replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "confession-underline-laptop",
+      "label": "Confession Underline + Laptop Arrow",
+      "status": "for-consideration",
+      "aliases": [
+        "Confession Underline + Laptop Arrow",
+        "Confession Underline Laptop"
+      ],
+      "readme": "styles/thumbnails/confession-underline-laptop/README.md",
+      "reference": "styles/thumbnails/confession-underline-laptop/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Confession Underline + Laptop Arrow \u00b7 for consideration",
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "Paste This Into Claude, It'll Make You Build 10x Faster.",
+        "url": "https://www.youtube.com/watch?v=TP73qyFWDcY",
+        "on_image": "f*ck it, I'll tell you everything"
+      },
+      "use_when": [
+        "A confession or paste-this prompt, with a three-line lowercase line and an arrow to a laptop",
+        "A dark moody field, an orange underline, and the creator looking down at the machine"
+      ],
+      "triggers": [
+        "confession-underline-laptop",
+        "Confession Underline + Laptop Arrow",
+        "confession thumbnail",
+        "orange underline laptop"
+      ],
+      "layout": {
+        "background": "dark moody field with a warm laptop glow",
+        "face": "creator on the right, looking down at the laptop",
+        "headline": "white lowercase three-line line on the left, orange underline under the last line",
+        "devices": "curved white arrow pointing at the laptop"
+      },
+      "notes": "Identified from a feed still that had a 15:12 badge. The saved reference is the public 1280\u00d7720 YouTube thumbnail. Orange underline replaces the shared Accent row.",
       "face": "styles/thumbnails/harnoor-faces/"
     }
   ]

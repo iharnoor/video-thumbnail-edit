@@ -5,13 +5,13 @@ description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnai
 
 # Viral thumbnail formats
 
-Ten thumbnail layouts, plus the reel's closing "Combine Them" example, from Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), Instagram reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), posted 5 Dec 2026.
+Ten thumbnail layouts, plus Combine Them, from Sam Gaudet ([@sam.gaudet](https://www.instagram.com/sam.gaudet/)), reel ["10/10 Viral Thumbnail Formats"](https://www.instagram.com/reel/DgklN2Cy71l/), 5 Dec 2026.
 
-Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a thumbnail style sheet, or any format below by name. It specifies the still that sits on the video. It does not replace [warm & witty](../warm-witty-style/SKILL.md) or any other edit style for the reel itself.
+Load this skill for a viral or YouTube thumbnail, a style sheet, or any format below by name. It specifies the still on the video. It does not replace the reel's edit style.
 
 **All templates on one page:** [styles/thumbnails/README.md](../../../styles/thumbnails/README.md).
 
-**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`, `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, `peeling-app-icon-reveal`, and `pointing-stacked-boxes`.
+**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`, `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, `peeling-app-icon-reveal`, `pointing-stacked-boxes`, `start-using-this-logo-chain`, `corkboard-pinned-sign`, `glow-node-graph-caption`, `desk-laptop-arrow-banner`, `copy-him-guest-box`, and `confession-underline-laptop`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
@@ -43,7 +43,7 @@ For a podcast or interview episode discussing a third person or company, conside
 
 Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/): his face large on one side, the object or the screen on the other, one short line.
 
-The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the labeled feed stills are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo. Some references, such as the icon pile and the peeling icon, show no person. Composite his face in anyway unless he explicitly asks for a faceless variant. Each template's notes say where his face goes.
+The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the labeled feed stills are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo. Some references, such as the icon pile and the peeling icon, show no person. Composite his face in anyway unless he explicitly asks for a faceless variant. Each template's notes say where his face goes. For `corkboard-pinned-sign` and `copy-him-guest-box`, put Harnoor in the COPY HIM guest slot unless he says to feature the guest.
 
 Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio.
 
@@ -106,6 +106,12 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | GitHub repo proof, subject peeking up | GitHub Repo Proof + Peeking Subject |
 | Behind-the-scenes, peeling app icon, giant word behind | Peeling App Icon Reveal + Giant Word Behind |
 | Future list or ranking, pointing subject and stacked white/red boxes | Pointing Subject + Stacked White/Red Text Boxes |
+| Start-using-this hook, logo chain, rising chart | Start Using This + Logo Chain + Rising Chart |
+| Copy-this-person hook on a corkboard sign | Corkboard Pinned Sign + COPY HIM |
+| Graph method, glow nodes, bottom caption | Glow Node Graph + Bottom Caption |
+| Desk laptop, arrow, orange highlight banner | Desk Laptop + Arrow + Highlight Banner |
+| Copy-this-builder, guest left, orange HIM box | Copy Him Guest + Orange Box |
+| Confession line, orange underline, laptop arrow | Confession Underline + Laptop Arrow |
 | Approved white tutorial pair, right-facing portrait | Rising Curve |
 
 ## 1 — Minimal
@@ -228,7 +234,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 - **Readable small.** It has to land at 160 px wide. If it doesn't, remove a word or a device before shrinking the type out of its band.
 - **Type clears the face.** Words sit beside the face or in a band that clears the eyes and mouth.
 - **The real thing when he names it.** A chart or a window is the real page or a drawn chart in this layout, not a screenshot of someone else's thumbnail.
-- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The Podcast Trio Banner faces and line stay in `styles/thumbnails/podcast-trio-banner/`. The labeled feed faces and lines stay in their own folders.
+- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The Podcast Trio Banner faces and line stay in `styles/thumbnails/podcast-trio-banner/`. The labeled feed faces and lines stay in their own folders. For `corkboard-pinned-sign` and `copy-him-guest-box`, put Harnoor in the COPY HIM guest slot unless he says to feature the guest.
 - **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. On older reference stills a small duration badge may remain, because cropping it off would break 16:9.
 
 ## References

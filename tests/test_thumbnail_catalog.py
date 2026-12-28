@@ -26,6 +26,12 @@ NEW_SLUGS = (
     'github-repo-peeking-subject',
     'peeling-app-icon-reveal',
     'pointing-stacked-boxes',
+    'start-using-this-logo-chain',
+    'corkboard-pinned-sign',
+    'glow-node-graph-caption',
+    'desk-laptop-arrow-banner',
+    'copy-him-guest-box',
+    'confession-underline-laptop',
 )
 
 
@@ -121,6 +127,13 @@ class ThumbnailCatalog(unittest.TestCase):
         self.assertIn('faceless variant', text)
         self.assertIn('peeking in', text)
         self.assertIn('on the side', text)
+
+    def test_copy_him_slots_use_harnoor_unless_guest_requested(self):
+        for slug in ('corkboard-pinned-sign', 'copy-him-guest-box'):
+            text = (ROOT / 'styles/thumbnails' / slug / 'README.md').read_text()
+            self.assertIn('COPY HIM guest slot', text)
+            self.assertIn('unless he says to feature the guest', text)
+            self.assertIn('never the sample creator', text)
 
 
 if __name__ == '__main__':
