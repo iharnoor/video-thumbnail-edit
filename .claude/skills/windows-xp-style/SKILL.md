@@ -1,6 +1,6 @@
 ---
 name: windows-xp-style
-description: Use when Harnoor requests Windows XP, XP desktop visuals or the Predictions 2027 A+B look. Compose active windows, desktop transitions and matching animated diagrams. Pair with screen-edit for a full edit.
+description: Use for interactive Windows XP reels, XP desktop visuals and the Predictions 2027 A+B look. Compose active windows, desktop transitions and matching animated diagrams. Pair with screen-edit for a full edit.
 ---
 
 # Windows XP visuals
@@ -15,6 +15,27 @@ For a full video, use [Screen Edit](../screen-edit/SKILL.md) for timing, sources
 - At 1280×720 use the camera content box (36,158,362,416) and the evidence box (430,100,814,474), in x, y, width, height. Track the face with headroom. Reserve the strip around y=604 for Inter captions and y=679 onward for the taskbar. Scale the entire layout proportionally. For vertical, rebuild with evidence above the live camera.
 - Treat windows as functional. Name the active tab after the source, update the clock from timeline time and move focus on a real action. Expand from the taskbar in about 8 frames at 30 fps. A quiet click belongs on a visible action. Keep chrome still during reading.
 - For an approved early graphic, stagger small windows in empty space on either side of the presenter. A 360×220 content area fits a single comparison or a moving object. Keep these light enough to see the filmed entrance.
+
+## Interactive reels
+
+Use the desktop from frame one through the closing action. Keep a running app above the live, uncropped head and shoulders. Set the short title in sky above the app after the first beat, settled by 2 s. Keep captions at the seam. Protect the filmed hook, gestures and speech. Follow the [reel rules](../../../docs/rules/reels.md#show-the-action-throughout-the-reel).
+
+Use [kit/xp_reel.py](kit/xp_reel.py) with the kit folder on the Python path. Draw a 968 × 544 RGB image for each frame. The helper returns a 1080 × 678 desktop pane. On a 1080 × 1920 canvas, reserve the next 118 px for captions and use the remaining 1124 px for live camera. Frame the source to fit and preserve proportions.
+
+```python
+from xp_reel import evidence
+
+# The same time controls the click and its visible effect.
+t = frame_number / 30
+screen = draw_test_result() if t >= 1.2 else draw_test_button()
+upper = evidence(screen, "Test runner", "Example test", t,
+                 path=[(0, 304, 194), (1.1, 780, 445), (1.5, 780, 445)],
+                 clicks=[1.2])
+```
+
+Use scene coordinates for the pointer and seconds for its path. Pass the reel clock and offset all path and click times by the scene start to keep the taskbar clock continuous. For later windows, pass `reveal=(frame_number - first_frame) / 8`. Keep the first frame fully open. Change the content when the pointer acts. Check that the cursor lands inside the target and moves clear of the result. Use real app footage for actual claims. Mark simulated results as examples.
+
+For a comparison, select two options, run the test, reveal the relevant rows on their spoken cues, choose one and show the queued task. For an art example, select one file, edit it, then show the updated thumbnail beside the originals. Use Excalidraw to explain the mechanism and Blender to connect the action to a concrete object. When a CTA is requested, keep the scene alive behind Share and Watch controls. An MP4 depicts these actions and cannot accept clicks.
 
 ## Predictions A+B variant
 

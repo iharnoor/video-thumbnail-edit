@@ -1,6 +1,6 @@
 ---
 name: screen-edit
-description: Use for Screen Edit, screen-led explainers, recorded demos and developer walkthroughs. Sync the real screen to narration and choose visuals that explain each idea. Works with any visual style.
+description: Use for Screen Edit, interactive reels, screen-led explainers, recorded demos and developer walkthroughs. Sync the real screen to narration and choose visuals that explain each idea. Works with any visual style.
 ---
 
 # Screen Edit
@@ -26,6 +26,12 @@ Use the editorial approach from Harnoor’s approved Predictions 2027 V2. Keep t
 | Change of scale or chapter | Match a shared object across shots, such as an on-screen key and a physical keyboard. Use a moving 3D view when spatial movement explains something. Return to the real result. |
 
 Keep captions synced throughout Screen Edit, including cutaways. Use one typeface, contrast and emphasis treatment. Move captions away from controls, faces and chart labels. Flag uncertain claims discreetly while preserving the audio. Check private tabs, notifications and credentials at every zoom.
+
+## Carry the example through the edit
+
+Apply this principle to shorts and long form in any style. For each beat identify the subject, what happens to it and the visible consequence. Keep the same file, decision or object recognizable across cuts. Replace static text that repeats the voice with the thing being explained. A title can arrive after the first visible action in a separate area. Keep synced captions.
+
+For a reel, check the [visual sequence](../../../docs/rules/reels.md#show-the-action-throughout-the-reel) at phone size. Use the [XP reel kit](../windows-xp-style/SKILL.md#interactive-reels) for the interactive desktop look. A pointer should select a real target and reveal a result. Preserve the distinction between recorded evidence and an illustrative scenario.
 
 ## Review
 

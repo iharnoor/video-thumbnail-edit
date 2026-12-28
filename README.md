@@ -608,6 +608,8 @@ Use [Screen Edit](.claude/skills/screen-edit/SKILL.md) with any look. Follow the
 
 ## Windows XP
 
+For [interactive XP reels](.claude/skills/windows-xp-style/SKILL.md#interactive-reels), open on a working desktop above the live camera. Keep showing what changes through the final interaction. The [vertical kit](.claude/skills/windows-xp-style/kit/xp_reel.py) animates window entrances, cursor paths and clicks. The [same visual principle](docs/rules/reels.md#show-the-action-throughout-the-reel) applies across styles.
+
 <img src="styles/screenshots/long-windows-xp.jpg" alt="Camera and live source in XP windows" width="480">
 
 Use [Windows XP](.claude/skills/windows-xp-style/SKILL.md) for the desktop, moving windows and taskbar. Pair it with Screen Edit for the Predictions 2027 look, including Excalidraw sketches and Blender match cuts.

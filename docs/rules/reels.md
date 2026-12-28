@@ -2,6 +2,14 @@
 
 Moved word for word from [AGENTS.md](../../AGENTS.md). The shared rules there still apply.
 
+## Show the action throughout the reel
+
+- Start with Harnoor on camera and, on a split, a meaningful first screen above him. Bring in a short title in free space by 2 s. Let the control, artwork or decision stay visible when the title arrives.
+- Watch with captions hidden. Can you see what changed and why? If a card repeats the sentence, replace it with footage or a worked visual example. Keep captions and labels for clarity. Use the chosen style for the whole story, including the ending.
+- Follow one example across the question, decision and result. Use recorded interaction for a real product. For an imagined scenario, make a concrete animation and label invented chat, figures and outcomes as examples. Hold results long enough to read.
+- For [interactive Windows XP reels](../../.claude/skills/windows-xp-style/SKILL.md#interactive-reels), pair with [Screen Edit](../../.claude/skills/screen-edit/SKILL.md). Keep the desktop active after the hook. A test can fail and pass on retry, a skipped check can trigger rollback, or editing one of three similar clips can change its thumbnail. Animate the share menu and full-video preview when requested.
+- Check the exported first frame, title, every action and outcome, and closing prompt at phone width. A wandering cursor, text fades and decorative zooms alone do not demonstrate an idea.
+
 ## Harnoor’s talking-head explainers
 
 - Open on Harnoor and keep the spoken lead-in. Put the strongest defensible comparison in the title by 2 seconds. Label estimates and units so a value comparison cannot be mistaken for cash or a guaranteed benefit.

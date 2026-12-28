@@ -17,11 +17,13 @@ Antigravity cuts a rule file at 24,000 bytes and Codex stops at 32 KB, so job-sp
 | A script line has AI thinking, searching, connecting or building, or your last two or three graphics projects had no Thinking Orbs | **Thinking Orbs** in [docs/rules/styles.md](docs/rules/styles.md), and include an orb moment |
 | 16:9, a walkthrough, a podcast, a corner cam or a screen recording with its own audio | [docs/rules/long-form.md](docs/rules/long-form.md) |
 | Writing or editing FCPXML, updating a project he re-exported, replacing audio, or missing source media | [docs/rules/final-cut.md](docs/rules/final-cut.md) |
-| Boards, a premium or profile-open reel, X or YouTube posts, or the Edits app | [docs/rules/reels.md](docs/rules/reels.md) |
+| All reels, boards, X or YouTube posts and the Edits app | [docs/rules/reels.md](docs/rules/reels.md) |
 | Any thumbnail | [docs/rules/thumbnails.md](docs/rules/thumbnails.md) |
 | Harnoor types "/detailed" or asks for a detailed or professional-quality pass | [.claude/skills/detailed/SKILL.md](.claude/skills/detailed/SKILL.md), on top of the rows above |
 
 ## Never skip these
+
+- Show the action and result throughout. Use a real screen or animate the example. Avoid static narration cards.
 
 - **No text over the face (every style).** Captions, titles, word art and emphasis words sit above the head, on a split seam or on the chest, never over the eyes or mouth. Mariah Paper's proof cards may cover the face for a moment; words never do.
 - **Every short has running captions (shorts only; long form has none).** Use the chosen style's caption, on its own "Captions" lane, plus an SRT, even when the reference reel had none. Harnoor, Dec 8, 2026, after two Mist Board reels shipped without them: "remember to add captions next time". Mist Board's caption spec is in its skill.
@@ -88,7 +90,7 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 | Telepathy, Telepath UI, a gesture-driven explainer | `telepathy-style` |
 | Studio, "my favorite long-form style", or a walkthrough with no style named | [docs/studio-walkthrough.md](docs/studio-walkthrough.md) |
 | Screen Edit, screen-led demos and walkthroughs | `screen-edit` |
-| Windows XP, XP desktop, Predictions 2027 A+B | `windows-xp-style` + `screen-edit` |
+| Windows XP, XP reels, Predictions 2027 A+B | `windows-xp-style` + `screen-edit` |
 | Night Desk, Typecraft, herdr, "the dark dev review look", a darker, punchier long form | `night-desk-style` |
 | Riley, Riley Brown, "like Riley's videos", Desk Notes, a bright, friendly AI-tool video | `riley-style` |
 | Sam Witteveen, Midnight Board, "the dark board", a faceless narrated 16:9 explainer | `witteveen-style` |
