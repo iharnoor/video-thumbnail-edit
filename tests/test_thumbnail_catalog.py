@@ -26,6 +26,15 @@ NEW_SLUGS = (
     'github-repo-peeking-subject',
     'peeling-app-icon-reveal',
     'pointing-stacked-boxes',
+    'ripped-newspaper-banner',
+    'dual-portrait-center-statement',
+    'whiteboard-wall-yellow-punch',
+    'start-using-this-logo-chain',
+    'corkboard-pinned-sign',
+    'glow-node-graph-caption',
+    'desk-laptop-arrow-banner',
+    'copy-him-guest-box',
+    'confession-underline-laptop',
 )
 
 
@@ -102,7 +111,27 @@ class ThumbnailCatalog(unittest.TestCase):
         hits += list((ROOT / 'styles/thumbnails').rglob('*feed*'))
         hits += list((ROOT / 'styles/thumbnails').rglob('*two-thumbnails*'))
         hits += list((ROOT / 'styles/thumbnails').rglob('*2026-12-27*'))
+        hits += list((ROOT / 'styles/thumbnails').rglob('*68d00e51*'))
         self.assertEqual(hits, [])
+
+    def test_dual_portrait_puts_harnoor_on_the_left(self):
+        text = (ROOT / 'styles/thumbnails/dual-portrait-center-statement/README.md').read_text()
+        self.assertIn('reacting host on the left', text)
+        self.assertIn('interview guest is on the right', text)
+        self.assertIn('never the sample creator', text)
+
+    def test_whiteboard_wall_uses_harnoor_as_pointing_creator(self):
+        text = (ROOT / 'styles/thumbnails/whiteboard-wall-yellow-punch/README.md').read_text()
+        self.assertIn('pointing creator', text)
+        self.assertIn('whiteboard-framework-brand', text)
+        self.assertIn('never the sample creator', text)
+
+    def test_copy_him_slots_use_harnoor_unless_guest_requested(self):
+        for slug in ('corkboard-pinned-sign', 'copy-him-guest-box'):
+            text = (ROOT / 'styles/thumbnails' / slug / 'README.md').read_text()
+            self.assertIn('COPY HIM guest slot', text)
+            self.assertIn('unless he says to feature the guest', text)
+            self.assertIn('never the sample creator', text)
 
     def test_dark_icon_pile_keeps_harnoor_face_unless_faceless(self):
         text = (ROOT / 'styles/thumbnails/dark-icon-pile-stamp/README.md').read_text()

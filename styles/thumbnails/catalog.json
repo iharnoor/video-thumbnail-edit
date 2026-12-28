@@ -922,6 +922,364 @@
       },
       "notes": "The feed still had a 19:34 duration badge; it was painted out of the reference.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "ripped-newspaper-banner",
+      "label": "Ripped Newspaper + Highlighted Top Banner",
+      "status": "for-consideration",
+      "aliases": [
+        "Ripped Newspaper + Highlighted Top Banner",
+        "Ripped Newspaper Banner"
+      ],
+      "readme": "styles/thumbnails/ripped-newspaper-banner/README.md",
+      "reference": "styles/thumbnails/ripped-newspaper-banner/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Ripped Newspaper + Highlighted Top Banner · for consideration",
+      "source": {
+        "creator": "Sandeep Swadia",
+        "title": "I'm Begging You: Fall Behind on AI",
+        "url": "https://www.youtube.com/watch?v=d0b2sxvGz88",
+        "on_image": "IGNORE IT ALL / NEW AI | MODEL",
+        "feed_title": "Feel Behind On AI? Please Watch This."
+      },
+      "use_when": [
+        "Ignore the noise around a new model or AI news, shown as a newspaper ripped in two",
+        "A dark studio portrait with a full-width uppercase headline and a purple highlight on the first word"
+      ],
+      "triggers": [
+        "ripped-newspaper-banner",
+        "Ripped Newspaper + Highlighted Top Banner",
+        "ripped newspaper",
+        "IGNORE IT ALL",
+        "NEW AI MODEL"
+      ],
+      "layout": {
+        "background": "moody dark studio with warm orange bokeh on the left",
+        "face": "centred calm creator holding a newspaper ripped in two",
+        "headline": "full-width uppercase white sans across the top, solid purple block behind the first word",
+        "devices": "physical newspaper ripped cleanly in two, bold condensed labels on each half"
+      },
+      "notes": "The feed still had a 16:28 duration badge and a thin right-edge scrollbar; both were painted out of the reference.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "dual-portrait-center-statement",
+      "label": "Dual-Portrait Center Statement + Brand Credibility",
+      "status": "for-consideration",
+      "aliases": [
+        "Dual-Portrait Center Statement + Brand Credibility",
+        "Dual Portrait Center Statement"
+      ],
+      "readme": "styles/thumbnails/dual-portrait-center-statement/README.md",
+      "reference": "styles/thumbnails/dual-portrait-center-statement/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Dual-Portrait Center Statement + Brand Credibility · for consideration",
+      "related": [
+        "podcast-trio-banner",
+        "podcast-dual-logo-row",
+        "dark-statement"
+      ],
+      "source": {
+        "creator": "Vaibhav Sisinty",
+        "title": "Prompt Engineering Is Dead: How SpaceX Engineers Use AI Now (5 Rules, No Code)",
+        "url": "https://www.youtube.com/watch?v=eXatkJ2p0k8",
+        "on_image": "Prompting is dead"
+      },
+      "use_when": [
+        "An interview or two-person episode whose hook is one blunt two-line claim",
+        "Two tight portraits framing a centre statement, a brand mark, and the guest credit"
+      ],
+      "triggers": [
+        "dual-portrait-center-statement",
+        "Dual-Portrait Center Statement + Brand Credibility",
+        "dual portrait thumbnail",
+        "Prompting is dead"
+      ],
+      "layout": {
+        "background": "near-black field with a faint centre halftone and a quiet brand watermark",
+        "face": "reacting host tight on the left, interview guest tight on the right; for Harnoor the left face is his own",
+        "headline": "stacked two-line bold white sans, second line inside a solid red highlight box",
+        "devices": "white company wordmark under the headline, guest name and title centred at the bottom"
+      },
+      "notes": "The feed still had a 27:14 duration badge; it was painted out of the reference. Generated thumbnails for Harnoor use his face as the reacting host on the left, never the sample creator's face, with the interview guest on the right.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "whiteboard-wall-yellow-punch",
+      "label": "Whiteboard Wall + Pointing Creator + Yellow Punch Word",
+      "status": "for-consideration",
+      "aliases": [
+        "Whiteboard Wall + Pointing Creator + Yellow Punch Word",
+        "Whiteboard Wall Yellow Punch"
+      ],
+      "readme": "styles/thumbnails/whiteboard-wall-yellow-punch/README.md",
+      "reference": "styles/thumbnails/whiteboard-wall-yellow-punch/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Whiteboard Wall + Pointing Creator + Yellow Punch Word · for consideration",
+      "related": [
+        "whiteboard-framework-brand",
+        "whiteboard",
+        "whiteboard-doodle-split"
+      ],
+      "source": {
+        "creator": "Eric Partaker",
+        "title": "I've Coached 1,000+ CEOs And Learned This",
+        "url": "https://www.youtube.com/watch?v=XX_kS3HebxQ",
+        "on_image": "Stop Working Harder"
+      },
+      "use_when": [
+        "A framework, business system, productivity method, or X-rules explainer drawn as a full-wall numbered board",
+        "A pointing creator in front of the board, with one punch word in a yellow highlight box"
+      ],
+      "triggers": [
+        "whiteboard-wall-yellow-punch",
+        "Whiteboard Wall + Pointing Creator + Yellow Punch Word",
+        "whiteboard wall",
+        "yellow punch word",
+        "Stop Working Harder"
+      ],
+      "layout": {
+        "background": "full-bleed wall-sized hand-drawn whiteboard with numbered sections and dashed dividers",
+        "face": "centred waist-up creator pointing toward the camera; for Harnoor, his own face is the pointing creator",
+        "headline": "huge bold white sans across the bottom third, punch word in black on a solid yellow highlight box",
+        "devices": "numbered marker sections, charts, and doodles filling the wall behind him"
+      },
+      "notes": "The feed still had a 24:45 duration badge; it was painted out of the reference. Different from whiteboard-framework-brand, which uses a prestige serif brand header and a gold italic overlay. Generated thumbnails for Harnoor MUST use his own face from styles/thumbnails/harnoor-faces/ as the pointing creator, never the sample creator's face.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "start-using-this-logo-chain",
+      "label": "Start Using This + Logo Chain + Rising Chart",
+      "status": "for-consideration",
+      "aliases": [
+        "Start Using This + Logo Chain + Rising Chart",
+        "Start Using This Logo Chain"
+      ],
+      "readme": "styles/thumbnails/start-using-this-logo-chain/README.md",
+      "reference": "styles/thumbnails/start-using-this-logo-chain/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Start Using This + Logo Chain + Rising Chart · for consideration",
+      "related": [
+        "visual-graph"
+      ],
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "The NEXT Wave of AI Agents is Already Here",
+        "url": "https://www.youtube.com/watch?v=LMwmGtMTa_o",
+        "on_image": "Start Using This"
+      },
+      "use_when": [
+        "A start-using-this tool hook, shown as a logo chain that ends on a rising chart",
+        "A light blurred UI field, a two-line black headline, and a hand-drawn arrow to the last tile"
+      ],
+      "triggers": [
+        "start-using-this-logo-chain",
+        "Start Using This + Logo Chain + Rising Chart",
+        "start using this",
+        "logo chain thumbnail"
+      ],
+      "layout": {
+        "background": "light blurred UI / docs field",
+        "face": "smiling creator bottom-left",
+        "headline": "bold black two-line sans in the upper centre-right",
+        "devices": "dotted warm logo chain, hand-drawn arrow to a glowing end tile, rising green candlestick chart on the right edge"
+      },
+      "notes": "Identified from a feed still that had a 10:59 badge, rounded corners, and a neighbouring sliver. The saved reference is the public 1280×720 YouTube thumbnail, with no player chrome. Orange/green accents replace the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "corkboard-pinned-sign",
+      "label": "Corkboard Pinned Sign + COPY HIM",
+      "status": "for-consideration",
+      "aliases": [
+        "Corkboard Pinned Sign + COPY HIM",
+        "Corkboard Pinned Sign"
+      ],
+      "readme": "styles/thumbnails/corkboard-pinned-sign/README.md",
+      "reference": "styles/thumbnails/corkboard-pinned-sign/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Corkboard Pinned Sign + COPY HIM · for consideration",
+      "related": [
+        "copy-him-guest-box"
+      ],
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "Stop Building Claude Projects Nobody Wants. Copy Alexandr Wang Instead",
+        "url": "https://www.youtube.com/watch?v=ZAe1nZKChfE",
+        "on_image": "COPY HIM"
+      },
+      "use_when": [
+        "A copy-this-person hook on a corkboard, with a taped paper sign and pinned tool tiles",
+        "A left subject and a huge black two-line caps shout on a white sign with an orange border"
+      ],
+      "triggers": [
+        "corkboard-pinned-sign",
+        "Corkboard Pinned Sign + COPY HIM",
+        "corkboard thumbnail",
+        "COPY HIM sign"
+      ],
+      "layout": {
+        "background": "brown corkboard",
+        "face": "subject on the left; for Harnoor, his own face fills this COPY HIM guest slot unless he says to feature the guest",
+        "headline": "huge black caps on a taped white paper sign with an orange border",
+        "devices": "pinned app-icon tiles with red push pins around the sign"
+      },
+      "notes": "Identified from a feed still that had an 18:26 badge. The saved reference is the public 1280×720 YouTube thumbnail. Use Harnoor's face in the guest slot unless he says to feature the guest. Orange border replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "glow-node-graph-caption",
+      "label": "Glow Node Graph + Bottom Caption",
+      "status": "for-consideration",
+      "aliases": [
+        "Glow Node Graph + Bottom Caption",
+        "Glow Node Graph"
+      ],
+      "readme": "styles/thumbnails/glow-node-graph-caption/README.md",
+      "reference": "styles/thumbnails/glow-node-graph-caption/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Glow Node Graph + Bottom Caption · for consideration",
+      "related": [
+        "visual-graph"
+      ],
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "Stanford's Graph Method Explained: How to 10x Your Claude Productivity",
+        "url": "https://www.youtube.com/watch?v=5nB8Rs4l0_M",
+        "on_image": "This Sh*t Works"
+      },
+      "use_when": [
+        "A graph or agent-network method that works, shown as a glowing node graph behind a centred face",
+        "A dark field, a red-orange radial glow, and one bold white bottom caption"
+      ],
+      "triggers": [
+        "glow-node-graph-caption",
+        "Glow Node Graph + Bottom Caption",
+        "glow graph thumbnail",
+        "node graph caption"
+      ],
+      "layout": {
+        "background": "dark field with a red-orange radial glow",
+        "face": "centred smiling creator",
+        "headline": "bold white bottom caption across the lower third",
+        "devices": "white-line node graph fanning out on both sides, plus one logo tile"
+      },
+      "notes": "Identified from a feed still that had a 13:10 badge, a right-edge scrollbar, and a 13 chapters row. The saved reference is the public 1280×720 YouTube thumbnail. Red-orange glow replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "desk-laptop-arrow-banner",
+      "label": "Desk Laptop + Arrow + Highlight Banner",
+      "status": "for-consideration",
+      "aliases": [
+        "Desk Laptop + Arrow + Highlight Banner",
+        "Desk Laptop Arrow Banner"
+      ],
+      "readme": "styles/thumbnails/desk-laptop-arrow-banner/README.md",
+      "reference": "styles/thumbnails/desk-laptop-arrow-banner/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Desk Laptop + Arrow + Highlight Banner · for consideration",
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "Ask Claude These 5 Questions, You'll NEVER Waste Time Again",
+        "url": "https://www.youtube.com/watch?v=fFktpPMQzjI",
+        "on_image": "GET SH*T DONE"
+      },
+      "use_when": [
+        "A desk demo with the creator at a laptop and one command across the top",
+        "A bright room, a curved arrow pointing at the laptop, and the last word in an orange box"
+      ],
+      "triggers": [
+        "desk-laptop-arrow-banner",
+        "Desk Laptop + Arrow + Highlight Banner",
+        "desk laptop thumbnail",
+        "laptop arrow thumbnail"
+      ],
+      "layout": {
+        "background": "bright room with a desk",
+        "face": "creator seated at the desk, looking at the laptop",
+        "headline": "bold white caps across the top, last word in a red-orange box",
+        "devices": "curved white hand-drawn arrow pointing down at the laptop"
+      },
+      "notes": "Identified from a feed still that had a 22:37 badge. The saved reference is the public 1280×720 YouTube thumbnail. Orange highlight box replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "copy-him-guest-box",
+      "label": "Copy Him Guest + Orange Box",
+      "status": "for-consideration",
+      "aliases": [
+        "Copy Him Guest + Orange Box",
+        "Copy Him Guest Box"
+      ],
+      "readme": "styles/thumbnails/copy-him-guest-box/README.md",
+      "reference": "styles/thumbnails/copy-him-guest-box/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Copy Him Guest + Orange Box · for consideration",
+      "related": [
+        "corkboard-pinned-sign"
+      ],
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "How Claude Code's Creator Starts EVERY Project",
+        "url": "https://www.youtube.com/watch?v=KWrsLqnB6vA",
+        "on_image": "COPY HIM"
+      },
+      "use_when": [
+        "A copy-this-builder hook, with the person on the left and a two-line shout on the right",
+        "A dark code field and HIM in a solid orange box"
+      ],
+      "triggers": [
+        "copy-him-guest-box",
+        "Copy Him Guest + Orange Box",
+        "copy him thumbnail",
+        "orange HIM box"
+      ],
+      "layout": {
+        "background": "dark blurred code field",
+        "face": "guest on the left; for Harnoor, his own face fills this COPY HIM guest slot unless he says to feature the guest",
+        "headline": "huge white COPY over HIM in a solid orange box",
+        "devices": "optional small tool pin on the jacket"
+      },
+      "notes": "Identified from a feed still that had a 12:17 badge, a right-edge scrollbar, and a 7 chapters row. The saved reference is the public 1280×720 YouTube thumbnail. Use Harnoor's face in the guest slot unless he says to feature the guest. Orange box replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "confession-underline-laptop",
+      "label": "Confession Underline + Laptop Arrow",
+      "status": "for-consideration",
+      "aliases": [
+        "Confession Underline + Laptop Arrow",
+        "Confession Underline Laptop"
+      ],
+      "readme": "styles/thumbnails/confession-underline-laptop/README.md",
+      "reference": "styles/thumbnails/confession-underline-laptop/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Confession Underline + Laptop Arrow · for consideration",
+      "source": {
+        "creator": "Austin Marchese",
+        "title": "Paste This Into Claude, It'll Make You Build 10x Faster.",
+        "url": "https://www.youtube.com/watch?v=TP73qyFWDcY",
+        "on_image": "f*ck it, I'll tell you everything"
+      },
+      "use_when": [
+        "A confession or paste-this prompt, with a three-line lowercase line and an arrow to a laptop",
+        "A dark moody field, an orange underline, and the creator looking down at the machine"
+      ],
+      "triggers": [
+        "confession-underline-laptop",
+        "Confession Underline + Laptop Arrow",
+        "confession thumbnail",
+        "orange underline laptop"
+      ],
+      "layout": {
+        "background": "dark moody field with a warm laptop glow",
+        "face": "creator on the right, looking down at the laptop",
+        "headline": "white lowercase three-line line on the left, orange underline under the last line",
+        "devices": "curved white arrow pointing at the laptop"
+      },
+      "notes": "Identified from a feed still that had a 15:12 badge. The saved reference is the public 1280×720 YouTube thumbnail. Orange underline replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }

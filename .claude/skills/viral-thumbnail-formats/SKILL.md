@@ -1,6 +1,6 @@
 ---
 name: viral-thumbnail-formats
-description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnail style sheet, or a format by name: Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object, Split Screen, Visual Graph, Combine Them, Dark Statement, Split Serif, Podcast Trio, Rising Curve, Floating UI Cards, Highlight Pill, Icon Pile, Pointing Boxes, Code Wall, Crash Chart, Tech Collage, Salary Bridge, Podcast Logo Row, GitHub Repo Peek, Peeling Icon, or any other catalog template.'
+description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnail style sheet, or a format by name: Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object, Split Screen, Dark Statement, Split Serif, Podcast Trio, Rising Curve, Floating UI Cards, Highlight Pill, Icon Pile, Pointing Boxes, Code Wall, Crash Chart, Tech Collage, Salary Bridge, GitHub Repo Peek, Peeling Icon, Ripped Newspaper, Dual Portrait, Whiteboard Wall, Copy Him, Start Using This, or any other catalog template.'
 ---
 
 # Viral thumbnail formats
@@ -11,7 +11,7 @@ Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a 
 
 **All templates on one page:** [styles/thumbnails/README.md](../../../styles/thumbnails/README.md).
 
-**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`, `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, `peeling-app-icon-reveal`, and `pointing-stacked-boxes`.
+**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`, `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, `peeling-app-icon-reveal`, `pointing-stacked-boxes`, `ripped-newspaper-banner`, `dual-portrait-center-statement`, `whiteboard-wall-yellow-punch`, `start-using-this-logo-chain`, `corkboard-pinned-sign`, `glow-node-graph-caption`, `desk-laptop-arrow-banner`, `copy-him-guest-box`, and `confession-underline-laptop`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
@@ -67,8 +67,8 @@ A style learned from a creator gives the structure. His thumbnail uses his palet
 | Words | **6 words** on the image at most, besides numbers, years, a one-word source credit, and the one-word rank labels on Levels. The Levels bottom title still counts toward the six. |
 | Type sizes | Three only, and every size in a recipe sits in one of these bands. **Display** 96–150 px (the shout). **Secondary** 48–80 px (titles, years, captions, rank numbers). **Labels** 14–36 px (roles, diagram words, a quiet corner title, a source line). |
 | Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, when the format asks for it, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). Three formats use a serif headline with no outline instead: Split Serif and Floating UI Cards + Top Serif in white, Whiteboard Framework + Brand Header for its navy header. Use Playfair Display, or Instrument Serif. |
-| Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. |
-| Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. |
+| Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. A labeled template's Typography and colour table replaces this row. |
+| Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. A labeled template's Typography and colour table replaces this row. |
 | Margin | 40 px. Nothing important in the bottom-right **200×80**, where a duration chip sits on some YouTube surfaces. |
 | Face | Harnoor's face, from `styles/thumbnails/harnoor-faces/`. Type sits beside the face or in a band that clears the eyes and mouth. It never crosses them. |
 | Chrome | No logo lockup, no fake player, no "NEW" badge, no duration chip, unless that format's recipe lists it. |
@@ -106,6 +106,15 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | GitHub repo proof, subject peeking up | GitHub Repo Proof + Peeking Subject |
 | Behind-the-scenes, peeling app icon, giant word behind | Peeling App Icon Reveal + Giant Word Behind |
 | Future list or ranking, pointing subject and stacked white/red boxes | Pointing Subject + Stacked White/Red Text Boxes |
+| Ignore the noise around a new model, ripped newspaper and purple highlight | Ripped Newspaper + Highlighted Top Banner |
+| Interview episode, two portraits and a centre statement | Dual-Portrait Center Statement + Brand Credibility |
+| Framework wall, pointing creator, yellow punch word | Whiteboard Wall + Pointing Creator + Yellow Punch Word |
+| Start-using-this hook, logo chain, rising chart | Start Using This + Logo Chain + Rising Chart |
+| Copy-this-person hook on a corkboard sign | Corkboard Pinned Sign + COPY HIM |
+| Graph method, glow nodes, bottom caption | Glow Node Graph + Bottom Caption |
+| Desk laptop, arrow, orange highlight banner | Desk Laptop + Arrow + Highlight Banner |
+| Copy-this-builder, guest left, orange HIM box | Copy Him Guest + Orange Box |
+| Confession line, orange underline, laptop arrow | Confession Underline + Laptop Arrow |
 | Approved white tutorial pair, right-facing portrait | Rising Curve |
 
 ## 1 — Minimal
