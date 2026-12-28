@@ -5,6 +5,17 @@ description: Harnoor's "RPN" short-form video style, learned from a Roberto P. N
 
 # RPN
 
+## Harnoor’s RPN preference
+
+Use these preferences ahead of the reference measurements below. Explainer remains the usual presenter-led default. Use RPN when requested.
+
+- Open on the live face with a clear visual hook above it. For price comparisons, show the amounts together immediately and label estimates or conditions. Animate one custom illustration that explains the comparison.
+- Keep labels to one to three words where possible. Let the voice explain. Preserve running captions, sources, dates and necessary qualifiers.
+- Use a near-black field, white type, one restrained green accent and generous space. Carry one subtle detail from the opening illustration into later graphics. Ease each motion and hold figures still long enough to read.
+- Show the actual post early. For the detail view, keep the author and tweet UI on a plain dark background. Enlarge the relevant chart rows above the presenter. Avoid blurred duplicates, side fills and extra banners. Match every value and row to the original.
+- Check the exported opening, transitions and chart close-ups at phone size. Keep the head intact and captions on the split, clear of eyes, figures and illustrations. Listen across repeated-take cuts and check the music again near the end.
+- When Harnoor skips the shareable recap, go straight to the filmed close.
+
 Learned from one reel by **Roberto P. Nickson ([@rpn](https://www.instagram.com/rpn/))**: "8 free design skills", 62.8 s, posted 9 Nov 2026 (`instagram.com/reel/DfhuN7yAX8P`). Harnoor asked to reverse-engineer it as "RPN". The local copy lives in `example videos/rpn/` and is never committed. This skill takes the techniques only: none of his footage, face, branding or clips.
 
 No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
