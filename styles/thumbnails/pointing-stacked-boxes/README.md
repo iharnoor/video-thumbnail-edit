@@ -39,8 +39,8 @@ Measured from the reference at 1280×720.
 
 | Token | Value |
 | --- | --- |
-| Headline | Poppins ExtraBold or Black, `#111111`, uppercase, about 72–96 px, two lines inside the white box |
-| Stat / hook | Poppins ExtraBold or Black, `#FFFFFF`, uppercase, about 64–88 px, two lines inside the red box |
+| Headline | Poppins ExtraBold or Black, `#111111`, uppercase, 96–120 px, two lines inside the white box |
+| Stat / hook | Poppins ExtraBold or Black, `#FFFFFF`, uppercase, 64–80 px, two lines inside the red box |
 | White box | `#FFFFFF` |
 | Red box | Bright red about `#E73123` |
 | Field | Dark warm studio about `#2E2823` / `#3B332C` |
