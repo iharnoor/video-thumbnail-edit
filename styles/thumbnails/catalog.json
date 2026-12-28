@@ -882,6 +882,48 @@
       },
       "notes": "The feed still had a 32:56 duration badge; it was painted out of the reference. The reference has no face. Generated thumbnails for Harnoor still use his face unless he asks for a faceless variant.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "dual-portrait-center-statement",
+      "label": "Dual-Portrait Center Statement + Brand Credibility",
+      "status": "for-consideration",
+      "aliases": [
+        "Dual-Portrait Center Statement + Brand Credibility",
+        "Dual Portrait Center Statement"
+      ],
+      "readme": "styles/thumbnails/dual-portrait-center-statement/README.md",
+      "reference": "styles/thumbnails/dual-portrait-center-statement/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Dual-Portrait Center Statement + Brand Credibility · for consideration",
+      "related": [
+        "podcast-trio-banner",
+        "podcast-dual-logo-row",
+        "dark-statement"
+      ],
+      "source": {
+        "creator": "Vaibhav Sisinty",
+        "title": "Prompt Engineering Is Dead: How SpaceX Engineers Use AI Now (5 Rules, No Code)",
+        "url": "https://www.youtube.com/watch?v=eXatkJ2p0k8",
+        "on_image": "Prompting is dead"
+      },
+      "use_when": [
+        "An interview or two-person episode whose hook is one blunt two-line claim",
+        "Two tight portraits framing a centre statement, a brand mark, and the guest credit"
+      ],
+      "triggers": [
+        "dual-portrait-center-statement",
+        "Dual-Portrait Center Statement + Brand Credibility",
+        "dual portrait thumbnail",
+        "Prompting is dead"
+      ],
+      "layout": {
+        "background": "near-black field with a faint centre halftone and a quiet brand watermark",
+        "face": "reacting host tight on the left, interview guest tight on the right; for Harnoor the left face is his own",
+        "headline": "stacked two-line bold white sans, second line inside a solid red highlight box",
+        "devices": "white company wordmark under the headline, guest name and title centred at the bottom"
+      },
+      "notes": "The feed still had a 27:14 duration badge; it was painted out of the reference. Generated thumbnails for Harnoor use his face as the reacting host on the left, never the sample creator's face, with the interview guest on the right.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }

@@ -25,6 +25,7 @@ NEW_SLUGS = (
     'podcast-dual-logo-row',
     'github-repo-peeking-subject',
     'peeling-app-icon-reveal',
+    'dual-portrait-center-statement',
 )
 
 
@@ -120,6 +121,12 @@ class ThumbnailCatalog(unittest.TestCase):
         self.assertIn('faceless variant', text)
         self.assertIn('peeking in', text)
         self.assertIn('on the side', text)
+
+    def test_dual_portrait_puts_harnoor_on_the_left(self):
+        text = (ROOT / 'styles/thumbnails/dual-portrait-center-statement/README.md').read_text()
+        self.assertIn('reacting host on the left', text)
+        self.assertIn('interview guest', text)
+        self.assertIn('never the sample creator', text)
 
 
 if __name__ == '__main__':

@@ -11,7 +11,7 @@ Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a 
 
 **All templates on one page:** [styles/thumbnails/README.md](../../../styles/thumbnails/README.md).
 
-**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the fourteen labeled feed templates, including `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, and `peeling-app-icon-reveal`.
+**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the fifteen labeled feed templates, including `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, `peeling-app-icon-reveal`, and `dual-portrait-center-statement`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
@@ -46,7 +46,7 @@ For a podcast or interview episode discussing a third person or company, conside
 
 Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/): his face large on one side, the object or the screen on the other, one short line.
 
-The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the fourteen labeled feed stills are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo. For `dark-icon-pile-stamp`, composite his face beside or peeking over the pile unless he asks for a faceless variant. For `peeling-app-icon-reveal`, the reference is a faceless peeling icon; composite his face on the side or peeking in unless he asks for a faceless variant. For `podcast-dual-logo-row`, place Harnoor as the host or one of the two speakers. For `github-repo-peeking-subject`, replace the peeking character with Harnoor's face looking upward at the repo title.
+The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the fifteen labeled feed stills are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo. For `dark-icon-pile-stamp`, composite his face beside or peeking over the pile unless he asks for a faceless variant. For `peeling-app-icon-reveal`, the reference is a faceless peeling icon; composite his face on the side or peeking in unless he asks for a faceless variant. For `podcast-dual-logo-row`, place Harnoor as the host or one of the two speakers. For `github-repo-peeking-subject`, replace the peeking character with Harnoor's face looking upward at the repo title. For `dual-portrait-center-statement`, Harnoor is the reacting host on the left and the interview guest is on the right.
 
 Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio.
 
@@ -108,6 +108,7 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | Two-host podcast, logo row, red CTA | Two-Host Podcast + Logo Row + Red CTA Box |
 | GitHub repo proof, subject peeking up | GitHub Repo Proof + Peeking Subject |
 | Behind-the-scenes, peeling app icon, giant word behind | Peeling App Icon Reveal + Giant Word Behind |
+| Interview episode, two portraits and a centre statement | Dual-Portrait Center Statement |
 | Approved white tutorial pair, right-facing portrait | Rising Curve |
 
 ## 1 — Minimal
@@ -230,7 +231,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 - **Readable small.** It has to land at 160 px wide. If it doesn't, remove a word or a device before shrinking the type out of its band.
 - **Type clears the face.** Words sit beside the face or in a band that clears the eyes and mouth.
 - **The real thing when he names it.** A chart or a window is the real page or a drawn chart in this layout, not a screenshot of someone else's thumbnail.
-- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The Podcast Trio Banner faces and line stay in `styles/thumbnails/podcast-trio-banner/`. The fourteen labeled feed faces and lines stay in their own folders. `dark-icon-pile-stamp` and `peeling-app-icon-reveal` are object-only in the reference; still composite Harnoor's face unless he asks for a faceless variant.
+- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The Podcast Trio Banner faces and line stay in `styles/thumbnails/podcast-trio-banner/`. The fifteen labeled feed faces and lines stay in their own folders. `dark-icon-pile-stamp` and `peeling-app-icon-reveal` are object-only in the reference; still composite Harnoor's face unless he asks for a faceless variant.
 - **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. On older reference stills a small duration badge may remain, because cropping it off would break 16:9. On the labeled feed stills saved Dec 28, 2026, duration badges and other feed chrome were painted out.
 
 ## References
@@ -250,8 +251,9 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 | [styles/thumbnails/overwhelmed-floating-icons/](../../../styles/thumbnails/overwhelmed-floating-icons/) | Overwhelmed Creator + Floating Icons, 1280×720. Tina Huang layout only. |
 | [styles/thumbnails/dark-icon-pile-stamp/](../../../styles/thumbnails/dark-icon-pile-stamp/) | Dark Icon Pile + Tilted Stamp, 1280×720. Lama Dev layout only. |
 | [styles/thumbnails/peeling-app-icon-reveal/](../../../styles/thumbnails/peeling-app-icon-reveal/) | Peeling App Icon Reveal + Giant Word Behind, 1280×720. Enrico Tartarotti layout only. |
+| [styles/thumbnails/dual-portrait-center-statement/](../../../styles/thumbnails/dual-portrait-center-statement/) | Dual-Portrait Center Statement + Brand Credibility, 1280×720. Vaibhav Sisinty layout only. |
 | [styles/thumbnails/podcast-trio-banner/](../../../styles/thumbnails/podcast-trio-banner/) | Podcast Trio Banner, 1280×720. Third-party podcast layout only. |
-| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Dark Statement, Split Serif, Podcast Trio Banner, and the fourteen labeled feed templates sit on the same board, also at 640×360. |
+| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Dark Statement, Split Serif, Podcast Trio Banner, and the fifteen labeled feed templates sit on the same board, also at 640×360. |
 
 Every reference JPEG is exactly **1280×720**. The crop is the thumbnail artwork: no presenter, no reel format label, no YouTube title, avatar, or view count, and no red progress bar. On older stills a small duration badge in the corner is leftover player chrome. Leave it. Cropping it off would break 16:9 or clip the art. On the labeled feed stills saved Dec 28, 2026, the commission pill, duration badges and scrollbar were painted out. Do not stretch, pad, letterbox, or re-aspect these files. On the Excalidraw board each still sits in a 640×360 box, the same ratio, so the picture is not stretched.
 

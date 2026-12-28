@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Fourteen layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
+Fifteen layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
 
 ## Whiteboard Doodle Split · for consideration
 
@@ -169,3 +169,14 @@ The reference is a faceless tactile icon-reveal. When generating a thumbnail for
 - **Face.** Harnoor's own, on the side or peeking in, unless he asks for a faceless variant. The giant word never crosses his eyes or mouth.
 - **Type.** Giant bold bright-red lowercase sans across the upper half, layered behind the icon tile.
 - **Icon.** A large matte-black rounded-square 3D app-icon tile, a real hand peeling the bottom-right corner to a warm orange-red underglow, and red marker notes: an I-bar, a circle, and a curved arrow.
+
+## Dual-Portrait Center Statement + Brand Credibility · for consideration
+
+Slug `dual-portrait-center-statement`. Spec: [styles/thumbnails/dual-portrait-center-statement/](../../../../styles/thumbnails/dual-portrait-center-statement/).
+
+The reference is Vaibhav Sisinty's "Prompting is dead" thumbnail. Layout only. Never paste those faces, never reuse that line, and never reuse the SpaceX mark or the guest credit unless the video is actually about them. The feed still had a 27:14 badge; it was painted out of the saved reference.
+
+- **When to pick it.** An interview or two-person episode whose hook is one blunt two-line claim, with a brand mark and the guest credit.
+- **Face.** Harnoor's own, on the left, as the reacting host. The real guest on the right. Never the sample creator's face.
+- **Type.** Stacked bold white sans. The second line sits in a solid red highlight box. A white company wordmark under the box, then the guest name and title.
+- **Check.** Both faces and the statement read at 160 px wide. Words never cross either face.
