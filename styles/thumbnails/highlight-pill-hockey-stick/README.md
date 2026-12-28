@@ -32,7 +32,7 @@ Measured from the reference at 1280×720.
 | Headline | Upper right. First line bold black, about 64–80 px. Second line white on a solid red highlight box. The reference reads "Become" over "Irreplaceable". Red box about x 420–1121, y 181–279. |
 | Curve | Two lines that cross below the headline. A nearly straight black line rises gently and carries the icons. A separate exponential curve starts below it in red, crosses it at a black dot (about x 1030, y 567), then shoots up in green. A curved black arrow points down at the dot, from about x 968, y 320. |
 | Icons | Two to four small tool or topic icons along the black line, from the video. The reference shows three. |
-| Colour | Black type, one red highlight, black/red/green curve. No second headline. |
+| Colour | Black type, one red highlight, black gentle line, red-to-green exponential curve. No second headline. |
 | Empty space | Keep the bottom-right 200×80 clear for the duration badge. |
 
 ## Typography and colour
@@ -61,7 +61,7 @@ Measured from the reference at 1280×720.
 2. Confirm the face is Harnoor's, from `styles/thumbnails/harnoor-faces/`.
 3. Place his cutout on the left third of a white field.
 4. Set the two-line headline on the upper right, with the key word in a solid red highlight box.
-5. Draw the hockey-stick curve, the arrow to the inflection dot, and two to four icons from his video.
+5. Draw the gentle black line with two to four icons from his video, the red-to-green hockey-stick curve crossing it at a dot, and the curved arrow to that dot.
 6. Leave the bottom-right 200×80 clear.
 7. Export `thumbnail.jpg` at 1280×720. No YouTube badge, progress bar, or player chrome.
 

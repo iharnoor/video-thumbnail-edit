@@ -81,11 +81,7 @@ def put(frame, lay, blur=0.0, alpha=1.0, dx=0, dy=0):
     im = Image.new('RGBA', (box[2] - box[0] + 2 * p, box[3] - box[1] + 2 * p), (0, 0, 0, 0))
     im.paste(lay.crop(box), (p, p))
     if blur > 0.3:
-        a = im.getchannel('A')
-        flat = Image.composite(im.convert('RGB'), Image.new('RGB', im.size, (8, 10, 14)),
-                               a.point(lambda v: 255 if v > 8 else 0))
-        im = flat.filter(ImageFilter.GaussianBlur(blur)).convert('RGBA')
-        im.putalpha(a.filter(ImageFilter.GaussianBlur(blur)))
+        im = im.convert('RGBa').filter(ImageFilter.GaussianBlur(blur)).convert('RGBA')
     a = im.getchannel('A')
     return _over(frame, im.convert('RGB'), (box[0] - p + int(dx), box[1] - p + int(dy)),
                  a.point(lambda v: int(v * alpha)) if alpha < 1 else a)
@@ -587,5 +583,10 @@ def portal(src, dest, k, focus=(540, 900)):
     """Deep zoom about a point on src, then cross-fade into dest from the zoomed-in shot."""
     z = 1 + 3.2 * ease(k / 0.55)
     x, y = focus[0] * (1 - 1 / z), focus[1] * (1 - 1 / z)
-    near = src.resize((W, H), Image.BICUBIC, box=(x, y, x + W / z, y + H / z))
-    return near if k < 0.55 else dissolve(near, dest, (k - 0.55) / 0.45)
+    sx, sy = src.width / W, src.height / H
+    near = src.resize((W, H), Image.BICUBIC, box=(x * sx, y * sy, (x + W / z) * sx, (y + H / z) * sy))
+    if k < 0.55:
+        return near
+    if dest.size != (W, H):
+        dest = dest.resize((W, H), Image.BICUBIC)
+    return dissolve(near, dest, (k - 0.55) / 0.45)

@@ -41,7 +41,8 @@ OUTRO = """## Faces and finished thumbnails
 
 1. Save the picture as `<slug>/reference.jpg`, exactly 1280×720, with notes in `<slug>/README.md`.
 2. Add it to `catalog.json`.
-3. Run `python3 styles/thumbnails/build_gallery.py`, then `python3 -m unittest discover -s tests`.
+3. Unless its status is `approved`, also add its heading and 640×360 still to `viral-formats/viral-thumbnail-formats.excalidraw`.
+4. Run `python3 styles/thumbnails/build_gallery.py`, then `python3 -m unittest discover -s tests`.
 """
 
 

@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from urllib.parse import unquote
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
 
 ROOT = Path(__file__).resolve().parent.parent
 THUMBS = ROOT / 'styles/thumbnails'
@@ -51,8 +51,17 @@ class ThumbnailGallery(unittest.TestCase):
         self.assertEqual(GALLERY.read_text(), load_builder().gallery())
 
     def test_contact_sheet_has_a_cell_for_every_template(self):
+        builder = load_builder()
+        expected = builder.contact_sheet()
         with Image.open(THUMBS / 'contact-sheet.jpg') as sheet:
-            self.assertEqual(sheet.size, load_builder().sheet_size(len(self.templates)))
+            self.assertEqual(sheet.size, builder.sheet_size(len(self.templates)))
+            diff = ImageChops.difference(sheet.convert('RGB'), expected.convert('RGB'))
+            for i in range(len(self.templates)):
+                x = builder.GAP + i % builder.COLS * (builder.CELL_W + builder.GAP)
+                y = builder.GAP + i // builder.COLS * (builder.CELL_H + builder.LABEL_H + builder.GAP)
+                cell = diff.crop((x, y, x + builder.CELL_W, y + builder.CELL_H + builder.LABEL_H))
+                mean = sum(ImageStat.Stat(cell).mean) / 3
+                self.assertLess(mean, 3.0, f'cell {i} in contact-sheet.jpg is stale (mean diff {mean:.2f})')
 
     def test_entry_points_lead_to_the_gallery(self):
         for name in ('README.md', 'docs/rules/thumbnails.md',
@@ -60,10 +69,26 @@ class ThumbnailGallery(unittest.TestCase):
             self.assertIn('styles/thumbnails/README.md', (ROOT / name).read_text(), name)
 
     def test_every_template_outside_the_approved_pair_is_on_the_board(self):
-        texts = '\n'.join(e.get('text', '') for e in json.loads(BOARD.read_text())['elements']).lower()
+        board = json.loads(BOARD.read_text())
+        files = board.get('files', {})
+        active = [e for e in board['elements'] if not e.get('isDeleted')]
+        texts = [e for e in active if e.get('type') == 'text']
+        images = [e for e in active if e.get('type') == 'image'
+                  and e.get('fileId') in files and files[e['fileId']].get('dataURL')]
         for t in self.templates:
-            if t['status'] != 'approved':
-                self.assertTrue(t['id'] in texts or t['label'].lower() in texts, t['id'])
+            if t['status'] == 'approved':
+                continue
+            names = {t['id'].lower(), t['label'].lower()}
+            headings = [
+                e for e in texts
+                if re.sub(r'^\d+\s+', '', e.get('text', '').splitlines()[0]).strip().lower() in names
+            ]
+            self.assertTrue(headings, f"{t['id']}: missing active heading on Excalidraw board")
+            paired = [
+                im for h in headings for im in images
+                if abs(im['x'] - h['x']) < 40 and 0 < im['y'] - h['y'] < 200
+            ]
+            self.assertTrue(paired, f"{t['id']}: missing active linked image under heading on Excalidraw board")
 
 
 if __name__ == '__main__':

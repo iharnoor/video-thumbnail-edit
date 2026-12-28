@@ -76,19 +76,11 @@ def put(frame, lay, blur=0.0, alpha=1.0, dx=0, dy=0):
     im = Image.new('RGBA', (box[2] - box[0] + 2 * p, box[3] - box[1] + 2 * p), (0, 0, 0, 0))
     im.paste(lay.crop(box), (p, p))
     if blur > 0.3:
-        # Blur colour and alpha apart, over a flat fill, so soft edges don't pick up black.
-        a = im.getchannel('A')
-        flat = Image.composite(im.convert('RGB'), Image.new('RGB', im.size, _tint(lay, box)), a.point(lambda v: 255 if v > 8 else 0))
-        im = flat.filter(ImageFilter.GaussianBlur(blur)).convert('RGBA')
-        im.putalpha(a.filter(ImageFilter.GaussianBlur(blur)))
+        # Blur in premultiplied alpha so soft edges keep their true colour instead of mixing with black.
+        im = im.convert('RGBa').filter(ImageFilter.GaussianBlur(blur)).convert('RGBA')
     a = im.getchannel('A')
     return _over(frame, im.convert('RGB'), (box[0] - p + int(dx), box[1] - p + int(dy)),
                  a.point(lambda v: int(v * alpha)) if alpha < 1 else a)
-
-
-def _tint(lay, box):
-    c = lay.crop(box).resize((1, 1), Image.BOX).getpixel((0, 0))   # RGBA resize is alpha-weighted
-    return c[:3]
 
 
 def arrive(frame, lay, t, out=None, dur=WORD_IN, blur=20):
@@ -404,9 +396,10 @@ def crumple(r, seed=7, turn=0.0):
 def stamp(frame, sprite, cx, cy, blur=0, light=1.0):
     """Centre an RGBA sprite on the frame."""
     if blur:
-        im = Image.new('RGBA', (sprite.width + 6 * int(blur), sprite.height + 6 * int(blur)), (0, 0, 0, 0))
-        im.paste(sprite, (3 * int(blur), 3 * int(blur)))
-        sprite = im.filter(ImageFilter.GaussianBlur(blur))
+        p = math.ceil(3 * blur) + 2
+        im = Image.new('RGBA', (sprite.width + 2 * p, sprite.height + 2 * p), (0, 0, 0, 0))
+        im.paste(sprite, (p, p))
+        sprite = im.convert('RGBa').filter(ImageFilter.GaussianBlur(blur)).convert('RGBA')
     rgb = sprite.convert('RGB')
     if light < 1:
         rgb = rgb.point(lambda v: int(v * light))

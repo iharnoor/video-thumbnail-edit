@@ -71,6 +71,14 @@ class AlphaOnClearFrames(unittest.TestCase):
             self.assertEqual(frame.getpixel((150, 150))[3], 63)
             self.soft_edges_keep_colour(frame, (200, 40, 20))
 
+    def test_blurred_overlays_keep_colour(self):
+        for kit in (dr, nt):
+            lay = kit.layer()
+            ImageDraw.Draw(lay).rectangle((120, 120, 240, 240), fill=(200, 40, 20, 255))
+            self.soft_edges_keep_colour(kit.put(kit.layer(), lay, blur=8), (200, 40, 20))
+        sprite = Image.new('RGBA', (120, 120), (200, 40, 20, 255))
+        self.soft_edges_keep_colour(dr.stamp(dr.layer(), sprite, 300, 300, blur=8), (200, 40, 20))
+
     def test_objects_keep_colour(self):
         ball = Image.new('RGBA', (120, 120), (200, 40, 20, 100))
         person = Image.new('RGBA', (W, H), (200, 40, 20, 100))
@@ -137,17 +145,38 @@ class NightTerminal(unittest.TestCase):
         self.assertLess(difference(nt.portal(src, dest, .549), nt.portal(src, dest, .551)), 4)
         self.assertLess(difference(nt.portal(src, dest, 1), dest), 1)
 
+    def test_portal_scales_other_source_sizes(self):
+        focus = (700, 1200)
+        for scale in (2.0, 0.5):
+            sw, sh = round(W * scale), round(H * scale)
+            src = Image.new('RGB', (sw, sh), (20, 20, 20))
+            fx, fy, r = round(focus[0] * scale), round(focus[1] * scale), max(8, round(12 * scale))
+            ImageDraw.Draw(src).ellipse((fx - r, fy - r, fx + r, fy + r), fill=(240, 30, 30))
+            dest = Image.new('RGB', (sw, sh), (40, 40, 40))
+            mid = nt.portal(src, dest, 0.5, focus)
+            self.assertEqual(mid.size, (W, H))
+            px = mid.getpixel(focus)
+            self.assertGreater(px[0] - px[1], 150, f'scale={scale}: focus drifted ({px})')
+            fade = nt.portal(src, dest, 0.8, focus)
+            self.assertEqual(fade.size, (W, H))
+
     def test_captions_are_drawn_over_the_transition(self):
         moved = Image.new('RGB', (W, H), (60, 60, 60))
-        for i, (_, dur, how, d, name, _) in enumerate(nt_sample.CUT):
+        for i, (fn, dur, how, d, name, _) in enumerate(nt_sample.CUT):
             if how in (None, 'hard'):
                 continue
+            after = nt_sample.CUT[i + 1][0]
             with mock.patch.object(nt, 'whip', lambda *a, **k: moved.copy()), \
                     mock.patch.object(nt, 'portal', lambda *a, **k: moved.copy()), \
                     mock.patch.object(nt, 'dissolve', lambda *a, **k: moved.copy()):
-                for part in (.2, .8):
-                    frame = nt_sample.frame_at(i, dur - d + d * part)
-                    self.assertGreater(difference(frame, moved), 0, f'{name}: the caption moves with the {how}')
+                before_mid = nt_sample.frame_at(i, dur - d + d * .2)
+                after_mid = nt_sample.frame_at(i, dur - d + d * .8)
+                self.assertEqual(difference(before_mid, nt_sample.captioned(moved.copy(), fn)), 0,
+                                 f'{name}: outgoing caption wrong during {how}')
+                self.assertEqual(difference(after_mid, nt_sample.captioned(moved.copy(), after)), 0,
+                                 f'{name}: incoming caption wrong during {how}')
+                self.assertGreater(difference(before_mid, moved), 0, f'{name}: caption missing before midpoint')
+                self.assertGreater(difference(before_mid, after_mid), 0, f'{name}: caption did not swap at midpoint')
 
     def test_blocked_cross_sits_clear_of_the_word(self):
         coral = lambda p: p[0] > 150 and p[0] - p[2] > 60

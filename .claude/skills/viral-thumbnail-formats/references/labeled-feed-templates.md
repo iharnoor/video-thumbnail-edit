@@ -57,4 +57,4 @@ If Harnoor wants his approved white tutorial pair, use [Rising Curve](../../../.
 - **When to pick it.** A skill or habit that compounds, shown as a hockey-stick turn.
 - **Face.** Harnoor's cutout on the left third. Never the sample creator's face.
 - **Type.** Bold black lead-in, key word in a solid red highlight box.
-- **Curve.** Exponential curve, curved arrow to the inflection dot, two to four icons from his video on the baseline.
+- **Curve.** Red-to-green exponential curve crossing a gentle black line at a dot, curved arrow to the dot, two to four small icons from his video along the black line.
