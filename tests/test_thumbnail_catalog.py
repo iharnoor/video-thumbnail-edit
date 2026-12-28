@@ -15,6 +15,7 @@ NEW_SLUGS = (
     'floating-ui-cards-serif',
     'minimal-studio-statement',
     'highlight-pill-hockey-stick',
+    'podcast-trio-banner',
 )
 
 

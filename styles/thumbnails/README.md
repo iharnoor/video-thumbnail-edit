@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 19 thumbnail templates](contact-sheet.jpg)
+![All 20 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
 
@@ -27,6 +27,7 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="floating-ui-cards-serif/reference.jpg"><img src="floating-ui-cards-serif/reference.jpg" alt="Floating UI Cards + Top Serif" width="240"></a> | **[Floating UI Cards + Top Serif](floating-ui-cards-serif/README.md)**<br>`floating-ui-cards-serif` | A system the viewer can see as UI proof: a checklist and a tracker |
 | <a href="minimal-studio-statement/reference.jpg"><img src="minimal-studio-statement/reference.jpg" alt="Minimal Studio Statement" width="240"></a> | **[Minimal Studio Statement](minimal-studio-statement/README.md)**<br>`minimal-studio-statement` | One blunt two-line statement is the whole hook |
 | <a href="highlight-pill-hockey-stick/reference.jpg"><img src="highlight-pill-hockey-stick/reference.jpg" alt="Highlight Pill + Hockey-Stick Graph" width="240"></a> | **[Highlight Pill + Hockey-Stick Graph](highlight-pill-hockey-stick/README.md)**<br>`highlight-pill-hockey-stick` | A skill or habit that compounds after a flat start |
+| <a href="podcast-trio-banner/reference.jpg"><img src="podcast-trio-banner/reference.jpg" alt="Podcast Trio Banner" width="240"></a> | **[Podcast Trio Banner](podcast-trio-banner/README.md)**<br>`podcast-trio-banner` | A podcast or interview episode discussing a third person, company, or big departure |
 
 ## Viral formats
 

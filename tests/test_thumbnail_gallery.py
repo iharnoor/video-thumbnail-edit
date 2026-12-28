@@ -1,4 +1,5 @@
 import importlib.util
+import io
 import json
 import re
 import unittest
@@ -52,8 +53,10 @@ class ThumbnailGallery(unittest.TestCase):
 
     def test_contact_sheet_has_a_cell_for_every_template(self):
         builder = load_builder()
-        expected = builder.contact_sheet()
-        with Image.open(THUMBS / 'contact-sheet.jpg') as sheet:
+        buf = io.BytesIO()
+        builder.contact_sheet().save(buf, format='JPEG', quality=88)
+        buf.seek(0)
+        with Image.open(buf) as expected, Image.open(THUMBS / 'contact-sheet.jpg') as sheet:
             self.assertEqual(sheet.size, builder.sheet_size(len(self.templates)))
             diff = ImageChops.difference(sheet.convert('RGB'), expected.convert('RGB'))
             for i in range(len(self.templates)):
@@ -72,16 +75,19 @@ class ThumbnailGallery(unittest.TestCase):
         board = json.loads(BOARD.read_text())
         files = board.get('files', {})
         active = [e for e in board['elements'] if not e.get('isDeleted')]
+        indices = [e['index'] for e in active if e.get('index') is not None]
+        self.assertEqual(len(indices), len(set(indices)), 'duplicate element index on Excalidraw board')
         texts = [e for e in active if e.get('type') == 'text']
         images = [e for e in active if e.get('type') == 'image'
                   and e.get('fileId') in files and files[e['fileId']].get('dataURL')]
+        seen_groups = {}
         for t in self.templates:
             if t['status'] == 'approved':
                 continue
             names = {t['id'].lower(), t['label'].lower()}
             headings = [
                 e for e in texts
-                if re.sub(r'^\d+\s+', '', e.get('text', '').splitlines()[0]).strip().lower() in names
+                if re.sub(r'^\d+\s+', '', e.get('text', '').strip()).lower() in names
             ]
             self.assertTrue(headings, f"{t['id']}: missing active heading on Excalidraw board")
             paired = [
@@ -89,6 +95,9 @@ class ThumbnailGallery(unittest.TestCase):
                 if abs(im['x'] - h['x']) < 40 and 0 < im['y'] - h['y'] < 200
             ]
             self.assertTrue(paired, f"{t['id']}: missing active linked image under heading on Excalidraw board")
+            for gid in paired[0].get('groupIds', ()):
+                self.assertNotIn(gid, seen_groups, f"{t['id']} shares group {gid} with {seen_groups.get(gid)}")
+                seen_groups[gid] = t['id']
 
 
 if __name__ == '__main__':

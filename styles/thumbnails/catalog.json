@@ -360,6 +360,31 @@
         "devices": "red-to-green exponential curve crossing a gentle black line at a dot, curved arrow to the dot, small icons on the black line"
       },
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "podcast-trio-banner",
+      "label": "Podcast Trio Banner",
+      "status": "for-consideration",
+      "aliases": ["Podcast Trio Banner", "Podcast Trio"],
+      "readme": "styles/thumbnails/podcast-trio-banner/README.md",
+      "reference": "styles/thumbnails/podcast-trio-banner/reference.jpg",
+      "skill_section": "Podcast Trio Banner · for consideration",
+      "use_when": [
+        "A podcast or interview episode discussing a third person, company, or big departure"
+      ],
+      "triggers": [
+        "podcast-trio-banner",
+        "Podcast Trio Banner",
+        "podcast trio",
+        "yellow and navy podcast thumbnail"
+      ],
+      "layout": {
+        "background": "angled bright yellow flanks with a dark maroon top-centre wedge",
+        "face": "host left and guest right with broadcast mics, third subject framed lower-centre",
+        "headline": "two stacked alternating yellow and deep navy uppercase banner boxes across the top",
+        "devices": "two foreground microphones framing the lower-centre subject"
+      },
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }
