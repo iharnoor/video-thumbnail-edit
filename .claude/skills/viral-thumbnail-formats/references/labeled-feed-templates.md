@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Layouts saved for consideration. Add new templates here, not in SKILL.md. The rules in [SKILL.md](../SKILL.md) apply to all of them.
+Layouts saved for consideration. Add new templates here, not in SKILL.md. The rules in [SKILL.md](../SKILL.md) apply to all of them. When a layout's own Typography and colour table names an accent or a field, that table replaces the shared Accent and Field rows.
 
 ## Whiteboard Doodle Split · for consideration
 
@@ -182,3 +182,110 @@ This is not Minimal Studio Statement. That layout puts a two-line statement in l
 - **Face.** Harnoor's own, close-up on the left half, smiling or smirking, pointing at the boxes. Never the sample creator's face.
 - **Type.** Bold black uppercase sans in a solid white box, stacked above bold white uppercase sans in a solid bright-red box.
 - **Gesture.** One pointing hand aimed at the stacked boxes. Don't mirror the photo to fix the gaze.
+
+## Ripped Newspaper + Highlighted Top Banner · for consideration
+
+Slug `ripped-newspaper-banner`. Spec: [styles/thumbnails/ripped-newspaper-banner/](../../../../styles/thumbnails/ripped-newspaper-banner/).
+
+The reference is Sandeep Swadia's "IGNORE IT ALL" / "NEW AI" / "MODEL" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 16:28 badge and a thin right-edge scrollbar; both were painted out of the saved reference.
+
+- **When to pick it.** Ignore the noise around a new model or AI news, shown as a newspaper ripped in two.
+- **Face.** Harnoor's own, centred, calm or deadpan, holding one torn half in each hand. Never the sample creator's face.
+- **Type.** Full-width uppercase white sans across the top, behind the head. A solid vivid-purple block sits behind the first word only. The rest of the line stays plain white with a drop shadow.
+- **Prop.** A physical newspaper ripped cleanly in two, bold condensed black labels on each half.
+
+## Dual-Portrait Center Statement + Brand Credibility · for consideration
+
+Slug `dual-portrait-center-statement`. Spec: [styles/thumbnails/dual-portrait-center-statement/](../../../../styles/thumbnails/dual-portrait-center-statement/).
+
+The reference is Vaibhav Sisinty's "Prompting is dead" thumbnail. Layout only. Never paste those faces, never reuse that line, and never reuse the SpaceX mark or the guest credit unless the video is actually about them. The feed still had a 27:14 badge; it was painted out of the saved reference.
+
+- **When to pick it.** An interview or two-person episode whose hook is one blunt two-line claim, with a brand mark and the guest credit.
+- **Face.** Harnoor's own, on the left, as the reacting host. The real guest on the right. Never the sample creator's face.
+- **Type.** Stacked bold white sans. The second line sits in a solid red highlight box. A white company wordmark under the box, then the guest name and title.
+- **Check.** Both faces and the statement read at 160 px wide. Words never cross either face.
+
+## Whiteboard Wall + Pointing Creator + Yellow Punch Word · for consideration
+
+Slug `whiteboard-wall-yellow-punch`. Spec: [styles/thumbnails/whiteboard-wall-yellow-punch/](../../../../styles/thumbnails/whiteboard-wall-yellow-punch/).
+
+The reference is Eric Partaker's "Stop Working Harder" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 24:45 badge; it was painted out of the saved reference.
+
+This is not Whiteboard Framework + Brand Header. That layout uses a prestige serif brand header, three coloured-marker columns, and a gold italic overlay. This one is a full-wall numbered framework grid, a pointing creator, and a yellow-box punch word.
+
+- **When to pick it.** A framework, business system, productivity method, or "X rules" explainer that can sit as a numbered wall behind him.
+- **Face.** Harnoor's own, centred, waist-up, pointing toward the camera. Never the sample creator's face.
+- **Type.** Huge bold white sans across the bottom third. One punch word in black on a solid yellow highlight box.
+- **Board.** Numbered marker sections from his video, separated by dashed dividers.
+
+## Austin Marchese set
+
+These six share one system: Claude / AI-tool branding, a short punch headline (often a censored swear), a hand-drawn arrow on several layouts, and an orange or red accent box, underline, border, or glow. Each template README's Typography and colour table replaces the shared Accent and Field rows, so those oranges stay.
+
+## Start Using This + Logo Chain + Rising Chart · for consideration
+
+Slug `start-using-this-logo-chain`. Spec: [styles/thumbnails/start-using-this-logo-chain/](../../../../styles/thumbnails/start-using-this-logo-chain/).
+
+The reference is Austin Marchese's "Start Using This" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 10:59 badge, rounded corners, and a neighbouring sliver; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A start-using-this tool hook, shown as a logo chain that ends on a rising chart.
+- **Face.** Harnoor's own, bottom-left, smiling. Never the sample creator's face.
+- **Type.** Bold black two-line sans in the upper centre-right.
+- **Chain.** A dotted warm line through the real tool tiles, a hand-drawn arrow to the last tile, and a rising green chart on the right edge.
+
+## Corkboard Pinned Sign + COPY HIM · for consideration
+
+Slug `corkboard-pinned-sign`. Spec: [styles/thumbnails/corkboard-pinned-sign/](../../../../styles/thumbnails/corkboard-pinned-sign/).
+
+The reference is Austin Marchese's corkboard "COPY HIM" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had an 18:26 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A copy-this-person hook on a corkboard.
+- **Face.** Harnoor's own, in the left subject slot, including this COPY HIM guest slot unless he says to feature the guest.
+- **Type.** Huge black two-line caps on a taped white paper sign with an orange border.
+- **Pins.** Three or four real tool tiles around the sign, each with a red push pin.
+
+## Glow Node Graph + Bottom Caption · for consideration
+
+Slug `glow-node-graph-caption`. Spec: [styles/thumbnails/glow-node-graph-caption/](../../../../styles/thumbnails/glow-node-graph-caption/).
+
+The reference is Austin Marchese's "This Sh*t Works" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 13:10 badge, a scrollbar, and a chapters row; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A graph or agent-network method that works.
+- **Face.** Harnoor's own, centred and smiling. Never the sample creator's face.
+- **Type.** Bold white bottom caption.
+- **Graph.** White-line nodes fanning out on both sides, plus one logo tile, over a red-orange radial glow.
+
+## Desk Laptop + Arrow + Highlight Banner · for consideration
+
+Slug `desk-laptop-arrow-banner`. Spec: [styles/thumbnails/desk-laptop-arrow-banner/](../../../../styles/thumbnails/desk-laptop-arrow-banner/).
+
+The reference is Austin Marchese's "GET SH*T DONE" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 22:37 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A desk demo with the creator at a laptop.
+- **Face.** Harnoor's own, seated, looking at the laptop. Never the sample creator's face.
+- **Type.** Bold white caps across the top, last word in a red-orange box.
+- **Arrow.** One curved white arrow pointing down at the laptop.
+
+## Copy Him Guest + Orange Box · for consideration
+
+Slug `copy-him-guest-box`. Spec: [styles/thumbnails/copy-him-guest-box/](../../../../styles/thumbnails/copy-him-guest-box/).
+
+The reference is Austin Marchese's dark "COPY HIM" thumbnail. Layout only. Never paste that guest face, and never reuse that line. The feed still had a 12:17 badge, a scrollbar, and a chapters row; the saved reference is the public 1280×720 YouTube thumbnail.
+
+This is not `corkboard-pinned-sign`. That one is a taped paper sign on cork. This one is a dark code field with HIM in a solid orange box.
+
+- **When to pick it.** A copy-this-builder hook.
+- **Face.** Harnoor's own, in the left guest slot, unless he says to feature the guest.
+- **Type.** Huge white COPY over HIM in a solid orange box.
+- **Field.** Dark blurred code.
+
+## Confession Underline + Laptop Arrow · for consideration
+
+Slug `confession-underline-laptop`. Spec: [styles/thumbnails/confession-underline-laptop/](../../../../styles/thumbnails/confession-underline-laptop/).
+
+The reference is Austin Marchese's "f*ck it, I'll tell you everything" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 15:12 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A confession or paste-this prompt, with a laptop beat.
+- **Face.** Harnoor's own, on the right, looking down at the laptop. Never the sample creator's face.
+- **Type.** White lowercase three-line line on the left, orange underline under the last line.
+- **Arrow.** One curved white arrow pointing at the laptop.
