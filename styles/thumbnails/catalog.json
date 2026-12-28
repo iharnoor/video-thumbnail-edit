@@ -466,6 +466,46 @@
       },
       "notes": "The feed still had a 10:27 duration badge and a thin right-edge scrollbar; both were painted out of the reference. The reference has no face. Generated thumbnails for Harnoor still use his face unless he asks for a faceless variant.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "pointing-stacked-boxes",
+      "label": "Pointing Subject + Stacked White/Red Text Boxes",
+      "status": "for-consideration",
+      "aliases": [
+        "Pointing Subject + Stacked White/Red Text Boxes",
+        "Pointing Stacked Boxes"
+      ],
+      "readme": "styles/thumbnails/pointing-stacked-boxes/README.md",
+      "reference": "styles/thumbnails/pointing-stacked-boxes/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Pointing Subject + Stacked White/Red Text Boxes · for consideration",
+      "related": [
+        "minimal-studio-statement"
+      ],
+      "source": {
+        "creator": "Sajjaad Khader",
+        "title": "TOP 12 Highest Paying Jobs for the next 5 years (and jobs that have NO future)",
+        "url": "https://www.youtube.com/watch?v=Pvctslm6e_A",
+        "on_image": "JOBS OF THE FUTURE / $542,000/YEAR"
+      },
+      "use_when": [
+        "A future-facing list or ranking, with a close-up creator pointing at a stacked headline and a hard number",
+        "A dark studio portrait on the left and two solid text boxes on the right"
+      ],
+      "triggers": [
+        "pointing-stacked-boxes",
+        "Pointing Subject + Stacked White/Red Text Boxes",
+        "pointing stacked boxes",
+        "JOBS OF THE FUTURE"
+      ],
+      "layout": {
+        "background": "dark warm blurred studio",
+        "face": "close-up creator on the left half, smiling or smirking, pointing at the stacked boxes",
+        "headline": "solid white box with bold black uppercase headline stacked above a solid bright-red box with a bold white stat or hook",
+        "devices": "two-tier stacked rectangular text boxes on the right half"
+      },
+      "notes": "The feed still had a 19:34 duration badge; it was painted out of the reference.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }

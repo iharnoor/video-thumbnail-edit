@@ -18,6 +18,7 @@ NEW_SLUGS = (
     'podcast-trio-banner',
     'overwhelmed-floating-icons',
     'dark-icon-pile-stamp',
+    'pointing-stacked-boxes',
 )
 
 
