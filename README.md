@@ -80,6 +80,8 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 
 | Storyboard | Style | Say |
 | --- | --- | --- |
+| <a href="styles/storyboards/screen-edit.jpg"><img src="styles/storyboards/screen-edit.jpg" alt="Screen Edit storyboard" width="150"></a> | **[Screen Edit](.claude/skills/screen-edit/SKILL.md)**<br>Real sources, synced captions and animated explanations in any look. | Screen Edit |
+| <a href="styles/storyboards/windows-xp.jpg"><img src="styles/storyboards/windows-xp.jpg" alt="Windows XP storyboard" width="150"></a> | **[Windows XP](.claude/skills/windows-xp-style/SKILL.md)**<br>Live windows, an XP taskbar and desk-to-diagram match cuts. | Windows XP |
 | <a href="styles/storyboards/night-desk.jpg"><img src="styles/storyboards/night-desk.jpg" alt="Night Desk-Typecraft storyboard" width="150"></a> | **[Night Desk-Typecraft](.claude/skills/night-desk-style/SKILL.md)**<br>Dark screen, yellow-ringed corner cam, punch-ins, neon diagram boards. | Night Desk, Typecraft |
 | <a href="styles/storyboards/riley.jpg"><img src="styles/storyboards/riley.jpg" alt="Riley (Desk Notes) storyboard" width="150"></a> | **[Riley (Desk Notes)](.claude/skills/riley-style/SKILL.md)**<br>20 s desk hook, then demo pages on a dot grid with a face card and tomato bar. | Riley, "the Riley Brown style" |
 | <a href="styles/storyboards/witteveen.jpg"><img src="styles/storyboards/witteveen.jpg" alt="Midnight Board storyboard" width="150"></a> | **[Midnight Board](.claude/skills/witteveen-style/SKILL.md)**<br>Faceless board with a blue glow, real captures as cards, yellow handwritten notes. | Sam Witteveen, Midnight Board |
@@ -136,7 +138,15 @@ Every named style, with a frame from its reference build. Click a name for its s
 
 ### Long-form styles (16:9)
 
-Every long-form look I've used, with a frame from its build. All long form follows the same rules: **no captions**, loose cuts close to the raw take (keep my lines and add a small context note instead of cutting a claim), and screen recording + corner cam where there's a screen. Click a name for its spec.
+Every long-form look I've used, with a frame from its build. Screen Edit keeps synced captions. Other long form generally omits them. Keep loose cuts close to the raw take (keep my lines and add a small context note instead of cutting a claim), and screen recording + corner cam where there's a screen. Click a name for its spec.
+
+| [Screen Edit](#screen-edit) |
+| --- |
+| <img src="styles/screenshots/long-screen-edit.jpg" alt="Screen Edit" width="440"> |
+
+| [Windows XP](#windows-xp) |
+| --- |
+| <img src="styles/screenshots/long-windows-xp.jpg" alt="Windows XP" width="440"> |
 
 | [Studio](docs/studio-walkthrough.md) · My favorite long-form style |
 | --- |
@@ -589,6 +599,18 @@ Warm & witty's cream paper boards, made 16:9. Drawn explainers (timelines, maps,
 - **Recipe:** warm & witty boards and `illus.py` drawings with labels of ≤3 words, a source line under each board and real page captures as cards. No captions; the grade goes on the lane-1 adjustment layer.
 - **Sound:** voice at −14 LUFS with a range of 5 LU or less. A warm, curious 90–105 BPM Epidemic bed (plucks, soft keys) in the hook and outro at 22 LU under my voice, and under b-roll stretches where I'm not talking at 16–18 LU under where the voice would be. Out under long board explanations. Three SFX (pencil tick as a drawing step lands, paper slide for a new board, soft whoosh into b-roll), **3 a minute at most**, peaking at −16 dBFS. Real ride audio stays in under b-roll. Final mix −14 LUFS / −1.5 dBTP.
 - **Premium polish:** one drawing step per spoken step, each landing in 8–10 frames; a finished board holds 1.5 s; board title 56–64 px, labels 36–40 px, source line 24 px; two accents per board at most and one for the video; real captures before drawings wherever a real page exists. End on the finished ladder, map or timeline as the recap. See [What makes it premium](#what-makes-it-premium).
+
+## Screen Edit
+
+<img src="styles/screenshots/long-screen-edit.jpg" alt="A highlighted source row beside the presenter" width="480">
+
+Use [Screen Edit](.claude/skills/screen-edit/SKILL.md) with any look. Follow the spoken example from real input to visible result. Keep synced captions, animate the relevant detail and return to the presenter for judgments.
+
+## Windows XP
+
+<img src="styles/screenshots/long-windows-xp.jpg" alt="Camera and live source in XP windows" width="480">
+
+Use [Windows XP](.claude/skills/windows-xp-style/SKILL.md) for the desktop, moving windows and taskbar. Pair it with Screen Edit for the Predictions 2027 look, including Excalidraw sketches and Blender match cuts.
 
 ## Long form: Night Desk-Typecraft
 

@@ -87,6 +87,8 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 | Night Terminal, "faceless tech documentary" (9:16) | `night-terminal-style` |
 | Telepathy, Telepath UI, a gesture-driven explainer | `telepathy-style` |
 | Studio, "my favorite long-form style", or a walkthrough with no style named | [docs/studio-walkthrough.md](docs/studio-walkthrough.md) |
+| Screen Edit, screen-led demos and walkthroughs | `screen-edit` |
+| Windows XP, XP desktop, Predictions 2027 A+B | `windows-xp-style` + `screen-edit` |
 | Night Desk, Typecraft, herdr, "the dark dev review look", a darker, punchier long form | `night-desk-style` |
 | Riley, Riley Brown, "like Riley's videos", Desk Notes, a bright, friendly AI-tool video | `riley-style` |
 | Sam Witteveen, Midnight Board, "the dark board", a faceless narrated 16:9 explainer | `witteveen-style` |
@@ -105,7 +107,7 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 
 Use [Explainer](.claude/skills/explainer-style/SKILL.md) by default for most presenter-led videos, especially shorts. Keep Harnoor in a steady full-width shot with graphics over the chest below his face. This is a single camera composition. The split-screen rules only apply when a split is chosen.
 
-Follow a named style or an existing approved project first. For formats that need a different layout, including long walkthroughs, screen-only demos and faceless pieces, choose by fit. Record the choice in project.md. Use the alternatives below when appropriate.
+Follow a named style or approved project first. Use Screen Edit for screen-led long form with the chosen look. Record the choice in project.md.
 - **Screen recordings or real pages carry the proof** (tools, demos, data): Sky Blue Split, RPN, Split Stage or Dark Stage.
 - **A news or explainer reel with few screens of his own:** Mist Board, Graph Paper or Proof Stack.
 - **Sponsored, travel or consumer stories that UI cards can act out:** warm & witty.
