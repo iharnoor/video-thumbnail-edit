@@ -91,6 +91,7 @@
       "skill_section": "6 — Overwhelm",
       "use_when": ["A complaint about clutter or tools"],
       "triggers": ["overwhelm", "too many windows"],
+      "related": ["overwhelmed-floating-icons", "dark-icon-pile-stamp"],
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
@@ -384,6 +385,86 @@
         "headline": "two stacked alternating yellow and deep navy uppercase banner boxes across the top",
         "devices": "two foreground microphones framing the lower-centre subject"
       },
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "overwhelmed-floating-icons",
+      "label": "Overwhelmed Creator + Floating Icons",
+      "status": "for-consideration",
+      "aliases": [
+        "Overwhelmed Creator + Floating Icons",
+        "Overwhelmed Floating Icons"
+      ],
+      "readme": "styles/thumbnails/overwhelmed-floating-icons/README.md",
+      "reference": "styles/thumbnails/overwhelmed-floating-icons/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Overwhelmed Creator + Floating Icons · for consideration",
+      "related": [
+        "overwhelm"
+      ],
+      "source": {
+        "creator": "Tina Huang",
+        "title": "Here's the AI Roadmap You Actually Need",
+        "url": "https://www.youtube.com/watch?v=mn0agTT8lG8",
+        "on_image": "Stop Learning AI Randomly"
+      },
+      "use_when": [
+        "Tool fatigue or random learning, shown as an exhausted creator with floating app icons",
+        "A light field, a full-width dark headline, and a red underline on the punch phrase"
+      ],
+      "triggers": [
+        "overwhelmed-floating-icons",
+        "Overwhelmed Creator + Floating Icons",
+        "floating icons thumbnail",
+        "Stop Learning AI Randomly"
+      ],
+      "layout": {
+        "background": "clean bright white / light-gray field",
+        "face": "reclining creator, head resting on a tactile prop in the foreground",
+        "headline": "full-width bold dark sans across the top, red underline under the punch phrase",
+        "devices": "arc of 5 tilted glossy 3D floating app/tool icons behind the head"
+      },
+      "notes": "The feed still had an Earns commission pill and a 25:32 duration badge; both were painted out of the reference.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "dark-icon-pile-stamp",
+      "label": "Dark Icon Pile + Tilted Stamp",
+      "status": "for-consideration",
+      "aliases": [
+        "Dark Icon Pile + Tilted Stamp",
+        "Dark Icon Pile"
+      ],
+      "readme": "styles/thumbnails/dark-icon-pile-stamp/README.md",
+      "reference": "styles/thumbnails/dark-icon-pile-stamp/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Dark Icon Pile + Tilted Stamp · for consideration",
+      "related": [
+        "overwhelm"
+      ],
+      "source": {
+        "creator": "Lama Dev",
+        "title": "nobody wants your AI app...",
+        "url": "https://www.youtube.com/watch?v=nPSvUczm8M0",
+        "on_image": "app junkyard / slop"
+      },
+      "use_when": [
+        "App-store clutter or AI slop, shown as a dark mound of glossy app icons",
+        "A lowercase white headline plus one tilted muted-gold stamp word"
+      ],
+      "triggers": [
+        "dark-icon-pile-stamp",
+        "Dark Icon Pile + Tilted Stamp",
+        "app junkyard",
+        "icon pile stamp"
+      ],
+      "layout": {
+        "background": "deep dark purple-black field",
+        "face": "reference is object-only; for Harnoor, composite his face beside or peeking over the pile unless he asks for a faceless variant",
+        "headline": "big bold lowercase white sans across the upper third",
+        "devices": "dense mound of colorful tilted glossy 3D app icons topped by one hero icon, plus a large tilted muted-gold stamp word behind the right side of the pile"
+      },
+      "notes": "The feed still had a 10:27 duration badge and a thin right-edge scrollbar; both were painted out of the reference. The reference has no face. Generated thumbnails for Harnoor still use his face unless he asks for a faceless variant.",
       "face": "styles/thumbnails/harnoor-faces/"
     }
   ]

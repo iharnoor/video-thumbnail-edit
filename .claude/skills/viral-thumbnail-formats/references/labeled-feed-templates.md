@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Five layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
+Seven layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
 
 ## Whiteboard Doodle Split · for consideration
 
@@ -58,3 +58,29 @@ If Harnoor wants his approved white tutorial pair, use [Rising Curve](../../../.
 - **Face.** Harnoor's cutout on the left third. Never the sample creator's face.
 - **Type.** Bold black lead-in, key word in a solid red highlight box.
 - **Curve.** Red-to-green exponential curve crossing a gentle black line at a dot, curved arrow to the dot, two to four small icons from his video along the black line.
+
+## Overwhelmed Creator + Floating Icons · for consideration
+
+Slug `overwhelmed-floating-icons`. Spec: [styles/thumbnails/overwhelmed-floating-icons/](../../../../styles/thumbnails/overwhelmed-floating-icons/).
+
+The reference is Tina Huang's "Stop Learning AI Randomly" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had an Earns commission pill and a 25:32 badge; both were painted out of the saved reference.
+
+This is not viral format Overwhelm. Overwhelm piles windows around a centred face. This one uses a reclining creator, one tactile prop, and five floating icons.
+
+- **When to pick it.** Tool fatigue or random learning, with an exhausted creator and a short roadmap.
+- **Face.** Harnoor's own, tired, head toward one prop. Never the sample creator's face.
+- **Type.** Full-width bold dark sans across the top, one red underline under the punch phrase.
+- **Icons.** Five tilted glossy 3D app icons from his video, in an arc behind the head.
+
+## Dark Icon Pile + Tilted Stamp · for consideration
+
+Slug `dark-icon-pile-stamp`. Spec: [styles/thumbnails/dark-icon-pile-stamp/](../../../../styles/thumbnails/dark-icon-pile-stamp/).
+
+The reference is Lama Dev's "app junkyard" / "slop" thumbnail. Layout only. Never reuse that line or that icon pile. The feed still had a 10:27 badge and a thin right-edge scrollbar; both were painted out of the saved reference.
+
+The reference is an object-only icon pile. When generating a thumbnail for Harnoor's channel, composite Harnoor's face or bust beside or peeking over the pile unless he explicitly asks for a faceless variant.
+
+- **When to pick it.** App-store clutter, AI slop, or a pile of lookalike products.
+- **Face.** Harnoor's own, beside or peeking over the pile, unless he asks for a faceless variant.
+- **Type.** Big bold lowercase white sans across the upper third, plus one tilted muted-gold stamp word behind the pile.
+- **Pile.** A dense mound of colourful tilted glossy 3D app icons, topped by one hero icon.
