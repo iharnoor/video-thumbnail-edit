@@ -16,6 +16,8 @@ NEW_SLUGS = (
     'minimal-studio-statement',
     'highlight-pill-hockey-stick',
     'podcast-trio-banner',
+    'overwhelmed-floating-icons',
+    'dark-icon-pile-stamp',
 )
 
 
@@ -90,7 +92,14 @@ class ThumbnailCatalog(unittest.TestCase):
     def test_raw_feed_screenshot_is_not_in_the_repo(self):
         hits = list((ROOT / 'styles/thumbnails').rglob('*9969*'))
         hits += list((ROOT / 'styles/thumbnails').rglob('*feed*'))
+        hits += list((ROOT / 'styles/thumbnails').rglob('*two-thumbnails*'))
+        hits += list((ROOT / 'styles/thumbnails').rglob('*2026-12-27*'))
         self.assertEqual(hits, [])
+
+    def test_dark_icon_pile_keeps_harnoor_face_unless_faceless(self):
+        text = (ROOT / 'styles/thumbnails/dark-icon-pile-stamp/README.md').read_text()
+        self.assertIn('faceless variant', text)
+        self.assertIn('peeking over the pile', text)
 
 
 if __name__ == '__main__':
