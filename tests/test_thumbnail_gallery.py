@@ -75,9 +75,12 @@ class ThumbnailGallery(unittest.TestCase):
         board = json.loads(BOARD.read_text())
         files = board.get('files', {})
         active = [e for e in board['elements'] if not e.get('isDeleted')]
+        indices = [e['index'] for e in active if e.get('index') is not None]
+        self.assertEqual(len(indices), len(set(indices)), 'duplicate element index on Excalidraw board')
         texts = [e for e in active if e.get('type') == 'text']
         images = [e for e in active if e.get('type') == 'image'
                   and e.get('fileId') in files and files[e['fileId']].get('dataURL')]
+        seen_groups = {}
         for t in self.templates:
             if t['status'] == 'approved':
                 continue
@@ -92,6 +95,9 @@ class ThumbnailGallery(unittest.TestCase):
                 if abs(im['x'] - h['x']) < 40 and 0 < im['y'] - h['y'] < 200
             ]
             self.assertTrue(paired, f"{t['id']}: missing active linked image under heading on Excalidraw board")
+            for gid in paired[0].get('groupIds', ()):
+                self.assertNotIn(gid, seen_groups, f"{t['id']} shares group {gid} with {seen_groups.get(gid)}")
+                seen_groups[gid] = t['id']
 
 
 if __name__ == '__main__':

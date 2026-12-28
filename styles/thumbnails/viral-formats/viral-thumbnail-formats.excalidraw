@@ -4322,7 +4322,7 @@
       "roughness": 0,
       "opacity": 100,
       "groupIds": [
-        "g-dark-statement"
+        "g-podcast-trio-banner"
       ],
       "frameId": null,
       "roundness": {
@@ -4342,7 +4342,7 @@
       "y": 2720,
       "width": 700,
       "height": 560,
-      "index": "c05e"
+      "index": "c05i"
     },
     {
       "angle": 0,
@@ -4354,7 +4354,7 @@
       "roughness": 0,
       "opacity": 100,
       "groupIds": [
-        "g-dark-statement"
+        "g-podcast-trio-banner"
       ],
       "frameId": null,
       "roundness": null,
@@ -4372,7 +4372,7 @@
       "y": 2736,
       "width": 652,
       "height": 35,
-      "index": "c05f",
+      "index": "c05j",
       "text": "podcast-trio-banner",
       "originalText": "podcast-trio-banner",
       "fontSize": 22,
@@ -4393,7 +4393,7 @@
       "roughness": 0,
       "opacity": 100,
       "groupIds": [
-        "g-dark-statement"
+        "g-podcast-trio-banner"
       ],
       "frameId": null,
       "roundness": null,
@@ -4411,7 +4411,7 @@
       "y": 2772,
       "width": 652,
       "height": 70,
-      "index": "c05g",
+      "index": "c05k",
       "text": "Podcast Trio Banner\nHost + guest with mics flanking a third subject, yellow/navy stacked banner.\nPodcast episode on a third person or company. His face and a new line.",
       "originalText": "Podcast Trio Banner\nHost + guest with mics flanking a third subject, yellow/navy stacked banner.\nPodcast episode on a third person or company. His face and a new line.",
       "fontSize": 16,
@@ -4432,7 +4432,7 @@
       "roughness": 0,
       "opacity": 100,
       "groupIds": [
-        "g-dark-statement"
+        "g-podcast-trio-banner"
       ],
       "frameId": null,
       "roundness": null,
@@ -4450,7 +4450,7 @@
       "y": 2860,
       "width": 640,
       "height": 360,
-      "index": "c05h",
+      "index": "c05l",
       "status": "saved",
       "fileId": "filepodcasttriobanner",
       "scale": [

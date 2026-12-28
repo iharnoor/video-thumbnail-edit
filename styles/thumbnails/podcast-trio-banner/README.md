@@ -25,10 +25,10 @@ Measured from the reference at 1280×720.
 
 | Part | Spec |
 | --- | --- |
-| Background | Bright textured yellow flanks (`#FEC504`–`#FFC801`) cut inward at slight angles around a deep maroon top-centre wedge (`#4A0108`–`#79000F`). |
+| Background | Bright textured yellow flanks (`#FEC504`–`#FFC801`) cut inward at slight angles around a deep maroon top-centre wedge (`#4A0108`–`#79000F`) above a soft grey photo backdrop behind the centre subject. |
 | Foreground faces | Host on the left third and guest on the right third, chest-up, slightly angled toward each other, each with a dark broadcast microphone rising from the bottom foreground. |
 | Centre subject | Third person (the subject being discussed) framed lower-centre between the two hosts, beneath the headline banner. |
-| Headline | Two stacked bold uppercase sans banners centred across the top. Line 1 sits in a bright yellow box (`#FED501`, about x 385–862, y 29–130) with deep navy type (`#2A385D`). Line 2 sits wider below it in a deep navy box (`#29357D`, about x 285–945, y 131–234) with bright yellow type (`#FED501`) and a subtle dark drop shadow. 3 to 5 words total. |
+| Headline | Two stacked bold uppercase sans banners centred across the top. Line 1 sits in a bright yellow box (`#FED501`, about x 385–862, y 29–130) with deep navy type (about `#23377B`). Line 2 sits wider below it in a deep navy box (about `#23377B`, about x 285–945, y 131–234) with bright yellow type (`#FED501`) and a subtle dark drop shadow. 3 to 5 words total. |
 | Colour | High-contrast yellow and deep navy banners on a yellow/maroon split backdrop. No extra badges, arrows, or pills. |
 | Empty space | Keep the headline clear of the hosts' eyes and keep the bottom-right 200×80 clear of crucial detail for the duration badge. |
 
@@ -36,7 +36,7 @@ Measured from the reference at 1280×720.
 
 **Face rule.** Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`, never the sample creator's face from the reference still.
 
-- **Faces:** Harnoor as the host (from [harnoor-faces](../harnoor-faces/) or an actual frame from the podcast), paired with the real guest on the opposite side and the real subject of the conversation in the centre. Never paste faces from `reference.jpg`.
+- **Faces:** Harnoor as the host from [harnoor-faces](../harnoor-faces/) (if using a frame from the podcast, save the approved frame into `styles/thumbnails/harnoor-faces/` first), paired with the real guest on the opposite side and the real subject of the conversation in the centre. Never paste faces from `reference.jpg`.
 - **Type:** Poppins ExtraBold or Black in all caps, alternating yellow-on-navy and navy-on-yellow banner boxes.
 - **Line:** a short 3–5 word question from the actual episode. Don't reuse "WHY I LEFT LALLANTOP?".
 - **Check:** all three faces and both banner lines read cleanly at 160 px wide.

@@ -95,6 +95,7 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | A summary that needs more than one device | Combine Them |
 | A calm why or explainer, studio portrait | Split Serif |
 | News or opinion, one serious sentence | Dark Statement |
+| Podcast or interview discussing a third person or company | Podcast Trio Banner |
 | Categories drawn as doodles, split uppercase headline | Whiteboard Doodle Split |
 | Numbered whiteboard method, prestige header | Whiteboard Framework + Brand Header |
 | Checklist and tracker cards, serif headline | Floating UI Cards + Top Serif |
@@ -222,7 +223,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 - **Readable small.** It has to land at 160 px wide. If it doesn't, remove a word or a device before shrinking the type out of its band.
 - **Type clears the face.** Words sit beside the face or in a band that clears the eyes and mouth.
 - **The real thing when he names it.** A chart or a window is the real page or a drawn chart in this layout, not a screenshot of someone else's thumbnail.
-- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The five labeled feed faces and lines stay in their own folders.
+- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The Podcast Trio Banner faces and line stay in `styles/thumbnails/podcast-trio-banner/`. The five labeled feed faces and lines stay in their own folders.
 - **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. The badge on the reference stills stays, because cropping it off would break 16:9.
 
 ## References
@@ -239,7 +240,8 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 | [styles/thumbnails/floating-ui-cards-serif/](../../../styles/thumbnails/floating-ui-cards-serif/) | Floating UI Cards + Top Serif, 1280×720. Ali Abdaal layout only. |
 | [styles/thumbnails/minimal-studio-statement/](../../../styles/thumbnails/minimal-studio-statement/) | Minimal Studio Statement, 1280×720. Big Think / Arthur Brooks layout only. |
 | [styles/thumbnails/highlight-pill-hockey-stick/](../../../styles/thumbnails/highlight-pill-hockey-stick/) | Highlight Pill + Hockey-Stick Graph, 1280×720. Maddy Zhang layout only. |
-| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Dark Statement, Split Serif and the five labeled feed templates sit on the same board, also at 640×360. |
+| [styles/thumbnails/podcast-trio-banner/](../../../styles/thumbnails/podcast-trio-banner/) | Podcast Trio Banner, 1280×720. Third-party podcast layout only. |
+| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Dark Statement, Split Serif, Podcast Trio Banner, and the five labeled feed templates sit on the same board, also at 640×360. |
 
 Every reference JPEG is exactly **1280×720**. The crop is the thumbnail artwork: no presenter, no reel format label, no YouTube title, avatar, or view count, and no red progress bar. A small duration badge in the corner is leftover player chrome. Leave it. Cropping it off would break 16:9 or clip the art. Do not stretch, pad, letterbox, or re-aspect these files. On the Excalidraw board each still sits in a 640×360 box, the same ratio, so the picture is not stretched.
 
