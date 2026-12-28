@@ -25,6 +25,8 @@ Measured from the reference at 1280×720.
 
 ## Making it Harnoor's
 
+**Face rule.** Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`, never the sample creator's face from the reference still.
+
 - **Face:** his own, from [harnoor-faces](../harnoor-faces/). Start with `Talking - Blazer - Both Hands Raised.png` or `Talking - Indoors - Hand Gesture and Glasses.png`. Studio stills such as `Raised Brow - Beige Shirt - Studio.png` work when the gesture is already in the photo. Don't mirror the photo.
 - **Backdrop:** build the split studio behind him, or grade a real room toward teal on one side and warm ochre on the other. Keep the light warm on the face.
 - **Type:** Playfair Display (`fonts/playfairdisplay/PlayfairDisplay[wght].ttf`) at a high weight, white, sentence case. Instrument Serif is the fallback. No Poppins, no outline, no drop-shadow shout.

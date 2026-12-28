@@ -25,6 +25,8 @@ Measured from the reference at 1280×720.
 
 ## Making it Harnoor's
 
+**Face rule.** Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`, never the sample creator's face from the reference still.
+
 - **Face:** his own, from [harnoor-faces](../harnoor-faces/). Start with `Skeptical - Leather Jacket 02 - Cutout.png`, or `Neutral - Leather Jacket 04.png` for a calmer look. Darken the room and add the warm light behind him. Don't mirror the photo.
 - **Type:** Poppins ExtraBold, white, tight line spacing.
 - **Line:** a new sentence from his own video that the video backs up. Don't reuse "They crossed the line."
