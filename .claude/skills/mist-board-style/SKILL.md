@@ -1,13 +1,13 @@
 ---
 name: mist-board-style
-description: Harnoor's "Mist Board" short-form style, learned from a reference reel (Dec 7, 2026). A visual-first news explainer. The face opens with a 4–5 word serif hook card above the head. Then about 70% of the reel is full-screen motion boards: a warm frosted "mist" board, a dark ink board or a dimmed real photo, where a 2–4 word lowercase label with one sky-blue word sits over glassy photo tiles, logo grids, a hub diagram, a map with pins, rank bars, a checklist card or verdict bars that build on the words. The face comes back full frame for opinions and as a 50/50 split (visual on top) for questions and the close. Running captions sit under the boards and above the head, and the labels inside the boards carry the key words. Use when Harnoor asks for Mist Board, "the mist board style", Visual Using (its first name) or "the visual-first explainer" (no default style: also pick it when it fits the video best).
+description: 'Use when Harnoor says Mist Board, Visual Using or "the visual-first explainer", or for a news explainer short that is mostly full-screen motion boards.'
 ---
 
 # Mist Board (from a reference reel)
 
 Learned from one Instagram reel Harnoor linked on Dec 7, 2026: an 84.5 s news explainer about an AI lab opening an office in a new country. It is a creator's reel with a school end card, not Harnoor's. First called "Visual Using" (as dictated); Harnoor picked the name Mist Board on Dec 8, 2026, after its warm frosted default board. The download and transcript stay in `videos/visual-using-reference/` and are never committed. This skill takes the structure only: none of the creator's footage, face, lines, frames or branding.
 
-No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
+Explainer is the usual default for presenter-led videos. Use this when Harnoor asks for it, or when it suits the format better (see AGENTS.md, **Picking a style**).
 
 **Core idea:** a talking-head reel where the visuals do the talking. After the hook, the face is the exception. Every phrase gets its own small animated board, and each board carries the words itself: a short label with one accent word, plus the thing being named (a photo tile, the logos, the map, the number). Best for news, "why X is doing Y" and explainers with many named things (companies, places, rules, numbers). Not for demos, tutorials or anything that needs a screen recording.
 

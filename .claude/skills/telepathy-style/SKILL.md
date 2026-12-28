@@ -1,6 +1,6 @@
 ---
 name: telepathy-style
-description: Use for Telepathy, Telepath UI or gesture-driven 9:16 product explainers with alternating split and full-screen visuals.
+description: 'Use for Telepathy, Telepath UI or gesture-driven 9:16 product explainers.'
 ---
 
 # Telepathy

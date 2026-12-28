@@ -1,11 +1,11 @@
 ---
 name: minimal-proof-style
-description: Harnoor's "Minimal Proof" video style (from the Looki L1 v4 and Anthropic Residency reels, Nov 2026). The talking head stays the hero, with quiet lowercase Poppins captions on a soft black pill above the head and real proof that pops in under the chin. That proof is recreated browser windows around real page crops, real post screenshots and small chips, each with a yellow marker on the quoted line. Full-screen beats use a paper dot-grid board with a slow push-in. A light warm LUT, a beat-aligned music bed ~19 LU under the voice, and one sparse CC0 SFX per card. Use when Harnoor asks for Minimal Proof, "minimal captions", "the Looki style" or "the Anthropic residency style" (no default style: also pick it when it fits the video best).
+description: 'Use when Harnoor says "the Looki style", "minimal captions", Minimal Proof or "the Anthropic residency style", or for a short where Harnoor''s face stays the hero and a few real pages prove the claims.'
 ---
 
 # Minimal Proof
 
-The look of the Looki L1 v4 sponsored cut (`videos/look1-asmr/scripts/looki_l1_edit.py`) and the Anthropic Residency / Canva reels (`videos/anthropic-residency-reels/`), Nov 2026. Harnoor asked for "minimal captions style … the last style we chose". Warm & witty stays the default, so use this only when he asks for Minimal Proof, minimal captions, the Looki style or the Anthropic residency style.
+The look of the Looki L1 v4 sponsored cut (`videos/look1-asmr/scripts/looki_l1_edit.py`) and the Anthropic Residency / Canva reels (`videos/anthropic-residency-reels/`), Nov 2026. Harnoor asked for "minimal captions style … the last style we chose". Explainer is the usual default for presenter-led videos. Use this when he asks for Minimal Proof, minimal captions, the Looki style or the Anthropic residency style.
 
 **Core idea:** nothing shouts. The face carries the reel, captions are small and lowercase, and every claim gets its receipt: the real page, post or document, with the exact line marked. Good for news, jobs, money and policy takes where accuracy matters more than hype.
 

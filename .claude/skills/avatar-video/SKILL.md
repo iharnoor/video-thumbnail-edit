@@ -1,6 +1,6 @@
 ---
 name: avatar-video
-description: How to make a talking AI avatar of Harnoor (a face plus a cloned voice saying a script) in 9:16 1080×1920. HeyGen is the default route, using his saved avatar and saved voice clone in the web app. Artlist (OmniHuman 1.5 / HeyGen Avatar 4) is a fallback that needs a paid plan to download. For a better voice, narrate in ElevenLabs ("Harnoor's voice") and lip-sync it in HeyGen from the uploaded audio. Covers access, best settings, picking a new look from a video frame, clean voice samples, costs and limits, downloads and deliverable paths. Use when Harnoor asks for an avatar, a digital twin, "make me say X", or an AI talking-head clip.
+description: 'Use when Harnoor asks for an avatar, a digital twin, "make me say X" or an AI talking-head clip in Harnoor''s likeness.'
 ---
 
 # Avatar video (talking AI avatar)

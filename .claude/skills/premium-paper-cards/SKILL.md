@@ -1,6 +1,6 @@
 ---
 name: premium-paper-cards
-description: Premium screenshot and UI cards for any of Harnoor's styles. A real capture or UI is printed on torn white paper with tape, a tilt, a soft shadow and grain, and a yellow highlighter swipes across the exact words as he says them, with Ocular paper, tape, marker and whoosh SFX. Use whenever Harnoor says the visuals look "basic", asks for "premium" visuals or screenshots, torn paper or paper cards, or wants screenshots to "look cool". It layers on top of the current style and doesn't replace it. When he asks for "the premium look" as a whole style, that's editorial-style. Not for golden-vlog-style, whose overlays are its own.
+description: 'Use when Harnoor says the visuals or screenshots look "basic", or wants them "premium", torn paper, paper cards or to "look cool". Adds to the current style. For "the premium look" as a whole style, use editorial-style. Not for golden-vlog-style.'
 ---
 
 # Premium paper cards

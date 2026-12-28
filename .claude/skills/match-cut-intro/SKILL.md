@@ -1,6 +1,6 @@
 ---
 name: match-cut-intro
-description: Harnoor's match-cut move for shorts. A fast burst of 4–8 public-domain images, each pinned to the same spot and size as a shape in the reel (his head, a laptop card, a logo), cut so one object seems to keep changing, then cut back into the reel on the same shape. The default is a split-screen open (his face plus the visuals on half the screen) for about 2 s, then the burst at about 2 s with 4 frames per image; an opening sequence is the alternative. Covers shape chains, measuring the landing spot, SFX, the cut contact sheet check and image sourcing. Use when Harnoor asks for a match cut, a "match intro", an image burst or a "more intense" opener on a reel.
+description: 'Use when Harnoor asks for a match cut, a match intro, an image burst or a "more intense" opener on a reel.'
 ---
 
 # Match-cut burst / intro

@@ -201,6 +201,7 @@
       "aliases": ["Whiteboard Doodle Split"],
       "readme": "styles/thumbnails/whiteboard-doodle-split/README.md",
       "reference": "styles/thumbnails/whiteboard-doodle-split/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
       "skill_section": "Whiteboard Doodle Split · for consideration",
       "related": ["whiteboard"],
       "source": {
@@ -234,6 +235,7 @@
       "aliases": ["Whiteboard Framework + Brand Header"],
       "readme": "styles/thumbnails/whiteboard-framework-brand/README.md",
       "reference": "styles/thumbnails/whiteboard-framework-brand/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
       "skill_section": "Whiteboard Framework + Brand Header · for consideration",
       "source": {
         "creator": "Eric Partaker",
@@ -266,6 +268,7 @@
       "aliases": ["Floating UI Cards + Top Serif"],
       "readme": "styles/thumbnails/floating-ui-cards-serif/README.md",
       "reference": "styles/thumbnails/floating-ui-cards-serif/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
       "skill_section": "Floating UI Cards + Top Serif · for consideration",
       "source": {
         "creator": "Ali Abdaal",
@@ -299,6 +302,7 @@
       "aliases": ["Minimal Studio Statement"],
       "readme": "styles/thumbnails/minimal-studio-statement/README.md",
       "reference": "styles/thumbnails/minimal-studio-statement/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
       "skill_section": "Minimal Studio Statement · for consideration",
       "source": {
         "creator": "Big Think Clips / Arthur Brooks",
@@ -330,6 +334,7 @@
       "aliases": ["Highlight Pill + Hockey-Stick Graph"],
       "readme": "styles/thumbnails/highlight-pill-hockey-stick/README.md",
       "reference": "styles/thumbnails/highlight-pill-hockey-stick/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
       "skill_section": "Highlight Pill + Hockey-Stick Graph · for consideration",
       "related": ["rising-curve"],
       "source": {

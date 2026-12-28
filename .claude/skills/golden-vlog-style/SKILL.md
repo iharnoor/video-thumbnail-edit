@@ -1,11 +1,11 @@
 ---
 name: golden-vlog-style
-description: Harnoor's favourite style for vlogs and playful reels ("Golden Vlog", from the Neighborsgiving potluck reel v2, Nov 2026). Footage is the hero. At most 3 handmade, Instagram-native overlays (a white marker arrow or circle with 1–3 handwritten words, real-photo cutouts with a white edge, a phone-style text sticker), small uneven lowercase captions whose emphasis changes per beat, a warm golden-hour film grade with grain and halation, 3× speed-ups and J-cuts, crowd sound under the VO and sparse SFX. Use when Harnoor asks for Golden Vlog, "vlog style", a vlog, a playful reel or "the Neighborsgiving style" (no default style: also pick it when it fits the video best).
+description: 'Use when Harnoor asks for a vlog, "vlog style", a playful reel, Golden Vlog or the Neighborsgiving style, or for trip, party and event footage where the footage is the story.'
 ---
 
 # Golden Vlog
 
-Harnoor's favourite style for vlogs and playful reels, learned from the Neighborsgiving potluck reel v2 (Nov 25, 2026). His note on v1 was "improve the style so that it doesn't look like a Claude artifact". On v2 he said "i like it … this is my fav for vlogs and playful". Use it for vlogs, events, city walks, food and anything playful. Warm & witty stays the default for everything else.
+Harnoor's favourite style for vlogs and playful reels, learned from the Neighborsgiving potluck reel v2 (Nov 25, 2026). His note on v1 was "improve the style so that it doesn't look like a Claude artifact". On v2 he said "i like it … this is my fav for vlogs and playful". Use it for vlogs, events, city walks, food and anything playful. For other presenter-led videos, Explainer is the usual default (AGENTS.md, **Picking a style**).
 
 **The one rule: it should look like a creator made it on their phone, not like a template.** Let the footage be the hero. When in doubt, cut an overlay.
 
