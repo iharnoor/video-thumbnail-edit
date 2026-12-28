@@ -125,7 +125,7 @@ class ThumbnailCatalog(unittest.TestCase):
     def test_dual_portrait_puts_harnoor_on_the_left(self):
         text = (ROOT / 'styles/thumbnails/dual-portrait-center-statement/README.md').read_text()
         self.assertIn('reacting host on the left', text)
-        self.assertIn('interview guest', text)
+        self.assertIn('interview guest is on the right', text)
         self.assertIn('never the sample creator', text)
 
 

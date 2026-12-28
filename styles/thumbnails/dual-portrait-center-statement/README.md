@@ -32,7 +32,7 @@ Measured from the reference at 1280×720.
 | Guest | Tight close-up on the right edge, cropped by the frame, about the right third. Calm, confident expression, looking at camera. The reference guest fills roughly x 860–1280. |
 | Headline | Centred in the column between the faces. Two stacked lines of bold white sans. Top line about 110–140 px. Second line the same weight, white, inside a solid bright red box, about x 384–901, y 287–421, with roughly 16–20 px of padding. The reference reads "Prompting" over "is dead". |
 | Brand | One clean white company wordmark, centred under the red box, about y 450–520. The reference reads "SPACEX". Use the real company from the video, or leave the mark off. |
-| Credit | Guest name and title, centred at the bottom of the column, in white. Name bold, about 40–48 px. Title smaller, about 22–28 px. The reference reads "Lauren Tan" over "Principal Engineer, SpaceXAI". |
+| Credit | Guest name and title, centred at the bottom of the column, in white. Name bold, 48 px. Title smaller, about 22–28 px. The reference reads "Lauren Tan" over "Principal Engineer, SpaceXAI". |
 | Colour | White type, one red highlight box, dark field. No second headline, no pill, no arrow. |
 | Empty space | Keep the bottom-right 200×80 clear of crucial type. The saved reference has no duration badge there. The guest's shoulder may occupy that corner, as in the reference. |
 
@@ -43,7 +43,7 @@ Measured from the reference at 1280×720.
 | Headline | Poppins ExtraBold or Black, `#FFFFFF`, 110–140 px (display band 96–150) |
 | Highlight | Solid red box. The reference red is about `#C53127`. On his thumbnail use the shared tomato accent `#FF5D4A` unless he asks to match the reference. White ink on the box. |
 | Wordmark | White brand mark, secondary scale, centred. Not a second headline. |
-| Guest name | Poppins ExtraBold, `#FFFFFF`, about 40–48 px (labels to secondary) |
+| Guest name | Poppins ExtraBold, `#FFFFFF`, 48 px (secondary band 48–80) |
 | Guest title | Poppins, `#FFFFFF`, about 22–28 px (labels band 14–36) |
 | Field | Near-black about `#0E0E0E` / `#141416` |
 
