@@ -2,6 +2,18 @@
 
 Moved word for word from [AGENTS.md](../../AGENTS.md). The shared rules there still apply.
 
+## Harnoor’s talking-head explainers
+
+- Open on Harnoor and keep the spoken lead-in. Put the strongest defensible comparison in the title by 2 seconds. Label estimates and units so a value comparison cannot be mistaken for cash or a guaranteed benefit.
+- Show the credited source near the hook. Ease from the post into the relevant chart rows, then hold long enough to read the labels and numbers. Check the rendered MP4 at phone width with captions visible. If the original type is still small, add large exact values alongside the crop.
+- Give each slide one visual job. Use bars, a clock, or a diagram to explain the point. Remove sentences that repeat the narration. Keep synced captions, attribution and qualifiers that change the meaning.
+- Keep the graphic above a full-width camera crop. Never fill the sides with blur. Leave a small gap above the hair and check the highest head position through the entire move. For a dark premium look, try midnight blue, ivory and restrained champagne accents with bright natural midtones.
+- Review alternate takes by ear. When a thought repeats, keep the stronger complete delivery, often the later one. Check the join for clipped breaths, duplicate captions and visible jumps.
+- Prefer a restrained instrumental from the authorized Epidemic Sound library. Check the opening, loudest passage and final third separately against speech. Lower the music as the arrangement builds and keep the voice stable. For quiet explainers, try 28 LU below speech at the start and 33 LU below later, then review by ear.
+- Before cutting, get a second visual review of the hook, framing and transitions. Check the final render at phone size across the cuts and verify that the MP4 shows the same zooms as the Final Cut timeline.
+
+## Other reel formats
+
 - **Boards need colour, not grey (every style; Harnoor, Dec 11, 2026: "add some color dude don't be so boring").** Grey bars on a white or cream board read as a placeholder.
   - **Bars, chips and pills:** fill them with each company's brand colour (Jane Street, HRT, Google, Scale AI and so on), or a vivid accent gradient for generic items.
   - **The top value:** make it pop with a glow or bolder colour, and mute the rest a little.
