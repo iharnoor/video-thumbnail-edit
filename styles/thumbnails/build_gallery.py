@@ -40,7 +40,7 @@ OUTRO = """## Faces and finished thumbnails
 ## Add a template
 
 1. Save the picture as `<slug>/reference.jpg`, exactly 1280×720, with notes in `<slug>/README.md`.
-2. Add it to `catalog.json`.
+2. Add it to `catalog.json`. Put its short build notes in the skill's [labeled feed templates](../../.claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md), not in `SKILL.md`, which is close to its 24,000-byte limit.
 3. Unless its status is `approved`, also add its heading and 640×360 still to `viral-formats/viral-thumbnail-formats.excalidraw`.
 4. Run `python3 styles/thumbnails/build_gallery.py`, then `python3 -m unittest discover -s tests`.
 """
@@ -78,6 +78,11 @@ def sheet_size(count):
     return COLS * (CELL_W + GAP) + GAP, rows * (CELL_H + LABEL_H + GAP) + GAP
 
 
+def label_font(size):
+    # Basic layout on every machine: Raqm kerns, but only some Pillow builds have it.
+    return ImageFont.truetype(str(FONT), size, layout_engine=ImageFont.Layout.BASIC)
+
+
 def contact_sheet():
     items = templates()
     sheet = Image.new('RGB', sheet_size(len(items)), '#f6f5f1')
@@ -88,9 +93,9 @@ def contact_sheet():
         with Image.open(ROOT / t['reference']) as image:
             sheet.paste(image.convert('RGB').resize((CELL_W, CELL_H), Image.LANCZOS), (x, y))
         size = 24
-        while size > 10 and draw.textlength(t['label'], font=ImageFont.truetype(str(FONT), size)) > CELL_W:
+        while size > 10 and draw.textlength(t['label'], font=label_font(size)) > CELL_W:
             size -= 1
-        draw.text((x, y + CELL_H + 10), t['label'], font=ImageFont.truetype(str(FONT), size), fill='#1e1e1e')
+        draw.text((x, y + CELL_H + 10), t['label'], font=label_font(size), fill='#1e1e1e')
     return sheet
 
 

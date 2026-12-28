@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Eight layouts saved for consideration. The rules in [SKILL.md](../SKILL.md) apply to all of them.
+Layouts saved for consideration. Add new templates here, not in SKILL.md. The rules in [SKILL.md](../SKILL.md) apply to all of them.
 
 ## Whiteboard Doodle Split · for consideration
 
