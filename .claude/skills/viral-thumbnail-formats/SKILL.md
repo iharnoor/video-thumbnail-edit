@@ -1,6 +1,6 @@
 ---
 name: viral-thumbnail-formats
-description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnail style sheet, or a format by name: Minimal, Landscape Minimal, Whiteboard, Powerpoint, Levels, Overwhelm, Mystery Object, Split Screen, Triple Split Screen, Visual Graph, Combine Them, Dark Statement, Split Serif, Podcast Trio Banner, Rising Curve, Whiteboard Doodle Split, Whiteboard Framework, Floating UI Cards, Minimal Studio Statement, Highlight Pill, Overwhelmed Creator + Floating Icons, Dark Icon Pile + Tilted Stamp.'
+description: 'Use when Harnoor asks for a YouTube or viral thumbnail, a thumbnail style sheet, or a format by name: Minimal, Whiteboard, Levels, Overwhelm, Split Screen, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, Code Wall, Crash Chart, Dark Tech Collage, Salary Bridge, Podcast Logo Row, GitHub Repo Peek, and other labeled catalog templates.'
 ---
 
 # Viral thumbnail formats
@@ -11,7 +11,7 @@ Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a 
 
 **All templates on one page:** [styles/thumbnails/README.md](../../../styles/thumbnails/README.md).
 
-**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the seven labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, and `dark-icon-pile-stamp`.
+**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the thirteen labeled feed templates, including `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, and `github-repo-peeking-subject`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
@@ -27,14 +27,12 @@ For news or opinion videos, consider the [Dark Statement layout](../../../styles
 
 For a calm explainer or a "why" question, consider the [Split Serif layout](../../../styles/thumbnails/split-serif/README.md). Harnoor hasn’t approved a thumbnail in it yet.
 
-The reference is the `@claude` (Anthropic) YouTube thumbnail "Why is AI moving so fast?". It is a layout reference only. Never paste that face, and never reuse that line.
+The reference is the `@claude` (Anthropic) YouTube thumbnail "Why is AI moving so fast?". Layout only. Never paste that face, and never reuse that line. Full recipe: [styles/thumbnails/split-serif/README.md](../../../styles/thumbnails/split-serif/README.md).
 
-- **When to pick it.** A studio talking-head where the question is the hook. Skip it for charts, rankings, product demos and loud claims.
-- **Backdrop.** Complementary split studio: deep teal-blue on the left (`#2A4F63`), warm mustard-ochre wall and soft window light on the right (`#A4845B`). The architectural edge sits behind the head. Warm dark furniture in the foreground for depth.
-- **Face.** Harnoor's own, centred, mid-chest up, eye-level, about 40% of the width, hands and a small gesture in frame. Start with `Talking - Blazer - Both Hands Raised.png` or `Talking - Indoors - Hand Gesture and Glasses.png`. Don't mirror.
-- **Type.** White editorial serif, Playfair Display (`fonts/playfairdisplay/PlayfairDisplay[wght].ttf`) at a high weight, about 96–110 px. Instrument Serif is the fallback. A serif headline is right here, not Poppins. No outline, no pill, no arrow, no emoji.
-- **Line.** 6 words at most, split across the head. Two staggered stacks: in each, the second line steps right. A letter may tuck behind hair or a shoulder. Words never cross the eyes or the mouth.
-- **Check.** Both stacks and his expression read at 160 px wide. Keep the bottom-right 200×80 clear.
+- **When to pick it.** A studio talking-head where the question is the hook.
+- **Face.** Harnoor's own, centred, mid-chest up. Don't mirror.
+- **Type.** White editorial serif, Playfair Display, about 96–110 px. No outline, no pill, no arrow.
+- **Line.** 6 words at most, split across the head. Words never cross the eyes or the mouth.
 
 ## Podcast Trio Banner · for consideration
 
@@ -42,17 +40,17 @@ For a podcast or interview episode discussing a third person or company, conside
 
 ## Labeled feed templates · for consideration
 
-**Required reading before using one:** [references/labeled-feed-templates.md](references/labeled-feed-templates.md) covers Whiteboard Doodle Split, Whiteboard Framework + Brand Header, Floating UI Cards + Top Serif, Minimal Studio Statement, Highlight Pill + Hockey-Stick Graph, Overwhelmed Creator + Floating Icons, and Dark Icon Pile + Tilted Stamp.
+**Required reading before using one:** [references/labeled-feed-templates.md](references/labeled-feed-templates.md).
 
 ## His face, every thumbnail
 
 Every thumbnail uses **Harnoor's face**. Pick the expression and the setting from [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/). Study how he already composites himself in [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/): his face large on one side, the object or the screen on the other, one short line.
 
-The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the seven labeled feed stills (`whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`) are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo. For `dark-icon-pile-stamp`, the reference is an object-only icon pile; when generating a thumbnail for Harnoor's channel, composite his face or bust beside or peeking over the pile unless he explicitly asks for a faceless variant.
+The Sam Gaudet stills, the Dark Statement still, the Split Serif still, the Podcast Trio Banner still, and the thirteen labeled feed stills are style references only. Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`. Never treat those sample faces as Harnoor, and never paste one of them in as his photo. For `dark-icon-pile-stamp`, composite his face beside or peeking over the pile unless he asks for a faceless variant. For `podcast-dual-logo-row`, place Harnoor as the host or one of the two speakers. For `github-repo-peeking-subject`, replace the peeking character with Harnoor's face looking upward at the repo title.
 
 Keep each source photo at its native aspect. Do not stretch a 4:5, 3:4, 4:3, or the nearly-square shop-listing example to fill 16:9. Place him inside the 1280×720 frame, or cut him out, at the photo's own ratio.
 
-Browse the [photo index](../../../styles/thumbnails/harnoor-faces/README.md) for filenames and pixel dimensions. Search by expression first, then by outfit or setting. Use the transparent leather jacket cutouts for quick composites. The three crops from the shop listing, Claude Code and Overhyped thumbnails include their original backgrounds.
+Browse the [photo index](../../../styles/thumbnails/harnoor-faces/README.md) for filenames and pixel dimensions. Search by expression first, then by outfit or setting. Use the transparent leather jacket cutouts for quick composites.
 
 The three finished files show the composite. Write a new line for the video in front of you. Do not reuse those old titles on a different video.
 
@@ -103,6 +101,12 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | Compounding skill, red highlight and hockey-stick curve | Highlight Pill + Hockey-Stick Graph |
 | Tool fatigue, exhausted creator, floating app icons | Overwhelmed Creator + Floating Icons |
 | App-store clutter or AI slop, dark icon pile and stamp | Dark Icon Pile + Tilted Stamp |
+| Puzzled take, code wall, floating tool logos | Code Wall + Puzzled Creator + Floating Tech Logos |
+| Crash chart, slashed logos, red highlight word | Crash Chart + Slashed Big-Tech Logos + Red Highlight Word |
+| Tech stack collage, underlined top headline | Dark Tech Collage + Top Underlined Headline |
+| Before/after salary jump on a split screen | Split Before/After Salary Bridge |
+| Two-host podcast, logo row, red CTA | Two-Host Podcast + Logo Row + Red CTA Box |
+| GitHub repo proof, subject peeking up | GitHub Repo Proof + Peeking Subject |
 | Approved white tutorial pair, right-facing portrait | Rising Curve |
 
 ## 1 — Minimal
@@ -225,8 +229,8 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 - **Readable small.** It has to land at 160 px wide. If it doesn't, remove a word or a device before shrinking the type out of its band.
 - **Type clears the face.** Words sit beside the face or in a band that clears the eyes and mouth.
 - **The real thing when he names it.** A chart or a window is the real page or a drawn chart in this layout, not a screenshot of someone else's thumbnail.
-- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The Podcast Trio Banner faces and line stay in `styles/thumbnails/podcast-trio-banner/`. The seven labeled feed faces and lines stay in their own folders. `dark-icon-pile-stamp` is object-only in the reference; still composite Harnoor's face beside or peeking over the pile unless he asks for a faceless variant.
-- **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. On older reference stills a small duration badge may remain, because cropping it off would break 16:9. On `overwhelmed-floating-icons` and `dark-icon-pile-stamp` the feed chrome was painted out.
+- **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The Podcast Trio Banner faces and line stay in `styles/thumbnails/podcast-trio-banner/`. The thirteen labeled feed faces and lines stay in their own folders. `dark-icon-pile-stamp` is object-only in the reference; still composite Harnoor's face beside or peeking over the pile unless he asks for a faceless variant.
+- **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. On older reference stills a small duration badge may remain, because cropping it off would break 16:9. On the labeled feed stills saved Dec 28, 2026, duration badges and other feed chrome were painted out.
 
 ## References
 
@@ -235,7 +239,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 | [styles/thumbnails/harnoor-faces/](../../../styles/thumbnails/harnoor-faces/) | His face. Native aspect. Use one of these on every thumbnail. |
 | [Finished Thumbnails](../../../styles/thumbnails/harnoor-faces/Finished%20Thumbnails/) | Three finished thumbnails that already composite his face. |
 | [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/) | The 10 format stills, Combine Them, an index sheet, and a short credit. Layout only. |
-| [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json) | Machine-readable index of every thumbnail template: id, label, triggers, readme, and 1280×720 reference. Scan this first. |
+| [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json) | Machine-readable index of every thumbnail template: id, label, triggers, readme, and 1280×720 reference. Scan this first. Six more labeled folders: `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`. |
 | [styles/thumbnails/split-serif/](../../../styles/thumbnails/split-serif/) | Split Serif reference, 1280×720. `@claude` / Anthropic layout only. |
 | [styles/thumbnails/whiteboard-doodle-split/](../../../styles/thumbnails/whiteboard-doodle-split/) | Whiteboard Doodle Split, 1280×720. Alex Hormozi layout only. |
 | [styles/thumbnails/whiteboard-framework-brand/](../../../styles/thumbnails/whiteboard-framework-brand/) | Whiteboard Framework + Brand Header, 1280×720. Eric Partaker layout only. |
@@ -245,9 +249,9 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 | [styles/thumbnails/overwhelmed-floating-icons/](../../../styles/thumbnails/overwhelmed-floating-icons/) | Overwhelmed Creator + Floating Icons, 1280×720. Tina Huang layout only. |
 | [styles/thumbnails/dark-icon-pile-stamp/](../../../styles/thumbnails/dark-icon-pile-stamp/) | Dark Icon Pile + Tilted Stamp, 1280×720. Lama Dev layout only. |
 | [styles/thumbnails/podcast-trio-banner/](../../../styles/thumbnails/podcast-trio-banner/) | Podcast Trio Banner, 1280×720. Third-party podcast layout only. |
-| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Dark Statement, Split Serif, Podcast Trio Banner, and the seven labeled feed templates sit on the same board, also at 640×360. |
+| [viral-thumbnail-formats.excalidraw](../../../styles/thumbnails/viral-formats/viral-thumbnail-formats.excalidraw) | The same sheet as a board. Open it at [excalidraw.com](https://excalidraw.com) or in the Excalidraw app. Each cell has the number, the name, a short layout recipe, and the reference image at 640×360 (16:9). Dark Statement, Split Serif, Podcast Trio Banner, and the thirteen labeled feed templates sit on the same board, also at 640×360. |
 
-Every reference JPEG is exactly **1280×720**. The crop is the thumbnail artwork: no presenter, no reel format label, no YouTube title, avatar, or view count, and no red progress bar. On older stills a small duration badge in the corner is leftover player chrome. Leave it. Cropping it off would break 16:9 or clip the art. On `overwhelmed-floating-icons` and `dark-icon-pile-stamp` the commission pill, duration badges and scrollbar were painted out. Do not stretch, pad, letterbox, or re-aspect these files. On the Excalidraw board each still sits in a 640×360 box, the same ratio, so the picture is not stretched.
+Every reference JPEG is exactly **1280×720**. The crop is the thumbnail artwork: no presenter, no reel format label, no YouTube title, avatar, or view count, and no red progress bar. On older stills a small duration badge in the corner is leftover player chrome. Leave it. Cropping it off would break 16:9 or clip the art. On the labeled feed stills saved Dec 28, 2026, the commission pill, duration badges and scrollbar were painted out. Do not stretch, pad, letterbox, or re-aspect these files. On the Excalidraw board each still sits in a 640×360 box, the same ratio, so the picture is not stretched.
 
 ## Deliver
 

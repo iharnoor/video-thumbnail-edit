@@ -18,6 +18,12 @@ NEW_SLUGS = (
     'podcast-trio-banner',
     'overwhelmed-floating-icons',
     'dark-icon-pile-stamp',
+    'code-wall-puzzled-logos',
+    'crash-chart-slashed-logos',
+    'dark-tech-collage-underline',
+    'split-salary-bridge',
+    'podcast-dual-logo-row',
+    'github-repo-peeking-subject',
 )
 
 
@@ -100,6 +106,13 @@ class ThumbnailCatalog(unittest.TestCase):
         text = (ROOT / 'styles/thumbnails/dark-icon-pile-stamp/README.md').read_text()
         self.assertIn('faceless variant', text)
         self.assertIn('peeking over the pile', text)
+
+    def test_podcast_and_github_templates_place_harnoor(self):
+        podcast = (ROOT / 'styles/thumbnails/podcast-dual-logo-row/README.md').read_text()
+        self.assertIn('Harnoor is the host, or one of the two speakers', podcast)
+        github = (ROOT / 'styles/thumbnails/github-repo-peeking-subject/README.md').read_text()
+        self.assertIn("Harnoor's own face, peeking up from the bottom edge", github)
+        self.assertIn('looking upward at the repo title', github)
 
 
 if __name__ == '__main__':

@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 22 thumbnail templates](contact-sheet.jpg)
+![All 28 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
 
@@ -30,6 +30,12 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="podcast-trio-banner/reference.jpg"><img src="podcast-trio-banner/reference.jpg" alt="Podcast Trio Banner" width="240"></a> | **[Podcast Trio Banner](podcast-trio-banner/README.md)**<br>`podcast-trio-banner` | A podcast or interview episode discussing a third person, company, or big departure |
 | <a href="overwhelmed-floating-icons/reference.jpg"><img src="overwhelmed-floating-icons/reference.jpg" alt="Overwhelmed Creator + Floating Icons" width="240"></a> | **[Overwhelmed Creator + Floating Icons](overwhelmed-floating-icons/README.md)**<br>`overwhelmed-floating-icons` | Tool fatigue or random learning, shown as an exhausted creator with floating app icons |
 | <a href="dark-icon-pile-stamp/reference.jpg"><img src="dark-icon-pile-stamp/reference.jpg" alt="Dark Icon Pile + Tilted Stamp" width="240"></a> | **[Dark Icon Pile + Tilted Stamp](dark-icon-pile-stamp/README.md)**<br>`dark-icon-pile-stamp` | App-store clutter or AI slop, shown as a dark mound of glossy app icons |
+| <a href="code-wall-puzzled-logos/reference.jpg"><img src="code-wall-puzzled-logos/reference.jpg" alt="Code Wall + Puzzled Creator + Floating Tech Logos" width="240"></a> | **[Code Wall + Puzzled Creator + Floating Tech Logos](code-wall-puzzled-logos/README.md)**<br>`code-wall-puzzled-logos` | A puzzled take on a confusing tech or job-market shift, with a code wall and a few large tool logos |
+| <a href="crash-chart-slashed-logos/reference.jpg"><img src="crash-chart-slashed-logos/reference.jpg" alt="Crash Chart + Slashed Big-Tech Logos + Red Highlight Word" width="240"></a> | **[Crash Chart + Slashed Big-Tech Logos + Red Highlight Word](crash-chart-slashed-logos/README.md)**<br>`crash-chart-slashed-logos` | A warning that a market or a set of companies is dropping, shown as a crash chart and slashed logos |
+| <a href="dark-tech-collage-underline/reference.jpg"><img src="dark-tech-collage-underline/reference.jpg" alt="Dark Tech Collage + Top Underlined Headline" width="240"></a> | **[Dark Tech Collage + Top Underlined Headline](dark-tech-collage-underline/README.md)**<br>`dark-tech-collage-underline` | A technical stack taught with a centred creator and a symmetric collage of tools, books, and boards |
+| <a href="split-salary-bridge/reference.jpg"><img src="split-salary-bridge/reference.jpg" alt="Split Before/After Salary Bridge" width="240"></a> | **[Split Before/After Salary Bridge](split-salary-bridge/README.md)**<br>`split-salary-bridge` | A before-and-after pay or skill jump from one tool world to another |
+| <a href="podcast-dual-logo-row/reference.jpg"><img src="podcast-dual-logo-row/reference.jpg" alt="Two-Host Podcast + Logo Row + Red CTA Box" width="240"></a> | **[Two-Host Podcast + Logo Row + Red CTA Box](podcast-dual-logo-row/README.md)**<br>`podcast-dual-logo-row` | A two-person podcast or interview about getting hired, with both speakers and a row of company logos |
+| <a href="github-repo-peeking-subject/reference.jpg"><img src="github-repo-peeking-subject/reference.jpg" alt="GitHub Repo Proof + Peeking Subject" width="240"></a> | **[GitHub Repo Proof + Peeking Subject](github-repo-peeking-subject/README.md)**<br>`github-repo-peeking-subject` | A GitHub repo video whose proof is the repo path, stars, and forks |
 
 ## Viral formats
 
