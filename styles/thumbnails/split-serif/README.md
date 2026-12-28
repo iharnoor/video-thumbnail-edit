@@ -18,7 +18,7 @@ Measured from the reference at 1280×720.
 | --- | --- |
 | Background | A split complementary studio. Deep teal-blue on the left, about `#2A4F63`. Warm mustard-ochre wall and soft window light on the right, about `#A4845B`. The architectural edge sits behind the head, around x 860. Warm dark furniture in the foreground gives depth. |
 | Face | Centred, mid-chest up, eye-level, about 40% of the width. Hair starts near y 56. Hands and a small gesture stay in frame at the bottom. Looking into the lens, mid-sentence, never shocked. |
-| Line | One question, 6 words at most, split across the head. Left stack is right-aligned toward the hair: "Why is" then "AI". Right stack is left-aligned: "moving" then "so fast?". White editorial serif, about 96–110 px, cap height about 71 px. Left block around x 175–486, y 143–331. Right block around x 790–1159, y 260–416. |
+| Line | Two staggered stacks, one on each side of the hair. In each, the second line steps right. Left: "Why is" x 175–488, then "AI" x 306–413, y 143–332. Right: "moving" x 789–1145, then "so fast?" x 895–1227, y 238–417. White editorial serif, about 96–110 px, cap height about 71 px. |
 | Depth | A letter may tuck behind the hair or a shoulder. Words never cross the eyes or the mouth. |
 | Colour | White type only. No accent pill, no outline, no arrow, no emoji, no second headline. |
 | Empty space | Keep the bottom-right 200×80 clear for the duration badge. |

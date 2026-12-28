@@ -34,6 +34,11 @@ class ThumbnailCatalog(unittest.TestCase):
             self.assertIn(needed, ids)
         self.assertIn(FACE_RULE, self.catalog['face_rule'])
 
+    def test_no_alias_is_another_templates_id(self):
+        ids = {t['id'] for t in self.catalog['templates']}
+        for t in self.catalog['templates']:
+            self.assertFalse((ids - {t['id']}) & set(t.get('aliases', ())), t['id'])
+
     def test_every_reference_is_exact_16x9_and_every_readme_exists(self):
         for template in self.catalog['templates']:
             readme = ROOT / template['readme']

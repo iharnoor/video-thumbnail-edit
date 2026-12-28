@@ -30,8 +30,8 @@ Measured from the reference at 1280×720.
 | Background | Clean white, about `#FFFFFF`, edge to edge. |
 | Face | Cutout on the left third, about x 0–480. Head and shoulders. Looking into the lens, calm. |
 | Headline | Upper right. First line bold black, about 64–80 px. Second line white on a solid red highlight box. The reference reads "Become" over "Irreplaceable". Red box about x 420–1121, y 181–279. |
-| Curve | An exponential hockey-stick below the headline. Baseline starts near the lower middle and rises to the top-right. A black segment turns red, then green after the inflection. A curved black arrow points at the inflection dot. |
-| Icons | Two to four small tool or topic icons along the baseline, from the video. The reference shows three. |
+| Curve | Two lines that cross below the headline. A nearly straight black line rises gently and carries the icons. A separate exponential curve starts below it in red, crosses it at a black dot (about x 1030, y 567), then shoots up in green. A curved black arrow points down at the dot, from about x 968, y 320. |
+| Icons | Two to four small tool or topic icons along the black line, from the video. The reference shows three. |
 | Colour | Black type, one red highlight, black/red/green curve. No second headline. |
 | Empty space | Keep the bottom-right 200×80 clear for the duration badge. |
 
@@ -41,7 +41,7 @@ Measured from the reference at 1280×720.
 | --- | --- |
 | Lead-in | Poppins ExtraBold or Black, `#111111`, 64–80 px |
 | Payoff | Poppins ExtraBold, `#FFFFFF`, on a solid red box about `#E10600` |
-| Curve | Black baseline, red early rise, green after the inflection |
+| Curve | Red before the crossing dot, green after it. The gentle line it crosses is black |
 | Field | `#FFFFFF` |
 | Arrow | `#111111` |
 

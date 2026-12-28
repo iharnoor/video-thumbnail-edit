@@ -1,0 +1,59 @@
+# Thumbnail templates
+
+Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
+
+![All 19 thumbnail templates](contact-sheet.jpg)
+
+Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
+
+## Approved
+
+Harnoor's own finished layouts. Start here when the topic fits.
+
+| Thumbnail | Template | Use it for |
+| --- | --- | --- |
+| <a href="rising-curve/A.jpg"><img src="rising-curve/A.jpg" alt="Rising Curve" width="240"></a> | **[Rising Curve](rising-curve/README.md)**<br>`rising-curve` | Harnoor's approved white tutorial thumbnail: right-facing portrait, red headline block, icons on a curve |
+
+## For consideration
+
+Layouts he saved to try. Suggest one when it fits, or use it when he names it. They are other creators' thumbnails, so copy the layout only.
+
+| Thumbnail | Template | Use it for |
+| --- | --- | --- |
+| <a href="dark-statement/reference.jpg"><img src="dark-statement/reference.jpg" alt="Dark Statement" width="240"></a> | **[Dark Statement](dark-statement/README.md)**<br>`dark-statement` | News or opinion, one serious sentence |
+| <a href="split-serif/reference.jpg"><img src="split-serif/reference.jpg" alt="Split Serif" width="240"></a> | **[Split Serif](split-serif/README.md)**<br>`split-serif` | A calm why or explainer, studio portrait |
+| <a href="whiteboard-doodle-split/reference.jpg"><img src="whiteboard-doodle-split/reference.jpg" alt="Whiteboard Doodle Split" width="240"></a> | **[Whiteboard Doodle Split](whiteboard-doodle-split/README.md)**<br>`whiteboard-doodle-split` | A map of categories or business types, with doodle icons behind a centred presenter |
+| <a href="whiteboard-framework-brand/reference.jpg"><img src="whiteboard-framework-brand/reference.jpg" alt="Whiteboard Framework + Brand Header" width="240"></a> | **[Whiteboard Framework + Brand Header](whiteboard-framework-brand/README.md)**<br>`whiteboard-framework-brand` | A numbered method taught from a whiteboard |
+| <a href="floating-ui-cards-serif/reference.jpg"><img src="floating-ui-cards-serif/reference.jpg" alt="Floating UI Cards + Top Serif" width="240"></a> | **[Floating UI Cards + Top Serif](floating-ui-cards-serif/README.md)**<br>`floating-ui-cards-serif` | A system the viewer can see as UI proof: a checklist and a tracker |
+| <a href="minimal-studio-statement/reference.jpg"><img src="minimal-studio-statement/reference.jpg" alt="Minimal Studio Statement" width="240"></a> | **[Minimal Studio Statement](minimal-studio-statement/README.md)**<br>`minimal-studio-statement` | One blunt two-line statement is the whole hook |
+| <a href="highlight-pill-hockey-stick/reference.jpg"><img src="highlight-pill-hockey-stick/reference.jpg" alt="Highlight Pill + Hockey-Stick Graph" width="240"></a> | **[Highlight Pill + Hockey-Stick Graph](highlight-pill-hockey-stick/README.md)**<br>`highlight-pill-hockey-stick` | A skill or habit that compounds after a flat start |
+
+## Viral formats
+
+Ten formats and a closing example from Sam Gaudet's reel. Layout only.
+
+| Thumbnail | Template | Use it for |
+| --- | --- | --- |
+| <a href="viral-formats/01-minimal.jpg"><img src="viral-formats/01-minimal.jpg" alt="Minimal" width="240"></a> | **[Minimal](viral-formats/README.md)**<br>`minimal` | A number, a time, or a short promise |
+| <a href="viral-formats/02-landscape-minimal.jpg"><img src="viral-formats/02-landscape-minimal.jpg" alt="Landscape Minimal" width="240"></a> | **[Landscape Minimal](viral-formats/README.md)**<br>`landscape-minimal` | A place, a person, or a scene |
+| <a href="viral-formats/03-whiteboard.jpg"><img src="viral-formats/03-whiteboard.jpg" alt="Whiteboard" width="240"></a> | **[Whiteboard](viral-formats/README.md)**<br>`whiteboard` | A system of ideas drawn as doodles behind the face |
+| <a href="viral-formats/04-powerpoint.jpg"><img src="viral-formats/04-powerpoint.jpg" alt="Powerpoint" width="240"></a> | **[Powerpoint](viral-formats/README.md)**<br>`powerpoint` | A trend told with one chart |
+| <a href="viral-formats/05-levels.jpg"><img src="viral-formats/05-levels.jpg" alt="Levels" width="240"></a> | **[Levels](viral-formats/README.md)**<br>`levels` | A ranking |
+| <a href="viral-formats/06-overwhelm.jpg"><img src="viral-formats/06-overwhelm.jpg" alt="Overwhelm" width="240"></a> | **[Overwhelm](viral-formats/README.md)**<br>`overwhelm` | A complaint about clutter or tools |
+| <a href="viral-formats/07-mystery-object.jpg"><img src="viral-formats/07-mystery-object.jpg" alt="Mystery Object" width="240"></a> | **[Mystery Object](viral-formats/README.md)**<br>`mystery-object` | A product, a pill, or a secret in the hand |
+| <a href="viral-formats/08-split-screen.jpg"><img src="viral-formats/08-split-screen.jpg" alt="Split Screen" width="240"></a> | **[Split Screen](viral-formats/README.md)**<br>`split-screen` | Two eras, or a before and after |
+| <a href="viral-formats/09-triple-split-screen.jpg"><img src="viral-formats/09-triple-split-screen.jpg" alt="Triple Split Screen" width="240"></a> | **[Triple Split Screen](viral-formats/README.md)**<br>`triple-split-screen` | Three pictures and a command |
+| <a href="viral-formats/10-visual-graph.jpg"><img src="viral-formats/10-visual-graph.jpg" alt="Visual Graph" width="240"></a> | **[Visual Graph](viral-formats/README.md)**<br>`visual-graph` | A process or a chain |
+| <a href="viral-formats/11-combine-them.jpg"><img src="viral-formats/11-combine-them.jpg" alt="Combine Them" width="240"></a> | **[Combine Them](viral-formats/README.md)**<br>`combine-them` | A summary that needs more than one device, three at most |
+
+## Faces and finished thumbnails
+
+- [Harnoor's faces](harnoor-faces/README.md): his photos and cutouts, with a [leather jacket contact sheet](leather-jacket-contact-sheet.jpg).
+- [Finished thumbnails](harnoor-faces/Finished%20Thumbnails/): three he has made, to match how his face is placed.
+- [Excalidraw board](viral-formats/viral-thumbnail-formats.excalidraw): the saved layouts and viral formats with short recipes.
+
+## Add a template
+
+1. Save the picture as `<slug>/reference.jpg`, exactly 1280×720, with notes in `<slug>/README.md`.
+2. Add it to `catalog.json`.
+3. Run `python3 styles/thumbnails/build_gallery.py`, then `python3 -m unittest discover -s tests`.

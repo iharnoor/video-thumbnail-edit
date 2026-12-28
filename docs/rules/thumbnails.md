@@ -2,6 +2,8 @@
 
 Moved word for word from [AGENTS.md](../../AGENTS.md). The shared rules there still apply.
 
+**See every template on one page:** [styles/thumbnails/README.md](../../styles/thumbnails/README.md). It is built from `catalog.json`; how to add a template is at the bottom of it.
+
 - **Rising Curve thumbnails.** For Harnoor’s right-facing A/C style, use the [approved pair and code template](../../styles/thumbnails/rising-curve/README.md). Keep the portrait facing the copy and the tool logos unmirrored. Test time cost against a concrete beginner outcome with the same artwork. Record a winner only after an audience test.
 - **Dark Statement thumbnails (for consideration).** A dark room, his serious face on the right, one company logo and a short two-line sentence on the left. Suggest it for news and opinion videos, or use it when Harnoor names it: [reference and layout](../../styles/thumbnails/dark-statement/README.md). It isn’t approved or a default yet. The reference is another creator’s, so use Harnoor’s face and a new line.
 - **Split Serif thumbnails (for consideration).** A centred talking portrait on a complementary split studio, with a short white editorial serif question split across the head. Suggest it for a calm explainer or a "why" video, or use it when Harnoor names it: [reference and layout](../../styles/thumbnails/split-serif/README.md). It isn’t approved or a default yet. The reference is the `@claude` / Anthropic thumbnail, so use Harnoor’s face and a new line.

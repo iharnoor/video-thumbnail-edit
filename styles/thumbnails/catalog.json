@@ -48,7 +48,7 @@
       "id": "whiteboard",
       "label": "Whiteboard",
       "status": "reference",
-      "aliases": ["Whiteboard", "3", "whiteboard-doodle-split"],
+      "aliases": ["Whiteboard", "3"],
       "readme": "styles/thumbnails/viral-formats/README.md",
       "reference": "styles/thumbnails/viral-formats/03-whiteboard.jpg",
       "skill_section": "3 — Whiteboard",
@@ -286,10 +286,10 @@
       "layout": {
         "background": "dark moody studio",
         "face": "centred presenter",
-        "headline": "full-width white serif across the top with one red accent word",
+        "headline": "full-width white serif across the top, red bar behind the key word",
         "devices": "two tilted floating UI proof cards"
       },
-      "notes": "Never include a YouTube New pill or other player chrome. The feed still had a New badge; the reference has it removed.",
+      "notes": "Never include a YouTube New pill or other player chrome. The feed still had a New badge; it was painted out of the reference, which left the B half missing.",
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
@@ -352,7 +352,7 @@
         "background": "clean white",
         "face": "subject cutout on the left third",
         "headline": "bold black headline with a solid red highlight box on the key word",
-        "devices": "exponential hockey-stick curve, curved arrow to the inflection dot, small icons on the baseline"
+        "devices": "red-to-green exponential curve crossing a gentle black line at a dot, curved arrow to the dot, small icons on the black line"
       },
       "face": "styles/thumbnails/harnoor-faces/"
     }

@@ -53,6 +53,20 @@ def draw_text(d, x, y, text, f, fill, track=-0.045):
 def layer(): return Image.new('RGBA', (W, H), (0, 0, 0, 0))
 
 
+def _over(frame, rgb, xy, mask):
+    """Lay colour on the frame through a mask. A clear RGBA frame keeps the true colour under soft
+    edges; a plain paste would mix it with the black behind and darken every exported overlay."""
+    if frame.mode != 'RGBA':
+        frame.paste(rgb, xy, mask)
+        return frame
+    src = rgb.convert('RGBA')
+    src.putalpha(mask)
+    tile = frame.crop((*xy, xy[0] + src.width, xy[1] + src.height))
+    tile.alpha_composite(src)
+    frame.paste(tile, xy)
+    return frame
+
+
 def put(frame, lay, blur=0.0, alpha=1.0, dx=0, dy=0):
     """Composite an RGBA layer with optional blur, opacity and offset. Only its painted box is touched."""
     box = lay.getchannel('A').getbbox()
@@ -68,9 +82,8 @@ def put(frame, lay, blur=0.0, alpha=1.0, dx=0, dy=0):
         im = flat.filter(ImageFilter.GaussianBlur(blur)).convert('RGBA')
         im.putalpha(a.filter(ImageFilter.GaussianBlur(blur)))
     a = im.getchannel('A')
-    frame.paste(im.convert('RGB'), (box[0] - p + int(dx), box[1] - p + int(dy)),
-                a.point(lambda v: int(v * alpha)) if alpha < 1 else a)
-    return frame
+    return _over(frame, im.convert('RGB'), (box[0] - p + int(dx), box[1] - p + int(dy)),
+                 a.point(lambda v: int(v * alpha)) if alpha < 1 else a)
 
 
 def _tint(lay, box):
@@ -197,7 +210,7 @@ def hero(frame, words, y, t=99.0, size=HERO, max_w=W - 2 * MARGIN, x=None, out=N
     """The key word, as wide as the frame allows (shrinks to fit max_w). words = [(text, colour, start)]."""
     def width(s):
         return sum(text_w(w[0], sans(s, BOLD), -0.055) for w in words) + 0.2 * s * (len(words) - 1)
-    while width(size) > max_w:
+    while size > 10 and width(size) > max_w:
         size -= 2
     f = sans(size, BOLD)
     cx = W / 2 - width(size) / 2 if x is None else x
@@ -232,7 +245,7 @@ def strike(frame, x0, x1, y, k, col=RED, width=11):
         m = Image.new('L', (W * 3, 240), 0)
         ImageDraw.Draw(m).line([(p[0] * 3, (p[1] - top) * 3) for p in pts], fill=255, width=width * 3, joint='curve')
         m = m.resize((W, 80), Image.LANCZOS)
-        frame.paste(Image.new('RGB', m.size, col), (0, top), m)
+        _over(frame, Image.new('RGB', m.size, col), (0, top), m)
     return frame
 
 
@@ -249,8 +262,7 @@ def disc(frame, cx, cy, r, col=RED, soft=0.0):
     m = m.resize((box[2] - box[0], box[3] - box[1]), Image.LANCZOS)
     if soft:
         m = m.filter(ImageFilter.GaussianBlur(soft))
-    frame.paste(Image.new('RGB', m.size, col), box[:2], m)
-    return frame
+    return _over(frame, Image.new('RGB', m.size, col), box[:2], m)
 
 
 def push(t, amount=0.03, dur=2.5):
@@ -259,16 +271,16 @@ def push(t, amount=0.03, dur=2.5):
 
 
 def cutout(frame, person, dy=0, scale=1.0, light=1.0, dx=0):
-    """A black-and-white cutout (already through mono(), 1080x1920 RGBA) standing on the bottom edge,
-    in front of the type. light < 1 turns the room down on him; keep scale >= 1 so no crop edge shows."""
-    im = person if scale == 1 else person.resize((round(W * scale), round(H * scale)), Image.BICUBIC)
+    """A black-and-white cutout (already through mono(), RGBA, sized to fill 1080x1920) standing on the
+    bottom edge, in front of the type. Draw the footer after it. light < 1 turns the room down on him; keep scale >= 1 so no crop edge shows."""
+    size = (round(W * scale), round(H * scale))
+    im = person if person.size == size else person.resize(size, Image.BICUBIC)
     x, y = round((W - im.width) / 2 + dx), round(H - im.height + dy)
     a = im.getchannel('A')
     rgb = im.convert('RGB')
     if light < 1:
         rgb = rgb.point(lambda v: int(v * light))
-    frame.paste(rgb, (x, y), a)
-    return frame
+    return _over(frame, rgb, (x, y), a)
 
 
 def photo_card(lay, photo, box, off=(76, -66), focus=(0.5, 0.5)):
@@ -311,17 +323,17 @@ def portrait(frame, person, cx, cy, r, focus=(0.55, 0.42), zoom=1.0, k=1.0):
     s = r * 2 / (1000 / zoom)
     bg = Image.new('RGB', (r * 2, r * 2), (112, 112, 110))
     im = person.resize((round(person.width * s), round(person.height * s)), Image.LANCZOS)
-    bg.paste(im.convert('RGB'), (round(r - focus[0] * im.width), round(r - focus[1] * im.height)), im.getchannel('A'))
+    bg.paste(im.convert('RGB'), (round(r - focus[0] * im.width), round(r - focus[1] * im.height)),
+             im.getchannel('A') if 'A' in im.getbands() else None)
     m = Image.new('L', (r * 4, r * 4), 0)
     ImageDraw.Draw(m).ellipse((0, 0, r * 4 - 1, r * 4 - 1), 255)
     m = m.resize((r * 2, r * 2), Image.LANCZOS).point(lambda v: int(v * clamp(k)))
-    frame.paste(bg, (cx - r, cy - r), m)
+    _over(frame, bg, (cx - r, cy - r), m)
     q = r + 18
     ring = Image.new('L', (q * 4 + 8, q * 4 + 8), 0)
     ImageDraw.Draw(ring).ellipse((4, 4, q * 4 + 3, q * 4 + 3), outline=int(255 * clamp(k)), width=7)
     ring = ring.resize((q * 2 + 4, q * 2 + 4), Image.LANCZOS)
-    frame.paste(Image.new('RGB', ring.size, WHITE), (cx - q - 2, cy - q - 2), ring)
-    return frame
+    return _over(frame, Image.new('RGB', ring.size, WHITE), (cx - q - 2, cy - q - 2), ring)
 
 
 def lights(frame, levels, y=330, spread=0.36):
@@ -341,7 +353,7 @@ def lights(frame, levels, y=330, spread=0.36):
         full.paste(fade, (0, y // 3))
         glow = ImageChops.add(glow, ImageChops.multiply(one, full))
     glow = glow.filter(ImageFilter.GaussianBlur(5)).resize((W, H), Image.BICUBIC)
-    frame.paste(Image.new('RGB', (W, H), (232, 232, 226)), (0, 0), glow)
+    _over(frame, Image.new('RGB', (W, H), (232, 232, 226)), (0, 0), glow)
     d = ImageDraw.Draw(frame)
     for i, lv in enumerate(levels):
         x = W * (i + 0.5) / n
@@ -398,14 +410,13 @@ def stamp(frame, sprite, cx, cy, blur=0, light=1.0):
     rgb = sprite.convert('RGB')
     if light < 1:
         rgb = rgb.point(lambda v: int(v * light))
-    frame.paste(rgb, (round(cx - sprite.width / 2), round(cy - sprite.height / 2)), sprite.getchannel('A'))
-    return frame
+    return _over(frame, rgb, (round(cx - sprite.width / 2), round(cy - sprite.height / 2)), sprite.getchannel('A'))
 
 
 def pour(frame, t, front, n=46, seed=11, speed=1050, clear=None):
     """'Hundreds', 'thousands': the object pours past the type. Call once with front=False before the
     word and once with front=True after it, so some pass behind and some in front.
-    clear=(y0, y1) keeps front objects out of the reading band."""
+    clear=(y0, y1) is the reading band: front objects then fall down the two side edges, clear of the words."""
     rnd = random.Random(seed)
     for i in range(n):
         near, x, y0 = rnd.random() < .3, rnd.uniform(-20, W + 20), rnd.uniform(-H * .2, H * 1.15)
@@ -413,8 +424,9 @@ def pour(frame, t, front, n=46, seed=11, speed=1050, clear=None):
         if near != front:
             continue
         y = (y0 + t * speed * v * (1.25 if near else 1)) % (H + 400) - 200
-        if front and clear and clear[0] - r < y < clear[1] + r:
-            x = -r * .35 if x < W / 2 else W + r * .35
+        if front and clear:                            # one lane for the whole fall, so nothing jumps sideways
+            out = r * (.35 + .35 * clamp(min(x, W - x) / (W / 2)))
+            x = -out if x < W / 2 else W + out
         stamp(frame, crumple(r, 3 + spin, spin * 1.1), x, y, light=1.0 if near else .62)
     return frame
 

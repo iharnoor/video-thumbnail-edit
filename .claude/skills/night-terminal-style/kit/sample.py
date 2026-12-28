@@ -19,53 +19,68 @@ os.makedirs(OUT, exist_ok=True)
 def hook(t):
     f = nt.push(nt.desk('term', t, figurine=False, prompt='lookup cache'), t, 0.05, 2.2)
     nt.opening_title(f, 'I traced one cache miss')
-    return nt.caption(f, 'I traced one cache miss')
+    return f
 
 
 def console(t):
     f = nt.push(nt.console(), t, 0.04, 2.4)
-    return nt.caption(f, 'the key was not on the edge', y=250, size=44, bright=True)
+    return f
 
 
 def logs(t):
     f = nt.push(nt.terminal(highlight=2, callout='No such key', t=t), t, 0.05, 3.0)
-    return nt.caption(f, 'even keys that do not exist')
+    return f
 
 
 def layers(t):
     f = nt.layers_board(min(1.0, t / 1.2), plate=nt.racks(t))
-    return nt.caption(f, 'one machine, four layers')
+    return f
 
 
 def keys(t):
     f = nt.key_board(min(1.0, t / 1.4))
-    return nt.caption(f, 'twelve million lookups')
+    return f
 
 
 def flow(t):
     f = nt.flow_board(min(1.0, t / 1.3), plate=nt.aisle(t))
-    return nt.caption(f, 'most of it is automated')
+    return f
 
 
 def checks(t):
     f = nt.checks_board(min(1.0, t / 1.2), plate=nt.terminal(t=1.0))
-    return nt.caption(f, 'deny the unknown key')
+    return f
 
 
 def miss(t):
     f = nt.miss_board(min(1.0, t / 1.0))
-    return nt.caption(f, 'then the origin answered')
+    return f
 
 
 def costs(t):
     f = nt.cost_board(min(1.0, t / 1.1), plate=nt.windows(t))
-    return nt.caption(f, 'the miss pays for the origin')
+    return f
 
 
 def close(t):
     f = nt.city(t)
     nt.opening_title(f, 'The miss was the story', y=168)
-    return nt.caption(f, 'the miss was the whole story')
+    return f
+
+
+# Captions sit on their own layer over the transitions, so they hard-cut and never whip, zoom or fade.
+CAPTIONS = {
+    hook: ('I traced one cache miss', {}),
+    console: ('the key was not on the edge', {'y': 250, 'size': 44, 'bright': True}),
+    logs: ('even keys that do not exist', {}),
+    layers: ('one machine, four layers', {}),
+    keys: ('twelve million lookups', {}),
+    flow: ('most of it is automated', {}),
+    checks: ('deny the unknown key', {}),
+    miss: ('then the origin answered', {}),
+    costs: ('the miss pays for the origin', {}),
+    close: ('the miss was the whole story', {}),
+}
 
 
 # (scene, seconds, transition into the NEXT scene, its length, file name, storyboard note)
@@ -83,20 +98,25 @@ CUT = [
 ]
 
 
+def captioned(f, fn):
+    text, options = CAPTIONS[fn]
+    return nt.caption(f, text, **options)
+
+
 def frame_at(i, t):
     fn, dur, how, d = CUT[i][:4]
     a = fn(t)
     if not how or t < dur - d or how == 'hard':
-        return a
-    tt = t - (dur - d)
-    k, b = (tt + 1 / FPS) / d, CUT[i + 1][0](tt)
+        return captioned(a, fn)
+    tt, after = t - (dur - d), CUT[i + 1][0]
+    k, b = (tt + 1 / FPS) / d, after(tt)
     if how in ('left', 'up'):
-        return nt.whip(a, b, k, how)
-    if how == 'dissolve':
-        return nt.dissolve(a, b, k)
-    if how == 'portal':
-        return nt.portal(a, b, k)
-    return b
+        f = nt.whip(a, b, k, how)
+    elif how == 'portal':
+        f = nt.portal(a, b, k)
+    else:
+        f = nt.dissolve(a, b, k)
+    return captioned(f, fn if k < .5 else after)
 
 
 def animatic(path):
@@ -118,7 +138,7 @@ def animatic(path):
 def stills():
     for fn, dur, how, d, name, _ in CUT:
         t = dur - d - 1 / FPS
-        fn(t).save(f'{OUT}/{name}.jpg', quality=88)
+        captioned(fn(t), fn).save(f'{OUT}/{name}.jpg', quality=88)
     Image.open(f'{OUT}/3_logs.jpg').resize((540, 960), Image.LANCZOS).save(
         f'{REPO}/styles/screenshots/night-terminal.jpg', quality=88)
 

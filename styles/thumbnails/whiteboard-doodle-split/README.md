@@ -29,7 +29,7 @@ Measured from the reference at 1280×720.
 | --- | --- |
 | Background | Clean white canvas, about `#F4F4F4`, edge to edge. A pale desk line can sit along the bottom. |
 | Face | Centred, chest-up, about 45% of the width. Hair near the top. Hands and a small gesture stay in frame. Looking into the lens. |
-| Headline | Two words, bold black uppercase sans, about 120–150 px, in the top band. One word on each side of the head. Left word around x 64–430. Right word around x 850–1246. Cap height sits in y 21–179. Words never cross the eyes or the mouth. |
+| Headline | Two words, bold black uppercase sans, about 120–150 px, in the top band. One word on each side of the head. Left word around x 64–483. Right word around x 735–1246. Cap height sits in y 21–179. Words never cross the eyes or the mouth. |
 | Doodles | Hand-drawn black-ink icons with tiny one-word labels, filling both sides behind the subject. About 8–12 icons. Labels 20–24 px. They stay quieter than the two big words. |
 | Colour | Black ink on white. One accent at most, such as the red marker in the hand. No second headline, no pill, no logo lockup. |
 | Empty space | Keep the bottom-right 200×80 clear for the duration badge. |
