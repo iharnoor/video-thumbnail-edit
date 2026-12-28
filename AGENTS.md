@@ -67,37 +67,37 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 | Harnoor says | Load |
 |---|---|
 | Explainer and most presenter-led videos | `explainer-style` |
-| "My fav style", "my favorite", Split Stage, Nick Saraev, **Kallaway crop** (the default on split shots) | `split-stage-style` |
-| RPN, "like the rpn reel" | `rpn-style` |
+| "My fav style", "my favorite" (for long form, Studio below), Split Stage, Nick Saraev, **Kallaway crop** (the default on split shots) | `split-stage-style` |
+| RPN, "like the rpn reel", "X free things" or a tool list | `rpn-style` |
 | `/fast <video>`, "do it fast", a quick RPN | `fast-rpn` |
 | "The cartoon style", cartoonish, the blue paper style, Toybox | `toybox-style` |
 | Vlog, playful reel, Golden Vlog, the Neighborsgiving style | `golden-vlog-style` |
-| Sky Blue Split, the avatar-reel look, the ESP32 look | `sky-blue-split-style` |
+| Sky Blue Split, "the sky blue style", the avatar-reel look, the ESP32 look | `sky-blue-split-style` |
 | Dark Stage, "the mix", "split stage x proof stack", "like the Kimi reel" | `dark-stage-style` |
 | Proof Stack, the "fav style.mp4" example look | `proof-stack-style` |
 | Minimal Proof, "minimal captions", the Looki style, the Anthropic residency reel or style | `minimal-proof-style` |
 | Warm & witty | `warm-witty-style` |
 | Editorial, magazine, "the premium look" | `editorial-style` |
-| Dark, cinematic, moody | `dark-cinematic-style` |
+| Dark, cinematic, moody, "premium dark" | `dark-cinematic-style` |
 | Graph Paper, "the grid explainer reel" | `graph-paper-style` |
-| Mariah Paper, "the crumpled paper reel" | `mariah-paper-style` |
+| Mariah Paper, "the Mariah style", "the crumpled paper reel" | `mariah-paper-style` |
 | Mist Board, Visual Using, "the visual-first explainer" | `mist-board-style` |
-| Documentary Red, "the documentary style", "the On failure reel" | `documentary-red-style` |
+| Documentary Red, "the documentary style", "paper, black and red", "the On failure reel" | `documentary-red-style` |
 | Night Terminal, "faceless tech documentary" (9:16) | `night-terminal-style` |
 | Telepathy, Telepath UI | `telepathy-style` |
-| Studio, or a walkthrough with no style named | [docs/studio-walkthrough.md](docs/studio-walkthrough.md) |
-| Night Desk, Typecraft, herdr, a darker, punchier dev review | `night-desk-style` |
-| Riley, Riley Brown, Desk Notes, a bright, friendly AI-tool video | `riley-style` |
+| Studio, "my favorite long-form style", or a walkthrough with no style named | [docs/studio-walkthrough.md](docs/studio-walkthrough.md) |
+| Night Desk, Typecraft, herdr, "the dark dev review look", a darker, punchier long form | `night-desk-style` |
+| Riley, Riley Brown, "like Riley's videos", Desk Notes, a bright, friendly AI-tool video | `riley-style` |
 | Sam Witteveen, Midnight Board, "the dark board", a faceless narrated 16:9 explainer | `witteveen-style` |
 | Screen Share, Light Stage, Paper Podcast, Paper Explainer | the README's **Long-form styles** gallery |
 | Hand drawn, doodle explainer, whiteboard, chalkboard, Vox, 3Blue1Brown, manim, animated explainer | `hand-drawn-style` |
-| Huashu, "a painting that moves" | `huashu-art-motion-style` |
-| anidoodle, art that draws itself | `anidoodle-style` |
+| Huashu, "the moving paintings style", "a painting that moves" | `huashu-art-motion-style` |
+| anidoodle, "hand-drawn that draws itself" | `anidoodle-style` |
 | "Animated shorts", "cartoon short", claude-animated-shorts | `animated-shorts-style` |
-| Visuals look basic, premium screenshots, torn paper (on top of the current style) | `premium-paper-cards` |
+| Visuals look "basic", "premium visuals" or screenshots, torn paper, "look cool" (on top of the current style) | `premium-paper-cards` |
 | Avatar, digital twin, "make me say X" | `avatar-video` |
 | Match cut, image burst, a more intense opener | `match-cut-intro` |
-| A podcast or two-person conversation | `podcast-clips` |
+| A podcast or two-person conversation, "reels from this podcast" | `podcast-clips` |
 | Any thumbnail | `viral-thumbnail-formats` |
 
 ## Picking a style

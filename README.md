@@ -360,7 +360,7 @@ Full spec and kit: [.claude/skills/rpn-style/SKILL.md](.claude/skills/rpn-style/
 
 ### Fast RPN reel (`/fast`)
 
-The pixel variant, built in about 12 minutes from the newest sister reel's scripts (first used on IMG_1805, Nov 23, 2026). It keeps a 4–5 word opening title on its own FCPXML lane, a match-cut burst at about 2 s, 2–4 key visuals (the page that proves the claim, a number card, a logo card) and full face with captions everywhere else. Each reel gets a new accent and a seam tied to its topic. Workflow and kit: [.claude/skills/fast-rpn/SKILL.md](.claude/skills/fast-rpn/SKILL.md). It looks like the RPN screenshot above.
+The pixel variant, built in about 12 minutes from the newest sister reel's scripts (first used on IMG_1805, Nov 23, 2026). It keeps a 4–5 word opening title on its own FCPXML lane, a match-cut burst at about 2 s, 2–4 key visuals (the page that proves the claim, a number card, a logo card) and full face with captions everywhere else. New reels use one green accent, a continuing series keeps its own, and the seam is tied to the topic. Workflow and kit: [.claude/skills/fast-rpn/SKILL.md](.claude/skills/fast-rpn/SKILL.md). It looks like the RPN screenshot above.
 
 ## Alternative style: Graph Paper (from a reference reel)
 

@@ -30,7 +30,7 @@ Built in `videos/msft-outage/rpn/` from a 1:34 take, cut to a 60.7 s reel. It ke
 
 Use this table to continue a series. A new RPN reel starts from the one restrained green accent in **Harnoor’s RPN preference**, unless he asks for its own look.
 
-Each RPN-pixel series gets its **own accent and seam**, so no two read as the same template and none reads as RPN's terminal green:
+Until Dec 27, 2026, each RPN-pixel series got its **own accent and seam**, so no two read as the same template. Those series keep them:
 
 | Series | Accent | Seam | Twist |
 |---|---|---|---|

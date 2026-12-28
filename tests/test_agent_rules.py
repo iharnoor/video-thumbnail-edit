@@ -3,7 +3,31 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RULES = ROOT / 'AGENTS.md'
+LINK = re.compile(r'\]\((?!https?:|mailto:)([^)#\s]*)(?:#([^)\s]+))?\)')
 LIMIT = 28 * 1024   # Codex stops reading at 32 KiB (project_doc_max_bytes); keep room for the next lesson
+
+
+def anchors(path):
+    """GitHub's heading anchors for a Markdown file, plus explicit id="..." anchors."""
+    text = re.sub(r'(?ms)^```.*?^```', '', path.read_text())
+    found, seen = set(re.findall(r'(?:id|name)="([^"]+)"', text)), {}
+    for h in re.findall(r'(?m)^#{1,6} +(.+?) *#*$', text):
+        h = re.sub(r'<[^>]+>', '', re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', h)).strip().lower()
+        slug = re.sub(r'[^\w\- ]', '', h).replace(' ', '-')
+        n = seen.get(slug, 0)
+        seen[slug] = n + 1
+        found.add(f'{slug}-{n}' if n else slug)
+    return found
+
+
+def broken_links(files):
+    bad = []
+    for f in files:
+        for link, anchor in LINK.findall(f.read_text()):
+            target = f.parent / link.replace('%20', ' ') if link else f
+            if not target.exists() or (anchor and target.suffix == '.md' and anchor not in anchors(target)):
+                bad.append(f'{f.relative_to(ROOT)}: {link}#{anchor}' if anchor else f'{f.relative_to(ROOT)}: {link}')
+    return bad
 
 
 class AgentRules(unittest.TestCase):
@@ -21,9 +45,7 @@ class AgentRules(unittest.TestCase):
         text = RULES.read_text()
         for f in (ROOT / 'docs/rules').glob('*.md'):
             self.assertIn(f'docs/rules/{f.name}', text)
-        for f in [RULES, *(ROOT / 'docs/rules').glob('*.md')]:
-            for link in re.findall(r'\]\((?!https?:|#|mailto:)([^)#]+)', f.read_text()):
-                self.assertTrue((f.parent / link.replace('%20', ' ')).exists(), f'{f.name}: {link}')
+        self.assertEqual(broken_links([ROOT / 'README.md', RULES, *(ROOT / 'docs/rules').glob('*.md')]), [])
 
 
 class Skills(unittest.TestCase):
@@ -47,15 +69,28 @@ class Skills(unittest.TestCase):
             self.assertLess(len(line), 500, f'{name}: keep the description to when to use it')
             self.assertRegex(line, r'\bUse (only )?(when|for)\b', name)
 
-    def test_every_skill_is_in_the_routing_files(self):
-        rules = RULES.read_text()
-        for name in self.skills:
-            self.assertIn(name, rules, f'add {name} to "Which skill to load" in AGENTS.md')
+    def routing_rows(self):
+        table = RULES.read_text().split('## Which skill to load', 1)[1].split('\n## ', 1)[0]
+        return [line for line in table.splitlines() if line.startswith('|')]
+
+    def test_every_skill_is_in_the_routing_table(self):
+        listed = set(re.findall(r'`([a-z0-9-]+)`', '\n'.join(self.routing_rows())))
+        # /detailed is a quality pass on top of any style, so it sits in the "When | Read" table instead.
+        self.assertIn('.claude/skills/detailed/SKILL.md', RULES.read_text())
+        self.assertEqual(set(self.skills) - {'detailed'} - listed, set())
+
+    def test_phrases_in_descriptions_are_in_the_routing_table(self):
+        """Tools that don't list skills only see the table, so it needs the same quoted phrases."""
+        rows, missing = self.routing_rows(), []
+        for name, text in self.skills.items():
+            row = ' '.join(r for r in rows if f'`{name}`' in r).lower().replace('-', ' ')
+            when = re.search(r'(?m)^description: (.*)$', text).group(1).split('. ')[0]   # first sentence: the triggers
+            missing += [f'{name}: {q}' for q in re.findall(r'"([^"]+)"', when.replace("''", "'"))
+                        if name != 'detailed' and re.sub(r'^the | (style|look)$', '', q.lower().replace('-', ' ')) not in row]
+        self.assertEqual(missing, [])
 
     def test_links_in_skills_resolve(self):
-        for f in (ROOT / '.claude/skills').glob('*/**/*.md'):
-            for link in re.findall(r'\]\((?!https?:|#|mailto:)([^)#\s]+)', f.read_text()):
-                self.assertTrue((f.parent / link.replace('%20', ' ')).exists(), f'{f.parent.name}/{f.name}: {link}')
+        self.assertEqual(broken_links((ROOT / '.claude/skills').glob('*/**/*.md')), [])
 
 
 if __name__ == '__main__':
