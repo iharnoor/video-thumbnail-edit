@@ -15,7 +15,7 @@ description: 'Use only when Harnoor names anidoodle, "the doodle style", "hand-d
 
 ## When to use it
 
-- **By name only.** Harnoor asks for anidoodle, "the doodle style", a drawing timelapse or "hand-drawn that draws itself". Or the outside-styles step in AGENTS.md suggests it and he picks it.
+- **By name only.** Harnoor asks for anidoodle, "the doodle style", a drawing timelapse or "hand-drawn that draws itself". Or the outside-styles step in [docs/rules/styles.md](../../../docs/rules/styles.md) suggests it and he picks it.
 - **Good fits:** a "how it works" beat drawn as a chalkboard or blueprint; a full-screen board where an idea sketches itself while he explains it; a small alpha sticker (an object drawing itself) in the chest band; a 9:16 launch-style film for one of his builds.
 - **Bad fits:** proof beats. Real pages, posts, apps and products always get the real capture.
 - Pick one of the 32 styles per piece (its `references/styles.md` has a guide for choosing one) and keep it for the whole video.

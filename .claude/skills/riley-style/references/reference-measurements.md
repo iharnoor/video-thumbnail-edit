@@ -15,7 +15,7 @@ Part of the `riley-style` skill. These are measurements of Riley Brown's video. 
 | Face returns | **One**, at 2:35 for 5.4 s, when he points at the real computers in the room. It uses a second, closer side angle. |
 | Outro | About 40 s, on the demo page with the face card. He never returns to a full-screen face. He recaps, asks for a subscribe, then plugs his own project while showing it. |
 | Speech | 188 words per minute. Only 13 gaps over 1 s. The longest (2–7 s) are him waiting for the agent to answer, left in. |
-| Sound | No music or SFX under the body: the non-voice stem sits at −78 dB. The hook has a quiet pulsing bed about 26 dB under the voice, out 2 s before the first demo (see **Sound and grade**). |
+| Sound | No music or SFX under the body: the non-voice stem sits at −78 dB. The hook has a quiet pulsing bed about 26 dB under the voice, out 2 s before the first demo (see **Sound and grade** in `SKILL.md`). |
 | Page layout | At 1920 wide: card x 33–1665, y 81–998; face card x 1685–1895, y 383–698; 24 px bar; dots every 45 px. This matches the first pass. The same wide layout is used for the phone, the desktop app, the browser and the sketch board. |
 
 ### The techniques

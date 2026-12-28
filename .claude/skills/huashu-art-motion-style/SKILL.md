@@ -18,7 +18,7 @@ Gallery frames: [styles/screenshots/huashu-art-motion-9x16.jpg](../../../styles/
 
 ## When to use it
 
-- **By name only.** Harnoor asks for Huashu, huashu art motion, "moving paintings" or "the art history style". Or the outside-styles step in AGENTS.md suggests it and he picks it.
+- **By name only.** Harnoor asks for Huashu, huashu art motion, "moving paintings" or "the art history style". Or the outside-styles step in [docs/rules/styles.md](../../../docs/rules/styles.md) suggests it and he picks it.
 - **Good fits:** an art, history or "through the ages" beat; a 3–8 s full-screen board where one idea becomes a painting; a transition between sections that changes the era; a whiteboard or kinetic-type explainer clip when the house style has no drawn version.
 - **Bad fits:** proof beats. Real pages, posts, apps and products always get the real capture, never a painting of them.
 - Use one recipe per piece unless Harnoor asks to mix them. The exception is a deliberate "through the eras" sequence.

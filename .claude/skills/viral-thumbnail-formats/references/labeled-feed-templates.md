@@ -32,7 +32,7 @@ The reference is Ali Abdaal's "Boring, but it works" thumbnail. Layout only. Nev
 
 - **When to pick it.** A system shown as two UI proof cards: a checklist and a tracker.
 - **Backdrop.** Dark moody studio. Centred presenter.
-- **Type.** Full-width white serif across the top, one red accent word.
+- **Type.** Full-width white serif across the top, all words white. One key word gets a thick tomato-red bar behind its lower half.
 - **Cards.** Two tilted floating cards, one on each side of him. Build them from his video.
 
 ## Minimal Studio Statement · for consideration

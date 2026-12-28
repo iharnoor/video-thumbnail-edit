@@ -1,10 +1,10 @@
-import re, unittest
+import os, re, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RULES = ROOT / 'AGENTS.md'
 LINK = re.compile(r'\]\((?!https?:|mailto:)([^)#\s]*)(?:#([^)\s]+))?\)')
-LIMIT = 28 * 1024   # Codex stops reading at 32 KiB (project_doc_max_bytes); keep room for the next lesson
+LIMIT = 24_000   # Antigravity cuts rule files and SKILL.md here; Codex stops reading AGENTS.md at 32 KiB
 
 
 def anchors(path):
@@ -31,9 +31,11 @@ def broken_links(files):
 
 
 class AgentRules(unittest.TestCase):
-    def test_file_fits_the_codex_budget(self):
-        size = len(RULES.read_bytes())
-        self.assertLess(size, LIMIT, f'AGENTS.md is {size} bytes. Move job-specific rules to docs/rules/.')
+    def test_rule_files_are_not_cut_short(self):
+        for f in (RULES, *(ROOT / 'docs/rules').glob('*.md')):
+            size = len(f.read_bytes())
+            self.assertLess(size, LIMIT, f'{f.name} is {size} bytes. Move job-specific rules to another docs/rules/ file.')
+        self.assertIn('24,000 bytes', RULES.read_text())
 
     def test_rules_he_repeats_come_early(self):
         head = RULES.read_bytes()[:12 * 1024].decode(errors='ignore')
@@ -49,17 +51,17 @@ class AgentRules(unittest.TestCase):
 
 
 class Skills(unittest.TestCase):
-    """Limits: Antigravity cuts SKILL.md at 24,000 bytes. Codex and Claude shorten long skill lists."""
+    """Codex and Claude shorten long skill lists, so descriptions stay short."""
 
     def setUp(self):
         self.skills = {p.parent.name: p.read_text() for p in (ROOT / '.claude/skills').glob('*/SKILL.md')}
 
     def test_every_tool_finds_the_same_skills(self):
-        self.assertEqual((ROOT / '.agents/skills').resolve(), (ROOT / '.claude/skills').resolve())
+        self.assertEqual(os.readlink(ROOT / '.agents/skills'), '../.claude/skills')   # relative, so it works in every clone
 
     def test_skill_files_are_not_cut_short(self):
         for name, text in self.skills.items():
-            self.assertLess(len(text.encode()), 24_000, f'{name}: move detail to its references/ folder')
+            self.assertLess(len(text.encode()), LIMIT, f'{name}: move detail to its references/ folder')
 
     def test_descriptions_are_short_and_say_when(self):
         for name, text in self.skills.items():
@@ -68,6 +70,8 @@ class Skills(unittest.TestCase):
             line = re.search(r'(?m)^description: (.*)$', front).group(1)
             self.assertLess(len(line), 500, f'{name}: keep the description to when to use it')
             self.assertRegex(line, r'\bUse (only )?(when|for)\b', name)
+            if line[0] not in '\'"':
+                self.assertNotRegex(line, r': | #', f'{name}: quote the description or the YAML breaks')
 
     def routing_rows(self):
         table = RULES.read_text().split('## Which skill to load', 1)[1].split('\n## ', 1)[0]
@@ -88,6 +92,10 @@ class Skills(unittest.TestCase):
             missing += [f'{name}: {q}' for q in re.findall(r'"([^"]+)"', when.replace("''", "'"))
                         if name != 'detailed' and re.sub(r'^the | (style|look)$', '', q.lower().replace('-', ' ')) not in row]
         self.assertEqual(missing, [])
+
+    def test_skills_point_to_where_the_outside_styles_rule_lives(self):
+        for name, text in self.skills.items():
+            self.assertNotIn('outside-styles step in AGENTS.md', text, name)
 
     def test_links_in_skills_resolve(self):
         self.assertEqual(broken_links((ROOT / '.claude/skills').glob('*/**/*.md')), [])
