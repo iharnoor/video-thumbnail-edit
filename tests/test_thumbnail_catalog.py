@@ -48,6 +48,7 @@ NEW_SLUGS = (
     'using-it-wrong-app-tiles',
     'radar-chart-two-words',
     'glowing-eye-closeup-confession',
+    'held-phone-face-screen-price',
 )
 
 

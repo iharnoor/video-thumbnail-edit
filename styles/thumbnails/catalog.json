@@ -1807,6 +1807,49 @@
       },
       "notes": "Identified from a feed still that had a 15:48 badge. The saved reference is the public 1280×720 YouTube thumbnail. Distinct from confession-underline-laptop.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "held-phone-face-screen-price",
+      "label": "Held Phone Face Screen + Price",
+      "status": "for-consideration",
+      "aliases": [
+        "Held Phone Face Screen + Price",
+        "Held Phone Face Screen",
+        "Face on the Phone Screen"
+      ],
+      "readme": "styles/thumbnails/held-phone-face-screen-price/README.md",
+      "reference": "styles/thumbnails/held-phone-face-screen-price/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Held Phone Face Screen + Price · for consideration",
+      "related": [
+        "held-icon-purple-pill",
+        "mystery-object"
+      ],
+      "source": {
+        "creator": "Nothing and Carl Pei",
+        "title": "Nothing CEO Reviews iPhone Duo",
+        "url": "https://www.youtube.com/watch?v=LbeQAMkuVd0",
+        "on_image": "IT'S LIKE $2000..."
+      },
+      "use_when": [
+        "A price shock or skeptical product take, with a held foldable and the face on the open screen",
+        "Two hands hold an open phone toward the camera, a black top banner, a white lead-in, and a red price"
+      ],
+      "triggers": [
+        "held-phone-face-screen-price",
+        "Held Phone Face Screen + Price",
+        "held phone thumbnail",
+        "face on the phone screen",
+        "it's like $2000"
+      ],
+      "layout": {
+        "background": "soft white radial field",
+        "face": "deadpan and skeptical, filling the right-hand screen of the open phone",
+        "headline": "black top banner, white lead-in, red price",
+        "devices": "two hands holding an open foldable, back on the left, face on the right screen"
+      },
+      "notes": "Identified from a feed still that had a 9:02 badge. The saved reference is the public 1280×720 YouTube thumbnail. Distinct from held-icon-purple-pill.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }
