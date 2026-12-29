@@ -11,7 +11,7 @@ Load this skill when Harnoor asks for a viral thumbnail, a YouTube thumbnail, a 
 
 **All templates on one page:** [styles/thumbnails/README.md](../../../styles/thumbnails/README.md).
 
-**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`, `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, `peeling-app-icon-reveal`, `pointing-stacked-boxes`, `ripped-newspaper-banner`, `dual-portrait-center-statement`, `whiteboard-wall-yellow-punch`, `start-using-this-logo-chain`, `corkboard-pinned-sign`, `glow-node-graph-caption`, `desk-laptop-arrow-banner`, `copy-him-guest-box`, `confession-underline-laptop`, `edit-for-zero-stat-card`, `giant-word-behind-tired`, `held-icon-purple-pill`, `feels-illegal-dual-icons`, `giant-play-button-confetti`, and `holy-sht-sparkle-icon`.
+**Pick from the catalog first.** Scan [styles/thumbnails/catalog.json](../../../styles/thumbnails/catalog.json). Match the video's point, or the slug Harnoor named, to a template `id`. Then open that template's `readme` and `reference`. The catalog covers the 11 viral formats, Rising Curve, Dark Statement, Split Serif, Podcast Trio Banner, and the labeled feed templates: `whiteboard-doodle-split`, `whiteboard-framework-brand`, `floating-ui-cards-serif`, `minimal-studio-statement`, `highlight-pill-hockey-stick`, `overwhelmed-floating-icons`, `dark-icon-pile-stamp`, `code-wall-puzzled-logos`, `crash-chart-slashed-logos`, `dark-tech-collage-underline`, `split-salary-bridge`, `podcast-dual-logo-row`, `github-repo-peeking-subject`, `peeling-app-icon-reveal`, `pointing-stacked-boxes`, `ripped-newspaper-banner`, `dual-portrait-center-statement`, `whiteboard-wall-yellow-punch`, `start-using-this-logo-chain`, `corkboard-pinned-sign`, `glow-node-graph-caption`, `desk-laptop-arrow-banner`, `copy-him-guest-box`, `confession-underline-laptop`, `edit-for-zero-stat-card`, `giant-word-behind-tired`, `held-icon-purple-pill`, `feels-illegal-dual-icons`, `giant-play-button-confetti`, `holy-sht-sparkle-icon`, `evidence-board-taped-mouth`, `shout-over-logo-reaction`, `timeline-pixelated-reveal`, `mirrored-engraving-serif-line`, `using-it-wrong-app-tiles`, and `radar-chart-two-words`.
 
 The format stills and the Excalidraw board live in [styles/thumbnails/viral-formats/](../../../styles/thumbnails/viral-formats/). They are third-party layout examples. They are not Harnoor's thumbnails, and the faces in them are not his.
 
@@ -64,13 +64,13 @@ A style learned from a creator gives the structure. His thumbnail uses his palet
 | Canvas | **16:9, 1280×720**, sRGB. YouTube thumbnail references are this size, and so is the file he ships. Design there first. |
 | File | JPG under 2 MB. A 1920×1080 PNG only if he asks for a larger master. Same layout, scaled. |
 | Read test | The idea has to land at **160 px** wide (the sidebar). If it doesn't, remove a word or a device. |
-| Words | **6 words** on the image at most, besides numbers, years, a one-word source credit, and the one-word rank labels on Levels. The Levels bottom title still counts toward the six. |
-| Type sizes | Three only, and every size in a recipe sits in one of these bands. **Display** 96–150 px (the shout). **Secondary** 48–80 px (titles, years, captions, rank numbers). **Labels** 14–36 px (roles, diagram words, a quiet corner title, a source line). |
-| Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, when the format asks for it, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). Three formats use a serif headline with no outline instead: Split Serif and Floating UI Cards + Top Serif in white, Whiteboard Framework + Brand Header for its navy header. Use Playfair Display, or Instrument Serif. |
-| Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. A labeled template's Typography and colour table replaces this row. |
-| Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. A labeled template's Typography and colour table replaces this row. |
+| Words | **6 words** on the image at most, besides numbers, years, a one-word source credit, the one-word rank labels on Levels, and small labels a template's table lists. The Levels bottom title still counts toward the six. Ideas: [Thumbnail words](../../../styles/thumbnails/thumbnail-words.md). |
+| Type sizes | Three bands unless a template's table says otherwise. **Display** 96–150 px (the shout). **Secondary** 48–80 px (titles, years, captions, rank numbers). **Labels** 14–36 px (roles, diagram words, a quiet corner title, a source line). |
+| Type | Poppins ExtraBold (`fonts/poppins/Poppins-ExtraBold.ttf`). Poppins Black when a single word has to shout. One italic word, if asked for, is Playfair Display Italic (`fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf`). Serif headlines have no outline: Split Serif, Floating UI Cards + Top Serif and Mirrored Engravings in white, Whiteboard Framework + Brand Header in navy. Use Playfair Display, or Instrument Serif. |
+| Accent | One. Sticky yellow `#FFE066` (ink on it `#221E1C`), sky `#7CC6FF` on a dark field, or tomato `#FF5D4A` for a single CTA block. A labeled template's Typography and colour table overrides every type, size, accent and field rule in this file. |
+| Field | Dark formats use `#0E0E0E`. Light formats use `#FFFFFF`. White type is `#FFFFFF`. |
 | Margin | 40 px. Nothing important in the bottom-right **200×80**, where a duration chip sits on some YouTube surfaces. |
-| Face | Harnoor's face, from `styles/thumbnails/harnoor-faces/`. Type sits beside the face or in a band that clears the eyes and mouth. It never crosses them. |
+| Face | Harnoor's face, from `styles/thumbnails/harnoor-faces/`. Type sits beside the face or in a band that clears the eyes and mouth. It never crosses them, except the mouth tape in `evidence-board-taped-mouth`. |
 | Chrome | No logo lockup, no fake player, no "NEW" badge, no duration chip, unless that format's recipe lists it. |
 
 Pick one format for the thumbnail. Combine Them is the only mix, and it takes three devices at most.
@@ -115,6 +115,12 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | Desk laptop, arrow, orange highlight banner | Desk Laptop + Arrow + Highlight Banner |
 | Copy-this-builder, guest left, orange HIM box | Copy Him Guest + Orange Box |
 | Confession line, orange underline, laptop arrow | Confession Underline + Laptop Arrow |
+| Case against one tool, taped mouth, evidence board | Evidence Board + Taped Mouth Word |
+| Strong opinion on one company, shout above its logo | Two-Line Shout + Logo + Side Reaction |
+| Next step in a known history, pixelated reveal | Timeline + Pixelated Reveal + Shocked Face |
+| Calm mind or habit explainer, mirrored engravings | Mirrored Engravings + Lowercase Serif Line |
+| You're using these tools wrong, labelled app tiles | You're Using It Wrong + App Tiles + Laptop |
+| Trade-off or skill profile, radar chart | Radar Chart + Two-Word Hook |
 | Approved white tutorial pair, right-facing portrait | Rising Curve |
 
 ## 1 — Minimal
@@ -235,7 +241,7 @@ Still-image rules only. The shared checklist is in the README's [What makes it p
 
 - **One accent, three sizes.** The bands in Shared build are the whole scale. One accent colour for the whole thumbnail.
 - **Readable small.** It has to land at 160 px wide. If it doesn't, remove a word or a device before shrinking the type out of its band.
-- **Type clears the face.** Words sit beside the face or in a band that clears the eyes and mouth.
+- **Type clears the face.** Follow the Face row in Shared build.
 - **The real thing when he names it.** A chart or a window is the real page or a drawn chart in this layout, not a screenshot of someone else's thumbnail.
 - **His line, his photo.** Harnoor's face, from `harnoor-faces/`. The Gaudet titles and faces stay in the viral-formats folder. The Split Serif face and line stay in `styles/thumbnails/split-serif/`. The Podcast Trio Banner faces and line stay in `styles/thumbnails/podcast-trio-banner/`. The labeled feed faces and lines stay in their own folders.
 - **The file is the end frame.** 1280×720, nothing important in the bottom-right 200×80. No fake duration chip on his file. On older reference stills a small duration badge may remain, because cropping it off would break 16:9.

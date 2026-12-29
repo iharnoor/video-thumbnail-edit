@@ -1508,6 +1508,262 @@
       },
       "notes": "Identified from a feed still that had a 15:17 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "evidence-board-taped-mouth",
+      "label": "Evidence Board + Taped Mouth Word",
+      "status": "for-consideration",
+      "aliases": [
+        "Evidence Board + Taped Mouth Word",
+        "Evidence Board Taped Mouth",
+        "Taped Mouth"
+      ],
+      "readme": "styles/thumbnails/evidence-board-taped-mouth/README.md",
+      "reference": "styles/thumbnails/evidence-board-taped-mouth/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Evidence Board + Taped Mouth Word · for consideration",
+      "related": [
+        "corkboard-pinned-sign"
+      ],
+      "source": {
+        "creator": "Theo - t3.gg",
+        "title": "The Case Against SSH",
+        "url": "https://www.youtube.com/watch?v=iG5mGnMM0zc",
+        "on_image": "SSH"
+      },
+      "use_when": [
+        "A case against one tool, protocol or company, or something people aren't supposed to say",
+        "A centred, worried close-up with one word on black tape over the mouth, in front of an evidence board"
+      ],
+      "triggers": [
+        "evidence-board-taped-mouth",
+        "Evidence Board + Taped Mouth Word",
+        "evidence board thumbnail",
+        "taped mouth thumbnail",
+        "detective board",
+        "case against"
+      ],
+      "layout": {
+        "background": "evidence corkboard with crumpled papers, yellow sticky notes, push pins and red string",
+        "face": "centred tight close-up, worried, looking at the camera",
+        "headline": "one short white caps word on black tape over the mouth",
+        "devices": "black line icons on pinned papers, two or three sticky-note labels, red string between pins"
+      },
+      "notes": "Saved from the feed screenshot, because YouTube's public still for this video is a different thumbnail. The crop drops the progress bar, and the 22:00 badge and corners are patched. The tape covers the mouth on purpose; the eyes stay clear.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "shout-over-logo-reaction",
+      "label": "Two-Line Shout + Logo + Side Reaction",
+      "status": "for-consideration",
+      "aliases": [
+        "Two-Line Shout + Logo + Side Reaction",
+        "Two-Line Shout + Logo",
+        "Shout Over Logo"
+      ],
+      "readme": "styles/thumbnails/shout-over-logo-reaction/README.md",
+      "reference": "styles/thumbnails/shout-over-logo-reaction/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Two-Line Shout + Logo + Side Reaction · for consideration",
+      "related": [
+        "minimal-studio-statement"
+      ],
+      "source": {
+        "creator": "Theo - t3.gg",
+        "title": "Anthropic is being weird again...",
+        "url": "https://www.youtube.com/watch?v=1O_OzyG6AuQ",
+        "on_image": "THEY HAVE TO STOP"
+      },
+      "use_when": [
+        "A strong opinion about one company or product, with a two-line shout above its logo",
+        "A white field, one large flat logo and an uneasy face on the right"
+      ],
+      "triggers": [
+        "shout-over-logo-reaction",
+        "Two-Line Shout + Logo + Side Reaction",
+        "shout over logo thumbnail",
+        "they have to stop thumbnail",
+        "one logo reaction"
+      ],
+      "layout": {
+        "background": "plain white",
+        "face": "large, on the right, uneasy side glance at the camera, dark shirt",
+        "headline": "two black heavy caps lines, the second about three times taller",
+        "devices": "one large flat brand logo centred under the headline"
+      },
+      "notes": "Identified from a feed still that had a 23:54 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "timeline-pixelated-reveal",
+      "label": "Timeline + Pixelated Reveal + Shocked Face",
+      "status": "for-consideration",
+      "aliases": [
+        "Timeline + Pixelated Reveal + Shocked Face",
+        "Timeline + Pixelated Reveal",
+        "Timeline Reveal"
+      ],
+      "readme": "styles/thumbnails/timeline-pixelated-reveal/README.md",
+      "reference": "styles/thumbnails/timeline-pixelated-reveal/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Timeline + Pixelated Reveal + Shocked Face · for consideration",
+      "related": [
+        "mystery-object"
+      ],
+      "source": {
+        "creator": "Theo - t3.gg",
+        "title": "This Might Change Computers Forever",
+        "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I",
+        "on_image": "1980 · 2017 · 2026"
+      },
+      "use_when": [
+        "A new thing presented as the next step in a history the viewer knows",
+        "A white field with three dated icons on a timeline, the newest one pixelated, and a shocked face on the right"
+      ],
+      "triggers": [
+        "timeline-pixelated-reveal",
+        "Timeline + Pixelated Reveal + Shocked Face",
+        "timeline thumbnail",
+        "pixelated reveal",
+        "blurred icon timeline",
+        "then and now icons"
+      ],
+      "layout": {
+        "background": "plain white",
+        "face": "large, on the right, open-mouthed, head turned toward the timeline",
+        "headline": "no headline; three black years under a timeline",
+        "devices": "three icons growing left to right, the last one pixelated, on a thick black line with ticks"
+      },
+      "notes": "Identified from a feed still that had a 25:09 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "mirrored-engraving-serif-line",
+      "label": "Mirrored Engravings + Lowercase Serif Line",
+      "status": "for-consideration",
+      "aliases": [
+        "Mirrored Engravings + Lowercase Serif Line",
+        "Mirrored Engravings",
+        "Two Brains"
+      ],
+      "readme": "styles/thumbnails/mirrored-engraving-serif-line/README.md",
+      "reference": "styles/thumbnails/mirrored-engraving-serif-line/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Mirrored Engravings + Lowercase Serif Line · for consideration",
+      "related": [
+        "split-serif"
+      ],
+      "source": {
+        "creator": "Olga Loiek",
+        "title": "I DREAM BIG BUT DO NOTHING. the neuroscience behind why & how to fix",
+        "url": "https://www.youtube.com/watch?v=tnVI3AFWPJw",
+        "on_image": "this is how you finally start."
+      },
+      "use_when": [
+        "A calm why-and-how explainer about the mind, habits or the body",
+        "A centred smiling creator in a real room, one engraving mirrored on both sides, and a lowercase serif line across the top"
+      ],
+      "triggers": [
+        "mirrored-engraving-serif-line",
+        "Mirrored Engravings + Lowercase Serif Line",
+        "two brains thumbnail",
+        "mirrored engraving",
+        "this is how you finally start thumbnail"
+      ],
+      "layout": {
+        "background": "his real room, softly blurred",
+        "face": "centred, small warm smile, eyes on the camera",
+        "headline": "one lowercase white serif line across the top, ending in a full stop",
+        "devices": "one black-and-white engraving, mirrored left and right of the head"
+      },
+      "notes": "Identified from a feed still that had a 9:45 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "using-it-wrong-app-tiles",
+      "label": "You're Using It Wrong + App Tiles + Laptop",
+      "status": "for-consideration",
+      "aliases": [
+        "You're Using It Wrong + App Tiles + Laptop",
+        "You're Using It Wrong",
+        "App Tiles + Laptop"
+      ],
+      "readme": "styles/thumbnails/using-it-wrong-app-tiles/README.md",
+      "reference": "styles/thumbnails/using-it-wrong-app-tiles/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "You're Using It Wrong + App Tiles + Laptop · for consideration",
+      "related": [
+        "overwhelmed-floating-icons",
+        "feels-illegal-dual-icons"
+      ],
+      "source": {
+        "creator": "Olga Loiek",
+        "title": "WHY SOME PEOPLE GET SMARTER WITH AI (and most get dumber)",
+        "url": "https://www.youtube.com/watch?v=Kj7BBIP_6_k",
+        "on_image": "you're using AI wrong"
+      },
+      "use_when": [
+        "A correction: most viewers use a familiar set of tools the wrong way",
+        "A deadpan creator on the left, a light-italic and heavy two-line hook, a tilted laptop, and labelled app tiles around the edges"
+      ],
+      "triggers": [
+        "using-it-wrong-app-tiles",
+        "You're Using It Wrong + App Tiles + Laptop",
+        "you're using ai wrong thumbnail",
+        "using it wrong",
+        "labelled app tiles"
+      ],
+      "layout": {
+        "background": "his real room, heavily blurred, warm grey",
+        "face": "large, on the left, deadpan, eyes on the camera",
+        "headline": "a light italic lead-in over one heavy lowercase punch word, both white",
+        "devices": "one tilted laptop with a real screen, and four labelled app tiles with a soft white glow"
+      },
+      "notes": "Identified from a feed still that had a 13:42 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "radar-chart-two-words",
+      "label": "Radar Chart + Two-Word Hook",
+      "status": "for-consideration",
+      "aliases": [
+        "Radar Chart + Two-Word Hook",
+        "Radar Chart",
+        "Spider Chart"
+      ],
+      "readme": "styles/thumbnails/radar-chart-two-words/README.md",
+      "reference": "styles/thumbnails/radar-chart-two-words/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Radar Chart + Two-Word Hook · for consideration",
+      "related": [
+        "visual-graph",
+        "highlight-pill-hockey-stick"
+      ],
+      "source": {
+        "creator": "Alex Hormozi",
+        "title": "How to Achieve More in 1 Week than Most People Do in 24 Months",
+        "url": "https://www.youtube.com/watch?v=rRI0iH-cpjg",
+        "on_image": "go fast"
+      },
+      "use_when": [
+        "A trade-off or skill profile where one trait beats the others",
+        "A calm creator on the left and a glowing hand-drawn radar chart on a dark board, with a two-word hook and a white arrow to the winning trait"
+      ],
+      "triggers": [
+        "radar-chart-two-words",
+        "Radar Chart + Two-Word Hook",
+        "radar chart thumbnail",
+        "spider chart thumbnail",
+        "go fast thumbnail"
+      ],
+      "layout": {
+        "background": "his real room on the left, fading into a dark chalkboard on the right",
+        "face": "large, on the left, calm and serious, eyes on the camera",
+        "headline": "two heavy lowercase white words above the chart",
+        "devices": "one hand-drawn radar chart with three coloured shapes, one curved white arrow, faint chalk notes behind"
+      },
+      "notes": "Identified from a feed still that had a 15:47 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }

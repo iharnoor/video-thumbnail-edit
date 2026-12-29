@@ -28,7 +28,7 @@ Every thumbnail template in this repo, on one page. Built from [catalog.json](ca
 
 ![All {count} thumbnail templates](contact-sheet.jpg)
 
-Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
+Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference. For the line on the image, see [Thumbnail words](thumbnail-words.md).
 """
 
 OUTRO = """## Faces and finished thumbnails
