@@ -2,7 +2,7 @@
 
 Short lines that are working on YouTube thumbnails near Harnoor's topics. Pick the words here, then pick the layout from the [template gallery](README.md).
 
-Checked December 29, 2026. Each line was read off the thumbnail itself. **×** is that video's views divided by the median of the channel's recent uploads (about 200 for Theo, 90 for the others), so 3× means three times the channel's usual. It shows which thumbnails did well. It doesn't prove the words caused it, because the topic, title and face count too, and older videos have had longer to collect views.
+Checked December 29, 2026. Each line was read off the thumbnail itself. **×** is that video's views divided by the median of the channel's recent uploads (about 200 for Theo, 90 for the others), so 3× means three times the channel's usual. It shows which thumbnails did well. It doesn't prove the words caused it, because the topic, title and face count too, and older videos have had longer to collect views. Only each channel's top videos were checked, so a line's misses aren't shown.
 
 ## Start with these
 
@@ -12,7 +12,7 @@ These worked more than once, which is the best evidence here:
 - **HOLY SH*T**: three different channels
 - **COPY HIM**, and **JUST COPY ME** on another channel
 - **f*ck it, I'll tell you everything**: two different channels
-- **Don't Waste Time**: two videos on one channel
+- **Don't Waste (Your) Time**: two videos on one channel
 
 ## It's over / the rules changed
 
@@ -60,10 +60,10 @@ A tutorial, a workflow, or one person's method.
 | --- | --- |
 | **COPY HIM** | [Austin Marchese](https://www.youtube.com/watch?v=KWrsLqnB6vA) 433K, 19×<br>[Austin Marchese](https://www.youtube.com/watch?v=ZAe1nZKChfE) 264K, 12× |
 | **JUST COPY ME** | [Nate Herk](https://www.youtube.com/watch?v=HhZdNYI4pJs) 623K, 4.4× |
-| **TRY THIS** | [Austin Marchese](https://www.youtube.com/watch?v=qOvc9IUKEIc) 596K, 26× |
+| **TRY THIS** (small label under HOLY SH*T) | [Austin Marchese](https://www.youtube.com/watch?v=qOvc9IUKEIc) 596K, 26× |
 | **Read This** | [Maddy Zhang](https://www.youtube.com/watch?v=lfabLJ0zN-c) 134K, 4.2× |
-| **Watch this** | [Jeff Su](https://www.youtube.com/watch?v=ZXmbb5fPfgk) 936K, 2.8× |
-| **Start Here** | [Jeff Su](https://www.youtube.com/watch?v=EOmgC3-hznM) 1.8M, 5.5× |
+| **Watch this** (inside a mock app screen) | [Jeff Su](https://www.youtube.com/watch?v=ZXmbb5fPfgk) 936K, 2.8× |
+| **Start Here** (inside a mock app screen) | [Jeff Su](https://www.youtube.com/watch?v=EOmgC3-hznM) 1.8M, 5.5× |
 | **AUTOMATE EVERYTHING** | [Austin Marchese](https://www.youtube.com/watch?v=ktY1b2-OKRA) 102K, 4.5× |
 
 ## Stop / don't
@@ -102,8 +102,8 @@ A real before and after, with proof in the video.
 Harnoor's ideas and close variations. No winning thumbnail with these exact words was found in this check, so treat them as untested.
 
 - **This is bad.** Theo used "This is really bad…" as a [title](https://www.youtube.com/watch?v=4B4R2T4w7Kg) (200K views), with no such words on the image.
-- **It's worse than I thought.** Also a Theo [title](https://www.youtube.com/watch?v=5BrgFY5jIn4) (190K views).
-- **It finally happened.** Also a Theo [title](https://www.youtube.com/watch?v=4I3xRJ5xwtA) (287K views).
+- **It's worse than I thought.** Close to Theo's "It's so much worse than I thought…" [title](https://www.youtube.com/watch?v=5BrgFY5jIn4) (190K views).
+- **It finally happened.** A Theo [title](https://www.youtube.com/watch?v=4I3xRJ5xwtA) (287K views).
 - **I was wrong.** · **We're cooked.** · **Too late.** · **Not good.** · **Delete this.** · **It's back.** · **Nobody noticed.**
 
 ## How to use them
