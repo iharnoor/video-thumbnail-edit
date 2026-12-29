@@ -2,7 +2,7 @@
 
 Moved word for word from [AGENTS.md](../../AGENTS.md). The shared rules there still apply.
 
-**See every template on one page:** [styles/thumbnails/README.md](../../styles/thumbnails/README.md). It is built from `catalog.json`; how to add a template is at the bottom of it.
+**See every template on one page:** [styles/thumbnails/README.md](../../styles/thumbnails/README.md). It is built from `catalog.json`; how to add a template is at the bottom of it. For lines that are working, such as "It's over.", see [Thumbnail words](../../styles/thumbnails/thumbnail-words.md).
 
 - **Rising Curve thumbnails.** For Harnoor’s right-facing A/C style, use the [approved pair and code template](../../styles/thumbnails/rising-curve/README.md). Keep the portrait facing the copy and the tool logos unmirrored. Test time cost against a concrete beginner outcome with the same artwork. Record a winner only after an audience test.
 - **Dark Statement thumbnails (for consideration).** A dark room, his serious face on the right, one company logo and a short two-line sentence on the left. Suggest it for news and opinion videos, or use it when Harnoor names it: [reference and layout](../../styles/thumbnails/dark-statement/README.md). It isn’t approved or a default yet. The reference is another creator’s, so use Harnoor’s face and a new line.

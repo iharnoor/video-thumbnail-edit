@@ -28,7 +28,7 @@ Measured from the reference at 1280×720.
 | Part | Spec |
 | --- | --- |
 | Background | Plain white, `#FFFFFF`. |
-| Face | Cut-out on the right, large. Hair touches the top edge and the head starts at about x 845. Mouth open, eyes wide. |
+| Face | Cut-out on the right, large. Hair touches the top edge and the head starts at about x 845. Head turned toward the timeline, mouth open, eyes wide. |
 | Timeline | Thick near-black line at about y 478–490, running from the left edge to x 700, with a tick above it at each date: about x 122, 391 and 694. |
 | Icons | Sitting above the ticks and growing left to right: about 150×125 px, 172×172 px and 285×280 px. |
 | Pixelated icon | The newest and largest, in blocks of about 14 px, so its colour reads but its identity does not. |
@@ -41,7 +41,7 @@ Type sizes sit in the skill's shared bands unless this table says otherwise: Dis
 
 | Token | Value |
 | --- | --- |
-| Years | Montserrat Black or Poppins Black, about `#1A1A1C`, Secondary 56–80 px |
+| Years | Poppins Black (in `fonts/`) or Montserrat Black, about `#1A1A1C`, Secondary 56–80 px |
 | Headline | None. The icons carry the hook. |
 | Timeline | About `#1A1A1C`, 12 px thick |
 | Field | White, `#FFFFFF` |

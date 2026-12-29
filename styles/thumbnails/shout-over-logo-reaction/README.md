@@ -41,9 +41,9 @@ Type sizes sit in the skill's shared bands unless this table says otherwise: Dis
 
 | Token | Value |
 | --- | --- |
-| Headline | Montserrat Black or Poppins Black, `#000000`, caps, both lines the same width |
+| Headline | Poppins Black (in `fonts/`) or Montserrat Black, `#000000`, caps, both lines the same width |
 | Line 1 | Secondary, 60–80 px |
-| Line 2 | One punch word, about 185 px. This is larger than the shared Display band on purpose. |
+| Line 2 | One punch word, 185 px visible cap height, not font size. Fit both lines to their visible bounds. This is larger than the shared Display band on purpose. |
 | Field | White, `#FFFFFF` |
 | Accent | The logo's own brand colour, about `#DA7757` on the reference. This row replaces the shared Accent and Field colours. |
 
@@ -51,7 +51,7 @@ Type sizes sit in the skill's shared bands unless this table says otherwise: Dis
 
 **Face rule.** Every generated thumbnail MUST use Harnoor's face from `styles/thumbnails/harnoor-faces/`, never the sample creator's face from the reference still.
 
-- **Face:** his own, from [harnoor-faces](../harnoor-faces/), on the right. Start with `Concerned - Leather Jacket 01.png` or `Skeptical - Leather Jacket 01.png`. Never generate or change his expression. Don't mirror. Never paste a face from `reference.jpg`.
+- **Face:** his own, from [harnoor-faces](../harnoor-faces/), on the right. Start with `Skeptical - Leather Jacket 01.png`, with `Concerned - Leather Jacket 01.png` as the fallback. Never generate or change his expression. Don't mirror. Never paste a face from `reference.jpg`.
 - **Logo:** the real, current logo of the company his video is about, unaltered. One logo only.
 - **Line:** a new lead-in and punch word from his video. Don't reuse "THEY HAVE TO STOP". It has to be an opinion he states in the video, not an unproven claim about the company.
 - **Check:** the punch word, the logo and his expression should read at 160 px wide.

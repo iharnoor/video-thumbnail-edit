@@ -43,9 +43,9 @@ Type sizes sit in the skill's shared bands unless this table says otherwise: Dis
 | --- | --- |
 | Headline | Inter ExtraBold, lowercase, white, tight tracking, about 165 px font size, with a soft dark shadow. This is slightly larger than the shared Display band on purpose. |
 | Grid and arrow | White, 4–10 px, hand-drawn |
-| Accent | Blue about `#0A8CFF` with a glow, for the winning shape only. This row replaces the shared Accent colour. |
-| Other shapes | Orange about `#FF5A1F` and yellow about `#FFE60A`, no glow |
-| Field | Near-black board. This row replaces the shared Field colour. |
+| Accent | Blue about `#01ABFF` with a glow, for the winning shape only. This row replaces the shared Accent colour. |
+| Other shapes | Orange about `#FF5500` and yellow about `#F0D603`, no glow |
+| Field | Near-black board, about `#171312`. This row replaces the shared Field colour. |
 
 ## Making it Harnoor's
 
@@ -53,7 +53,7 @@ Type sizes sit in the skill's shared bands unless this table says otherwise: Dis
 
 - **Face:** his own, from [harnoor-faces](../harnoor-faces/), on the left. Start with `Neutral - Leather Jacket 04.png` or `Neutral - Leather Jacket 03.png`. Never generate or change his expression. Don't mirror. Never paste a face from `reference.jpg`.
 - **Chart:** the traits and shapes have to match what he says in the video. Do not present made-up scores as measured data.
-- **Chalk notes:** a few faint words or sketches from his own video, or none.
+- **Chalk notes:** a few faint words or sketches from his own video, or none. Keep them faint. They don't count toward the six words.
 - **Line:** a new two-word hook from his video. Don't reuse "go fast".
 - **Check:** the two words, the glowing shape and his expression should read at 160 px wide.
 

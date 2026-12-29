@@ -29,10 +29,10 @@ Measured from the reference at 1280×720.
 | --- | --- |
 | Background | Brown corkboard almost covered by crumpled white papers and strips of newsprint, slightly darker toward the edges. |
 | Face | Centred, tight, front-on. Hair touches the top edge, the head spans about x 380–930, and the eyes sit at about y 335. Raised, pinched brows, eyes on the camera. |
-| Tape | One strip of black duct tape with torn ends over the mouth, about 300×140 px at x 513–812, y 474–612. Wrinkles and a soft sheen follow the face. |
+| Tape | One strip of black duct tape with torn ends over the mouth, about 300×140 px at x 513–812, y 474–612. Wrinkles and a soft sheen follow the face. Fits three or four letters. For five or six, set the word at 96 px and widen the strip to about 360 px, still centred on the mouth and below the nose. Keep at least 25 px of tape on each side of the word. |
 | Headline | One white condensed caps word on the tape, about 105 px tall. "SSH" on the reference. |
 | Papers | Six to eight pinned sheets with one thick black line icon each: cursor, @, cloud upload, download, globe, envelope, gear, 404 window. |
-| Labels | Two or three yellow sticky notes and a few black marker captions, such as "COOKIE TRAIL" and "VPN". |
+| Labels | Two or three yellow sticky notes and a few black marker captions, such as "COOKIE TRAIL" and "VPN". At most four labels, one or two words each. They are texture and don't count toward the six words. |
 | String | Thin red string between push pins, running behind the head and never over the face. |
 | Wardrobe | Plain white shirt with a dark strap, so the black tape is the strongest contrast. |
 | Empty space | Keep the bottom-right 200×80 clear of crucial detail. YouTube's duration badge lands there. |
@@ -43,7 +43,7 @@ Type sizes sit in the skill's shared bands: Display 96–150 px, Secondary 48–
 
 | Token | Value |
 | --- | --- |
-| Headline | Anton or a similar heavy condensed sans, `#FFFFFF`, Display 96–120 px, caps, one word |
+| Headline | Anton or a similar heavy condensed sans (not in `fonts/`, so install one first), `#FFFFFF`, Display 96–120 px, caps, one word |
 | Tape | Black duct tape, about `#1A1A1A`, torn ends |
 | Labels | Handwritten marker caps, black, 24–36 px |
 | Field | Cork brown, about `#6B4423`, under white and newsprint papers |

@@ -28,7 +28,7 @@ Measured from the reference at 1280×720.
 | Part | Spec |
 | --- | --- |
 | Background | A real, lived-in room, softly blurred, in cool grey-blue. No panel or gradient behind the type. |
-| Face | Centred, about x 510–800. The hair starts at about y 97, just under the headline. Small smile, head slightly tilted, eyes on the camera. |
+| Face | Centred, about x 510–800. The hair starts at about y 97, just under the headline. A warm smile, head slightly tilted, eyes on the camera. |
 | Headline | One lowercase line, x 66–1262, y 38–125 including descenders. "this is how you finally start." on the reference. |
 | Engravings | One black-and-white engraving of a brain, about 435×355 px. Left copy at x 68–503, y 182–536. Right copy is the same image flipped, x 772–1207, same height. |
 | Overlap | The engravings sit beside the face and may touch the hair or shoulders. They never cover the eyes or mouth. |
@@ -40,7 +40,7 @@ Type sizes sit in the skill's shared bands unless this table says otherwise: Dis
 
 | Token | Value |
 | --- | --- |
-| Headline | A soft, rounded serif such as Fraunces SemiBold, lowercase, white, with a faint soft shadow |
+| Headline | A soft, rounded serif such as Fraunces SemiBold, or Playfair Display from `fonts/`, lowercase, white, with a faint soft shadow |
 | Size | About 90–100 px font size, set to fill the width. This may fall just under the shared Display band on purpose. |
 | Engraving | Black ink on cream, no colour, no outline |
 | Accent | None. The engraving carries the contrast. This row replaces the shared Accent colour. |

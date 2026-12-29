@@ -1,6 +1,6 @@
 # Labeled feed templates
 
-Layouts saved for consideration. Add new templates here, not in SKILL.md. The rules in [SKILL.md](../SKILL.md) apply to all of them. When a layout's own Typography and colour table names an accent or a field, that table replaces the shared Accent and Field rows.
+Layouts saved for consideration. Add new templates here, not in SKILL.md. The rules in [SKILL.md](../SKILL.md) apply to all of them. A layout's own Typography and colour table overrides the shared type, size, accent and field rules.
 
 ## Whiteboard Doodle Split · for consideration
 
@@ -389,7 +389,7 @@ Slug `timeline-pixelated-reveal`. Spec: [styles/thumbnails/timeline-pixelated-re
 The reference is Theo - t3.gg's "This Might Change Computers Forever" thumbnail. Layout only. Never paste that face, and never reuse that line or those icons. The feed still had a 25:09 badge; the saved reference is the public 1280×720 YouTube thumbnail.
 
 - **When to pick it.** A new thing presented as the next step in a history the viewer knows.
-- **Face.** Harnoor's own, large, on the right, shocked, looking left at the timeline. Never the sample creator's face.
+- **Face.** Harnoor's own, large, on the right, shocked, head turned toward the timeline. Never the sample creator's face.
 - **Type.** Years only, in black heavy numerals under the ticks. No headline.
 - **Icons.** Three, growing left to right. Only the newest is pixelated, and the video has to reveal it.
 

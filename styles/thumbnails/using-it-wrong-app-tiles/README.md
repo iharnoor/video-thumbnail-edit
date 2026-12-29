@@ -32,7 +32,7 @@ Measured from the reference at 1280×720.
 | Headline, line 1 | Light italic lead-in, x 505–1062, y 57–135 including descenders. "you're using AI" on the reference. |
 | Headline, line 2 | One heavy lowercase punch word at the same width, x 503–1055, y 135–287 including the descender. "wrong" on the reference. |
 | Laptop | One silver laptop, tilted anticlockwise, about x 555–1035, y 288–680, partly behind the shoulder. The reference shows a full calendar. |
-| App tiles | Four rounded tiles, each about 200 px, tilted, with the app name under its mark and a soft white glow. One at the top left behind the hair, x 30–243, y 30–250. Three down the right: x 1067–1262, y 22–222; x 1034–1235, y 260–460; x 1028–1217, y 503–694. |
+| App tiles | Four rounded tiles, each about 200 px, tilted, with the app name under its mark and a soft white glow. One at the top left behind the hair, x 30–243, y 30–250. Three down the right: x 1067–1262, y 22–222; x 1034–1235, y 260–460; x 1028–1217, y 503–694. App names don't count toward the six words. |
 | Empty space | Keep the bottom-right 200×80 clear of crucial detail. YouTube's duration badge lands there. |
 
 ## Typography and colour
