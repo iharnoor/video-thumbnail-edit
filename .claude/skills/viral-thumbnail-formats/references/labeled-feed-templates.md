@@ -359,3 +359,69 @@ The reference is Jeff Su's "HOLY SH✦T" thumbnail. Layout only. Never paste tha
 - **Face.** Harnoor's own, on the right, smiling. Never the sample creator's face.
 - **Type.** Bold white uppercase headline, with a product sparkle in one letter only if it still reads.
 - **Devices.** One large 3D app icon lower-left, and one curved white arrow pointing at it.
+
+## Evidence Board + Taped Mouth Word · for consideration
+
+Slug `evidence-board-taped-mouth`. Spec: [styles/thumbnails/evidence-board-taped-mouth/](../../../../styles/thumbnails/evidence-board-taped-mouth/).
+
+The reference is Theo - t3.gg's "SSH" thumbnail. Layout only. Never paste that face, and never reuse that word unless the video is about SSH. It was saved from a feed screenshot, because YouTube's public still for the video is a different thumbnail.
+
+- **When to pick it.** A case against one tool, protocol or company.
+- **Face.** Harnoor's own, centred, tight and worried, looking at the camera. Use a real expression from his photos. Never the sample creator's face.
+- **Type.** One short white caps word on black tape. This is the one layout where a word covers the mouth. It never touches the eyes.
+- **Board.** Pinned papers with black line icons, two or three yellow sticky notes, red string. Everything on it comes from his video.
+
+## Two-Line Shout + Logo + Side Reaction · for consideration
+
+Slug `shout-over-logo-reaction`. Spec: [styles/thumbnails/shout-over-logo-reaction/](../../../../styles/thumbnails/shout-over-logo-reaction/).
+
+The reference is Theo - t3.gg's "Anthropic is being weird again..." thumbnail. Layout only. Never paste that face, and never reuse that line or those icons. The feed still had a 23:54 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A strong opinion about one company or product.
+- **Face.** Harnoor's own, large, on the right, uneasy. Never the sample creator's face.
+- **Type.** Two black heavy caps lines set to the same width. The second line is one short word, about three times taller.
+- **Logo.** One real, flat logo under the headline, in its own colour. No second icon.
+
+## Timeline + Pixelated Reveal + Shocked Face · for consideration
+
+Slug `timeline-pixelated-reveal`. Spec: [styles/thumbnails/timeline-pixelated-reveal/](../../../../styles/thumbnails/timeline-pixelated-reveal/).
+
+The reference is Theo - t3.gg's "This Might Change Computers Forever" thumbnail. Layout only. Never paste that face, and never reuse that line or those icons. The feed still had a 25:09 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A new thing presented as the next step in a history the viewer knows.
+- **Face.** Harnoor's own, large, on the right, shocked, looking left at the timeline. Never the sample creator's face.
+- **Type.** Years only, in black heavy numerals under the ticks. No headline.
+- **Icons.** Three, growing left to right. Only the newest is pixelated, and the video has to reveal it.
+
+## Mirrored Engravings + Lowercase Serif Line · for consideration
+
+Slug `mirrored-engraving-serif-line`. Spec: [styles/thumbnails/mirrored-engraving-serif-line/](../../../../styles/thumbnails/mirrored-engraving-serif-line/).
+
+The reference is Olga Loiek's "I DREAM BIG BUT DO NOTHING. the neuroscience behind why & how to fix" thumbnail. Layout only. Never paste that face, and never reuse that line or those icons. The feed still had a 9:45 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A calm why-and-how explainer about the mind, habits or the body.
+- **Face.** Harnoor's own, centred, a small warm smile, eyes on the camera. Never the sample creator's face.
+- **Type.** One lowercase white serif line across the top, ending in a full stop.
+- **Engraving.** One black-and-white engraving, mirrored left and right of the head. Keep both clear of his face.
+
+## You're Using It Wrong + App Tiles + Laptop · for consideration
+
+Slug `using-it-wrong-app-tiles`. Spec: [styles/thumbnails/using-it-wrong-app-tiles/](../../../../styles/thumbnails/using-it-wrong-app-tiles/).
+
+The reference is Olga Loiek's "WHY SOME PEOPLE GET SMARTER WITH AI (and most get dumber)" thumbnail. Layout only. Never paste that face, and never reuse that line or those icons. The feed still had a 13:42 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A correction: most viewers use a familiar set of tools the wrong way.
+- **Face.** Harnoor's own, large, on the left, deadpan, eyes on the camera. Never the sample creator's face.
+- **Type.** A light italic lead-in over one heavy lowercase punch word, both white and the same width.
+- **Devices.** One tilted laptop with a real screen from the video, and up to four labelled app tiles. Keep them off the face and the bottom-right 200×80.
+
+## Radar Chart + Two-Word Hook · for consideration
+
+Slug `radar-chart-two-words`. Spec: [styles/thumbnails/radar-chart-two-words/](../../../../styles/thumbnails/radar-chart-two-words/).
+
+The reference is Alex Hormozi's "How to Achieve More in 1 Week than Most People Do in 24 Months" thumbnail. Layout only. Never paste that face, and never reuse that line or those icons. The feed still had a 15:47 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A trade-off or skill profile where one trait beats the others.
+- **Face.** Harnoor's own, large, on the left, calm and serious, eyes on the camera. Never the sample creator's face.
+- **Type.** Two heavy lowercase white words above the chart. One curved white arrow runs from the words to the winning trait.
+- **Chart.** One hand-drawn white radar grid with three hatched shapes. The winning shape is the largest and the only one that glows.

@@ -41,6 +41,12 @@ NEW_SLUGS = (
     'feels-illegal-dual-icons',
     'giant-play-button-confetti',
     'holy-sht-sparkle-icon',
+    'evidence-board-taped-mouth',
+    'shout-over-logo-reaction',
+    'timeline-pixelated-reveal',
+    'mirrored-engraving-serif-line',
+    'using-it-wrong-app-tiles',
+    'radar-chart-two-words',
 )
 
 

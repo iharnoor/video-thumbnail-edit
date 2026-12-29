@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 45 thumbnail templates](contact-sheet.jpg)
+![All 51 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
 
@@ -53,6 +53,12 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="feels-illegal-dual-icons/reference.jpg"><img src="feels-illegal-dual-icons/reference.jpg" alt="Feels Illegal + Dual Icons" width="240"></a> | **[Feels Illegal + Dual Icons](feels-illegal-dual-icons/README.md)**<br>`feels-illegal-dual-icons` | A two-tool build that feels too easy, with the creator holding one big 3D app icon in each hand |
 | <a href="giant-play-button-confetti/reference.jpg"><img src="giant-play-button-confetti/reference.jpg" alt="Giant Play Button + Confetti" width="240"></a> | **[Giant Play Button + Confetti](giant-play-button-confetti/README.md)**<br>`giant-play-button-confetti` | A YouTube growth hook, with a seated creator beside a giant 3D red play button and red confetti |
 | <a href="holy-sht-sparkle-icon/reference.jpg"><img src="holy-sht-sparkle-icon/reference.jpg" alt="Holy Sht Sparkle + App Icon" width="240"></a> | **[Holy Sht Sparkle + App Icon](holy-sht-sparkle-icon/README.md)**<br>`holy-sht-sparkle-icon` | A shocked first look at a new tool, with a sparkle standing in for one headline letter |
+| <a href="evidence-board-taped-mouth/reference.jpg"><img src="evidence-board-taped-mouth/reference.jpg" alt="Evidence Board + Taped Mouth Word" width="240"></a> | **[Evidence Board + Taped Mouth Word](evidence-board-taped-mouth/README.md)**<br>`evidence-board-taped-mouth` | A case against one tool, protocol or company, or something people aren't supposed to say |
+| <a href="shout-over-logo-reaction/reference.jpg"><img src="shout-over-logo-reaction/reference.jpg" alt="Two-Line Shout + Logo + Side Reaction" width="240"></a> | **[Two-Line Shout + Logo + Side Reaction](shout-over-logo-reaction/README.md)**<br>`shout-over-logo-reaction` | A strong opinion about one company or product, with a two-line shout above its logo |
+| <a href="timeline-pixelated-reveal/reference.jpg"><img src="timeline-pixelated-reveal/reference.jpg" alt="Timeline + Pixelated Reveal + Shocked Face" width="240"></a> | **[Timeline + Pixelated Reveal + Shocked Face](timeline-pixelated-reveal/README.md)**<br>`timeline-pixelated-reveal` | A new thing presented as the next step in a history the viewer knows |
+| <a href="mirrored-engraving-serif-line/reference.jpg"><img src="mirrored-engraving-serif-line/reference.jpg" alt="Mirrored Engravings + Lowercase Serif Line" width="240"></a> | **[Mirrored Engravings + Lowercase Serif Line](mirrored-engraving-serif-line/README.md)**<br>`mirrored-engraving-serif-line` | A calm why-and-how explainer about the mind, habits or the body |
+| <a href="using-it-wrong-app-tiles/reference.jpg"><img src="using-it-wrong-app-tiles/reference.jpg" alt="You're Using It Wrong + App Tiles + Laptop" width="240"></a> | **[You're Using It Wrong + App Tiles + Laptop](using-it-wrong-app-tiles/README.md)**<br>`using-it-wrong-app-tiles` | A correction: most viewers use a familiar set of tools the wrong way |
+| <a href="radar-chart-two-words/reference.jpg"><img src="radar-chart-two-words/reference.jpg" alt="Radar Chart + Two-Word Hook" width="240"></a> | **[Radar Chart + Two-Word Hook](radar-chart-two-words/README.md)**<br>`radar-chart-two-words` | A trade-off or skill profile where one trait beats the others |
 
 ## Viral formats
 
