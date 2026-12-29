@@ -425,3 +425,16 @@ The reference is Alex Hormozi's "How to Achieve More in 1 Week than Most People 
 - **Face.** Harnoor's own, large, on the left, calm and serious, eyes on the camera. Never the sample creator's face.
 - **Type.** Two heavy lowercase white words above the chart. One curved white arrow runs from the words to the winning trait.
 - **Chart.** One hand-drawn white radar grid with three hatched shapes. The winning shape is the largest and the only one that glows.
+
+## Glowing Eye Closeup Confession · for consideration
+
+Slug `glowing-eye-closeup-confession`. Spec: [styles/thumbnails/glowing-eye-closeup-confession/](../../../../styles/thumbnails/glowing-eye-closeup-confession/).
+
+The reference is Nate Herk's "F*ck it I'll tell you Everything" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 15:48 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+This is a different layout from `confession-underline-laptop`: that one is a lowercase confession beside a laptop and an orange underline. This one is an extreme eye closeup with a glowing sparkle iris.
+
+- **When to pick it.** A blunt confession or tell-all.
+- **Face.** Harnoor's own, an extreme half-face closeup on the right, cut off by the frame, with cool blue rim light. Never the sample creator's face.
+- **Type.** Bold white three-line shout on the left. Keep it off the glowing eye.
+- **Iris.** One glowing product sparkle from his video, replacing the iris.
