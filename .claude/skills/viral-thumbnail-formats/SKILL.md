@@ -122,7 +122,6 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | You're using these tools wrong, labelled app tiles | You're Using It Wrong + App Tiles + Laptop |
 | Trade-off or skill profile, radar chart | Radar Chart + Two-Word Hook |
 | Blunt confession, extreme eye closeup, glowing iris | Glowing Eye Closeup Confession |
-| Price shock, held foldable, face on the screen | Held Phone Face Screen + Price |
 | Approved white tutorial pair, right-facing portrait | Rising Curve |
 
 ## 1 — Minimal
