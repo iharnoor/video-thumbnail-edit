@@ -13,6 +13,7 @@ Antigravity cuts a rule file at 24,000 bytes and Codex stops at 32 KB, so job-sp
 | When | Read |
 |---|---|
 | Harnoor names a style, or you are picking one | **Which skill to load** below, then that skill's `SKILL.md` |
+| He's confused, stuck or unsure which style to use | [docs/pick-a-style.md](docs/pick-a-style.md). Send him the link with 2–3 picks |
 | He wants an outside, hand-drawn or avatar look, asks for style ideas, or you are adding a style | [docs/rules/styles.md](docs/rules/styles.md) |
 | A script line has AI thinking, searching, connecting or building, or your last two or three graphics projects had no Thinking Orbs | **Thinking Orbs** in [docs/rules/styles.md](docs/rules/styles.md), and include an orb moment |
 | 16:9, a walkthrough, a podcast, a corner cam or a screen recording with its own audio | [docs/rules/long-form.md](docs/rules/long-form.md) |

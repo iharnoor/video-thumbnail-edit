@@ -33,6 +33,13 @@ still pending a credential with workflow permission. See
 [the release guide](docs/releases.md) for scope, verification and the remaining
 video-delivery checks.
 
+## Confused? Pick a style from here
+
+**[Open the style list](docs/pick-a-style.md)**: my own styles, plus the outside sites and repos I've saved, sorted by what they're for.
+
+- **My styles:** [Style picker](#style-picker) · [Style gallery](#style-gallery) · [Hand-drawn](#hand-drawn-style-choose-a-category) · [20 animation styles](#20-animation-style-options-learned-october-2026) · [Thumbnails](styles/thumbnails/README.md)
+- **Sites to browse:** [AI Video Library](https://video.byap.dev/) · [Lemo-Opuscar](https://lemomo-ai.github.io/lemo-opuscar/) · [Prompt Motion](https://prompt-motion.com/) · [Skillry](https://skillry.dev/ai-videos/opus-5-5) · [What Ships](https://whatships.com/)
+
 ## Style picker
 
 Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumbnail for the full sheet, which has timestamps and a note per panel. Repo styles use frames from my own reference builds or the sample stills. My own face is shown; bystanders and guests are blurred. The outside styles share one sample script, "how a chip is made" (20 s), wherever the tool could render it locally. Each sheet's badge says whether it is a real render, from a reference build, or a mock. **Example videos for each style are coming next.** All sheets are in [styles/storyboards/](styles/storyboards/).
@@ -767,6 +774,8 @@ For future video edits, check `/Users/harnoor/Music/Reel Music/` for background 
 
 See [the reel music catalog](reels%20music/README.md) for track candidates and mood labels. It also has **songs by content type**: Storytelling, Emotional, Educational and Day in the Life, 3 picks each. There are also five **vlog & storytelling picks**. Those are copyrighted, so they're for organic posts only (added as Instagram music at upload). Sponsored posts use Epidemic Sound. Check the actual files in the music folder before selecting a track; the catalog alone does not confirm an audio file is available.
 
+The [AI Video Library](https://video.byap.dev/#sec=music) also has 45 AI-made instrumentals (cinematic, groove, electronic, documentary). Use them on organic posts only.
+
 ## Sound effect vocabulary
 
 Reference: [@kienobifilms' ten sound effects reel](https://www.instagram.com/reel/Dc_LiRWx0Yl/). Names transcribed from the on-screen labels on October 11, 2026. The uses below are our editing suggestions, rather than claims from the reel. These are vocabulary references; exact audio files have not been downloaded or identified.
@@ -808,6 +817,7 @@ For future edits, use these names when discussing or searching for sounds. Match
 Tools that help an AI agent find, place or critique real sound effects for motion and talking-head edits. Check local SFX first; use these when sourcing or reviewing a pass. Short pointers only — follow each link for setup.
 
 - **[Openverse API](https://api.openverse.org/v1/)** — search openly licensed media, including audio and sound effects (`/v1/audio/`, with filters such as `category=sound_effect`). Attribution and licence come with each result.
+- **[AI Video Library sounds](https://video.byap.dev/#sec=sfx)**: 43 code-made effects (whooshes, risers, clicks, notifications) to preview in the browser. MIT.
 - **[Real SFX](https://github.com/Clipwing/skills/tree/edbefcbc3474869e6cc1e8a7ca583b0efd0dab7e/skills/real-sfx)** — a Claude Code skill (Clipwing) that places real recordings from your own library on the exact frame, keeps music and voice, and returns a new MP4 plus a separate SFX WAV.
 - **[earshot](https://github.com/Leonxlnx/earshot)** — ears for coding agents: describe, match, find, critique and forge sound locally (CLI, Python API or MCP). CPU-only, open source.
 
@@ -1054,6 +1064,18 @@ This is a full pipeline for code-made films, one tool per stage. Follow each lin
 | Cut | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | "Write HTML. Render video." Captions, voice and the final edit as HTML. It's already the framework behind this repo's video skills (Apache-2.0) | Already installed here as the `hyperframes` skills |
 
 ## Favorite motion styles
+
+- **[AI Video Library](https://video.byap.dev/)** by [Aaryan6](https://github.com/Aaryan6/ai-video-library) (MIT): 500+ free pieces for AI videos that play in the browser. As of December 28, 2026 it has 32 themes, 31 caption styles, 267 animations, 10 backgrounds, 100 graphics, 43 sound effects, 45 music tracks and 3 whole-video starters.
+  - Pieces are HTML and GSAP with a `CONFIG` block to edit, mostly 9:16 with a 16:9 launch set. Use one shape per video. [Themes worth trying first](docs/pick-a-style.md#themes-to-try-first-in-the-ai-video-library).
+  - Use it for a look or a single part, then apply this repo's fonts, safe zones, captions and sound rules. Replace its sample names, numbers, quotes and stand-in presenters with real ones.
+  - Bundled fonts, icons and GSAP keep their own licences. Living Atlas, Bright Science and Screenlife are watch-only.
+  - Copy one piece without installing anything permanent, or add the agent skill once I've picked something from it:
+
+    ```bash
+    npx github:Aaryan6/ai-video-library find pill --in captions
+    npx github:Aaryan6/ai-video-library add cap-amber-skewed-glow ./my-video
+    npx skills add Aaryan6/skills --skill ai-video-library
+    ```
 
 - **[Prompt Motion](https://prompt-motion.com/)**, curated by [@p4nthera_](https://x.com/p4nthera_): a gallery of motion videos made with Claude Opus 5.5. Each entry shows the prompt or skill behind it, and you can customize any prompt for your own project. Rights stay with each entry's linked creator.
   - Style categories: Product UI, Phone, Charts, Diagrams, Kinetic type, Shapes, Particles, Characters, Photos, Music, Code.
