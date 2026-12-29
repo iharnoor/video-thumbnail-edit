@@ -64,6 +64,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | <a href="styles/storyboards/mist-board.jpg"><img src="styles/storyboards/mist-board.jpg" alt="Mist Board storyboard" width="150"></a> | **[Mist Board](.claude/skills/mist-board-style/SKILL.md)**<br>Serif hook card, then mostly full-screen boards: labels with one sky word over tiles, hubs, maps, checklists; 50/50 split close. | Mist Board, "the visual-first explainer" |
 | <a href="styles/storyboards/documentary-red.jpg"><img src="styles/storyboards/documentary-red.jpg" alt="Documentary Red storyboard" width="150"></a> | **[Documentary Red](.claude/skills/documentary-red-style/SKILL.md)**<br>Paper, a black room and one crimson: black-and-white cutout on a red disc, thin lead-ins, one huge key word, an object that acts out each word. | Documentary Red, "the documentary style", "paper, black and red" |
 | <a href="styles/storyboards/night-terminal.jpg"><img src="styles/storyboards/night-terminal.jpg" alt="Night Terminal storyboard" width="150"></a> | **[Night Terminal](.claude/skills/night-terminal-style/SKILL.md)**<br>Faceless 9:16 tech documentary: night-desk laptop, terminal proof, near-black boards with cyan, amber and coral, white lower-third captions. | Night Terminal, "night terminal", "faceless tech documentary" |
+| <a href="styles/storyboards/grid-card-explainer.jpg"><img src="styles/storyboards/grid-card-explainer.jpg" alt="Grid Card Explainer storyboard" width="150"></a> | **[Grid Card Explainer](.claude/skills/grid-card-explainer-style/SKILL.md)**<br>Locked-off presenter, ivory graph-paper cards above the head, white chest captions, short dark navy 3D diagrams. | Grid Card Explainer, "the numbered diagram explainer" |
 | <a href="styles/storyboards/toybox.jpg"><img src="styles/storyboards/toybox.jpg" alt="Toybox storyboard" width="150"></a> | **[Toybox](.claude/skills/toybox-style/SKILL.md)**<br>50/50 split, Gaegu captions, cobalt-blue paper beats, bubble-letter word art. | Toybox, "the cartoon style" |
 
 ### Vlog and playful
@@ -170,8 +171,8 @@ Every named style, with a frame from its reference build. Click a name for its s
 | <img src="styles/screenshots/rpn.jpg" alt="RPN" width="180"> | <img src="styles/screenshots/graph-paper.jpg" alt="Graph Paper" width="180"> <img src="styles/screenshots/mariah-paper.jpg" alt="Mariah Paper" width="180"> | <img src="styles/screenshots/toybox.jpg" alt="Toybox" width="180"> | <img src="styles/screenshots/mist-board.jpg" alt="Mist Board" width="180"> |
 | **[Sky Blue Split](#alternative-style-sky-blue-split)** | **[Golden Vlog](#golden-vlog-fav-for-vlogs-and-playful)** (fav for vlogs) | **[Huashu Art Motion](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) | **[anidoodle](#outside-styles-huashu-art-motion-and-anidoodle)** (outside, by name) |
 | <img src="styles/screenshots/sky-blue-split.jpg" alt="Sky Blue Split" width="180"> | <img src="styles/screenshots/golden-vlog.jpg" alt="Golden Vlog" width="180"> | <img src="styles/screenshots/huashu-art-motion-9x16.jpg" alt="Huashu Art Motion: Van Gogh scene at 9:16" width="180"> | <img src="styles/screenshots/anidoodle.jpg" alt="anidoodle: 32-style contact sheet" width="180"> |
-| **[Telepathy](#telepathy)** | **[Documentary Red](#alternative-style-documentary-red-from-a-reference-reel)** | **[Night Terminal](#alternative-style-night-terminal-from-a-reference-reel)** | |
-| <img src="styles/screenshots/telepathy.jpg" alt="Telepathy" width="180"> | <img src="styles/screenshots/documentary-red.jpg" alt="Documentary Red" width="180"> | <img src="styles/screenshots/night-terminal.jpg" alt="Night Terminal" width="180"> | |
+| **[Telepathy](#telepathy)** | **[Documentary Red](#alternative-style-documentary-red-from-a-reference-reel)** | **[Night Terminal](#alternative-style-night-terminal-from-a-reference-reel)** | **[Grid Card Explainer](#alternative-style-grid-card-explainer-from-a-reference-reel)** |
+| <img src="styles/screenshots/telepathy.jpg" alt="Telepathy" width="180"> | <img src="styles/screenshots/documentary-red.jpg" alt="Documentary Red" width="180"> | <img src="styles/screenshots/night-terminal.jpg" alt="Night Terminal" width="180"> | <img src="styles/screenshots/grid-card-explainer.jpg" alt="Grid Card Explainer" width="180"> |
 
 ### Long-form styles (16:9)
 
@@ -509,6 +510,21 @@ A faceless 9:16 tech documentary. Learned from a [reference reel](https://www.in
 - **Premium polish:** real screens for proof, semantic colour with one job each, three type sizes on a board, and a city or board end frame. See [What makes it premium](#what-makes-it-premium).
 
 Full spec and kit: [.claude/skills/night-terminal-style/SKILL.md](.claude/skills/night-terminal-style/SKILL.md). Sample stills: [styles/samples/night-terminal/](styles/samples/night-terminal/).
+
+## Alternative style: Grid Card Explainer (from a reference reel)
+
+<img src="styles/screenshots/grid-card-explainer.jpg" alt="Grid Card Explainer: ivory graph-paper card above a presenter" width="270">
+
+A presenter-led 9:16 answer in numbered reasons. Learned from a [reference reel](https://www.instagram.com/reel/DhT6lkloxJc/) on Dec 28, 2026: techniques only, none of the footage, frames, lines or the programming-language argument. Use it when I ask for Grid Card Explainer or "the numbered diagram explainer". It suits a comment reply or a tech take with two to four reasons. It is not Graph Paper, where the grid fills the frame, and not Split Stage, which shows real screenshots as proof.
+
+- **Two layouts:** a locked-off bright talking head with an ivory graph-paper card (`#F5F6F1`) above the head, then a 7-frame dissolve into a full-screen dark navy diagram (`#080D13`) for 3–4.5 s, then back to the same numbered card.
+- **Cards:** fixed box x 100–979, y 186–521, faint 15 px grid, monospace chapter eyebrow and timer, one serif title with a green italic word (`#127B57`). Opening hook is a two-line black title with one collage-lettered keyword. The close is a typed monospace command on the same card.
+- **Captions:** white phrase captions on the chest around y 1068, 1–4 words, hard-cut swaps, no pill. Dark diagrams keep running captions in my builds, plus an SRT.
+- **Dark diagrams:** pastel data stream, isometric size comparison with coral drawbacks (`#FA5B48`), a transformer cube, and a teal loop. Blue (`#41B6F8`) marks the abstract subject.
+- **Sound:** the reference mix is −14.1 LUFS. The original music and SFX were not identified. Mine: voice at −14 LUFS, a quiet electronic bed 18–20 LU under, and keyboard ticks, diagram ticks, a dissolve whoosh, block thumps and a confirm click, 8–10 a minute at most.
+- **Premium polish:** one numbering system across card and diagram, colour with a job, nothing over the face, and a typed conclusion as the end frame. See [What makes it premium](#what-makes-it-premium).
+
+Full spec and kit: [.claude/skills/grid-card-explainer-style/SKILL.md](.claude/skills/grid-card-explainer-style/SKILL.md). Sample stills: [styles/samples/grid-card-explainer/](styles/samples/grid-card-explainer/).
 
 ## Alternative style: Toybox (the cartoon style)
 

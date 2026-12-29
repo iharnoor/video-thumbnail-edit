@@ -406,5 +406,21 @@
       "VT323"
     ],
     "validated": true
+  },
+  {
+    "path": "fonts/jetbrainsmono/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/OFL.txt",
+    "bytes": 4399,
+    "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+  },
+  {
+    "path": "fonts/jetbrainsmono/JetBrainsMono[wght].ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf",
+    "bytes": 187208,
+    "sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda",
+    "family": [
+      "JetBrains Mono"
+    ],
+    "validated": true
   }
 ]

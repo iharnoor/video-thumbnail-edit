@@ -87,6 +87,7 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 | Mist Board, Visual Using, "the visual-first explainer" | `mist-board-style` |
 | Documentary Red, "the documentary style", "paper, black and red", "the On failure reel" | `documentary-red-style` |
 | Night Terminal, "faceless tech documentary" (9:16) | `night-terminal-style` |
+| Grid Card Explainer, "the numbered diagram explainer" | `grid-card-explainer-style` |
 | Telepathy, Telepath UI, a gesture-driven explainer | `telepathy-style` |
 | Studio, "my favorite long-form style", or a walkthrough with no style named | [docs/studio-walkthrough.md](docs/studio-walkthrough.md) |
 | Screen Edit, screen-led demos and walkthroughs | `screen-edit` |
@@ -118,6 +119,7 @@ Follow a named style or approved project first. Use Screen Edit for screen-led l
 - **Moody, premium or cinematic topics:** editorial or dark cinematic.
 - **One quote, speech clip or short story with a turn in it:** Documentary Red.
 - **A faceless narrated tech experiment with a night-desk laptop, real logs and diagram boards:** Night Terminal.
+- **A presenter answering a question in numbered reasons, ivory diagram cards above the head, short dark 3D diagrams:** Grid Card Explainer.
 - **Long form:** **Studio** is the creator’s favorite long-form style. For walkthroughs or “my favorite long-form style”, read [Studio](docs/studio-walkthrough.md) first. Its left portrait, wide framing, selective zooms and illustrated reveals take precedence over the classic Screen Share rules. Keep short-form preferences separate.
 - **Studio charts and privacy layers.** Reveal one card per spoken step on a horizontal chart. Keep the presenter live and the app readable. In the creator’s local Final Cut edit, pair every enabled protected screen with a disabled, frame-matched private original underneath. Keep private sources out of exports and shared projects. Follow the [Studio layer map and checks](docs/studio-walkthrough.md#final-cut-layer-map).
 
