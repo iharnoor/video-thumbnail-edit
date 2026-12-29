@@ -92,6 +92,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | <a href="styles/storyboards/windows-xp.jpg"><img src="styles/storyboards/windows-xp.jpg" alt="Windows XP storyboard" width="150"></a> | **[Windows XP](.claude/skills/windows-xp-style/SKILL.md)**<br>Live windows, an XP taskbar and desk-to-diagram match cuts. | Windows XP |
 | <a href="styles/storyboards/night-desk.jpg"><img src="styles/storyboards/night-desk.jpg" alt="Night Desk-Typecraft storyboard" width="150"></a> | **[Night Desk-Typecraft](.claude/skills/night-desk-style/SKILL.md)**<br>Dark screen, yellow-ringed corner cam, punch-ins, neon diagram boards. | Night Desk, Typecraft |
 | <a href="styles/storyboards/riley.jpg"><img src="styles/storyboards/riley.jpg" alt="Riley (Desk Notes) storyboard" width="150"></a> | **[Riley (Desk Notes)](.claude/skills/riley-style/SKILL.md)**<br>20 s desk hook, then demo pages on a dot grid with a face card and tomato bar. | Riley, "the Riley Brown style" |
+| <a href="styles/storyboards/white-ink.jpg"><img src="styles/storyboards/white-ink.jpg" alt="White Ink storyboard" width="150"></a> | **[White Ink](.claude/skills/white-ink-style/SKILL.md)**<br>Fine white sketches build one step at a time, full frame or beside the live presenter. | White Ink, Gemini switching reference |
 | <a href="styles/storyboards/witteveen.jpg"><img src="styles/storyboards/witteveen.jpg" alt="Midnight Board storyboard" width="150"></a> | **[Midnight Board](.claude/skills/witteveen-style/SKILL.md)**<br>Faceless board with a blue glow, real captures as cards, yellow handwritten notes. | Sam Witteveen, Midnight Board |
 
 ### Add-ons (go on top of any style)
@@ -195,8 +196,8 @@ Every long-form look I've used, with a frame from its build. Screen Edit keeps s
 | [Screen Share](#long-form-screen-share-classic) | [Light Stage](#long-form-light-stage) | [Paper Podcast](#long-form-paper-podcast) | [Night Desk-Typecraft](#long-form-night-desk-typecraft) (new) |
 | --- | --- | --- | --- |
 | <img src="styles/screenshots/long-screen-share.jpg" alt="Screen Share" width="220"> | <img src="styles/screenshots/long-light-stage.jpg" alt="Light Stage" width="220"> | <img src="styles/screenshots/long-paper-podcast.jpg" alt="Paper Podcast" width="220"> | <img src="styles/screenshots/long-night-desk.jpg" alt="Night Desk-Typecraft" width="220"> |
-| **[Paper Explainer](#long-form-paper-explainer)** | **[Riley](#long-form-riley)** (new) | **[Midnight Board](#long-form-midnight-board-sam-witteveen-reference)** (new) |  |
-| <img src="styles/screenshots/long-paper-explainer.jpg" alt="Paper Explainer" width="220"> | <img src="styles/screenshots/long-riley.jpg" alt="Riley" width="220"> | <img src="styles/screenshots/long-midnight-board.jpg" alt="Midnight Board" width="220"> |  |
+| **[Paper Explainer](#long-form-paper-explainer)** | **[Riley](#long-form-riley)** (new) | **[Midnight Board](#long-form-midnight-board-sam-witteveen-reference)** (new) | **[White Ink](#long-form-white-ink)** |
+| <img src="styles/screenshots/long-paper-explainer.jpg" alt="Paper Explainer" width="220"> | <img src="styles/screenshots/long-riley.jpg" alt="Riley" width="220"> | <img src="styles/screenshots/long-midnight-board.jpg" alt="Midnight Board" width="220"> | <img src="styles/screenshots/long-white-ink.jpg" alt="White Ink" width="220"> |
 
 #### Worth trying next (not built yet)
 
@@ -701,6 +702,14 @@ Learned in Nov 2026 from Riley Brown's AI-tool videos ("Claude Duet's NEW Update
 - **Use it when:** I ask for Riley or "the Riley Brown style"; AI tool walkthroughs, "X just changed a lot", "how I use X", list videos ("5 reasons…").
 - **Built in:** sample stills only (`styles/samples/riley/`). There's no full build yet. Stills 7 and 8 show the Nov 9 additions.
 - **Recipe:** spec, kit (`riley.py`: `face`, `demo`, `phone`, `tiles`, `scramble`, `agenda`, `zoom`, `ring`, `push`, `proof`, `behind`, `phrase`, `chapter`, `grid`, `sketch`, `write_lut`) and LUT are in [.claude/skills/riley-style/SKILL.md](.claude/skills/riley-style/SKILL.md). Still no captions, and still loose cuts.
+
+## Long form: White Ink
+
+<img src="styles/screenshots/long-white-ink.jpg" alt="A circle marks the false start. The remaining waveform repeats below." width="480">
+
+Ask for **White Ink** when a process is easier to draw than to describe. Open on camera, sketch the example in white on black, then add a single colored mark where something changes. Keep the presenter live beside a small sketch. Give a detailed comparison the whole frame.
+
+The timing comes from [Why Everyone Is Switching to Gemini](https://www.youtube.com/watch?v=vhOw9vBFt58). The [six-frame example](styles/storyboards/white-ink.jpg) shows a new subject, trimming a false start. The [skill and Pillow kit](.claude/skills/white-ink-style/SKILL.md) include cue timing, transparent layers and a reproducible sample. For a demo, pair it with [Screen Edit](.claude/skills/screen-edit/SKILL.md).
 
 ## Long form: Midnight Board (Sam Witteveen reference)
 
