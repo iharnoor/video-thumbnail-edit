@@ -106,6 +106,30 @@ Harnoor's ideas and close variations. No winning thumbnail with these exact word
 - **It finally happened.** A Theo [title](https://www.youtube.com/watch?v=4I3xRJ5xwtA) (287K views).
 - **I was wrong.** · **We're cooked.** · **Too late.** · **Not good.** · **Delete this.** · **It's back.** · **Nobody noticed.**
 
+### Harnoor's lines
+
+His wording, added 29 Dec 2026. Keep these words as he wrote them.
+
+- **I can't stop building**
+- **Reset is coming**
+- **They have to stop**
+- **App kinda sucks**
+
+### Same voice, suggestions
+
+Suggestions in that voice, not his originals. Short, casual, first-person or opinionated.
+
+- **I built it anyway**
+- **Don't ship this yet**
+- **They copied it**
+- **Kinda worth it**
+- **I almost deleted it**
+- **Stop using this**
+- **Nobody ships this**
+- **I need a redo**
+- **Built it overnight**
+- **Still building it**
+
 ## How to use them
 
 - **Two to four words**, and never more than six. They have to read at 160 px wide.
@@ -118,4 +142,4 @@ Harnoor's ideas and close variations. No winning thumbnail with these exact word
 
 ## Adding a line
 
-Add the exact words from the image, a link, the views and the ×. If the numbers aren't known, put it under **Lines to try**. When one of Harnoor's own thumbnails uses a line, add his result too. That counts for more than anyone else's.
+Add the exact words from the image, a link, the views and the ×. If the numbers aren't known, put it under **Lines to try**. Keep Harnoor's own wording under **Harnoor's lines**, and mark anything else in that voice as a suggestion. When one of Harnoor's own thumbnails uses a line, add his result too. That counts for more than anyone else's.
