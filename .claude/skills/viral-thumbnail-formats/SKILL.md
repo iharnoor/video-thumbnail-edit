@@ -115,12 +115,6 @@ Pick one format for the thumbnail. Combine Them is the only mix, and it takes th
 | Desk laptop, arrow, orange highlight banner | Desk Laptop + Arrow + Highlight Banner |
 | Copy-this-builder, guest left, orange HIM box | Copy Him Guest + Orange Box |
 | Confession line, orange underline, laptop arrow | Confession Underline + Laptop Arrow |
-| Free edit hook, $0 highlight, icon equation, views card | Edit For Zero + Stat Card |
-| Giant yellow word behind a tired desk creator | Giant Word Behind Tired Creator |
-| Held 3D icon, purple free pill, time subline | Held Icon + Purple Pill |
-| Two-tool build, one big icon in each hand | Feels Illegal + Dual Icons |
-| Giant red play button, confetti, bottom caption | Giant Play Button + Confetti |
-| Shock headline with a sparkle letter, icon and arrow | Holy Sht Sparkle + App Icon |
 | Approved white tutorial pair, right-facing portrait | Rising Curve |
 
 ## 1 — Minimal

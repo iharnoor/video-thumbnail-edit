@@ -30,22 +30,22 @@ Measured from the reference at 1280×720.
 | Background | Light lavender field, about `#E8DFF5`, with a soft paper texture. |
 | Face | Smiling creator on the left, about the left 48% of the frame, chest-up, holding a 3D app icon toward camera. Eyes clear of the headline. |
 | Icon | One large rounded-square 3D app icon in the hands, lower-centre left. The reference uses a white tile with a rainbow mark. |
-| Headline | Bold black uppercase sans, top-right, about 72–96 px. The reference reads "AI EDITING". |
-| Pill | Purple-to-violet rounded pill under the headline, white uppercase "FOR FREE", about 48–64 px. The reference pill runs about `#7B2CBF` to `#5A189A`. |
-| Subline | Bold black uppercase under the pill, about 36–48 px. The reference reads "IN JUST 12 MINUTES". |
+| Headline | Bold black uppercase sans, top-right, Display 96–120 px. The reference reads "AI EDITING". |
+| Pill | Purple-to-violet rounded pill under the headline, white uppercase "FOR FREE", Secondary 48–64 px. The reference pill runs about `#7B2CBF` to `#5A189A`. |
+| Subline | Bold black uppercase under the pill, Labels 28–36 px. The reference reads "IN JUST 12 MINUTES". |
 | Arrow | One small black curved arrow from the subline toward the held icon. |
 | Colour | Black type, purple pill, lavender field, one colourful icon. No second headline. |
 | Empty space | Keep the bottom-right 200×80 clear of crucial detail. The saved reference has no duration badge there. |
 
 ## Typography and colour
 
-Type sizes sit in the skill's shared bands: Display 96–150 px, Secondary 48–80 px, Labels 14–36 px. This layout uses a Secondary-to-Display headline stack so the three lines still read at 160 px.
+Type sizes sit in the skill's shared bands: Display 96–150 px, Secondary 48–80 px, Labels 14–36 px. This layout uses one Display headline, a Secondary pill, and a Labels subline.
 
 | Token | Value |
 | --- | --- |
-| Headline | Poppins ExtraBold or Black, `#111111`, about 72–96 px, uppercase |
-| Pill | White Poppins ExtraBold on a purple pill, about `#6D28D9`, 48–64 px |
-| Subline | Poppins ExtraBold, `#111111`, about 36–48 px |
+| Headline | Poppins ExtraBold or Black, `#111111`, Display 96–120 px, uppercase |
+| Pill | White Poppins ExtraBold on a purple pill, about `#6D28D9`, Secondary 48–64 px |
+| Subline | Poppins ExtraBold, `#111111`, Labels 28–36 px |
 | Field | Light lavender, about `#E8DFF5` |
 | Accent | One purple pill. This row replaces the shared Accent and Field colours. |
 

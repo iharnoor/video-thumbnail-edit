@@ -28,7 +28,7 @@ Measured from the reference at 1280×720.
 | Part | Spec |
 | --- | --- |
 | Background | Warm home-office photo, about `#C4A882` on the wood and `#3A4A3A` in the chair. Soft, lived-in, not a studio sweep. |
-| Headline | One giant bold yellow uppercase word behind the creator, about 180–220 px, spanning most of the width. The reference reads "RAW", about `#F5D000`. The word sits behind the head, never across the eyes or mouth. |
+| Headline | One giant bold yellow uppercase word behind the creator, Display 140–150 px, spanning nearly edge to edge. The reference reads "RAW", about `#F5D000`. The word sits behind the head, never across the eyes or mouth. |
 | Face | Tired creator leaning on a white desk, hand on forehead, about the lower two-thirds of the frame. Eyes clear of the word. |
 | Desk | White desk along the bottom edge, with the arms resting on it. |
 | Colour | Yellow word, warm room, white desk. No second headline, no pill, no icon. |
@@ -36,11 +36,11 @@ Measured from the reference at 1280×720.
 
 ## Typography and colour
 
-Type sizes sit in the skill's shared bands: Display 96–150 px, Secondary 48–80 px, Labels 14–36 px. This layout uses one Display word, larger than the usual band so it still reads behind the head at 160 px.
+Type sizes sit in the skill's shared bands: Display 96–150 px, Secondary 48–80 px, Labels 14–36 px. This layout uses one Display word at the top of that band, spanning nearly the full width so it still reads behind the head at 160 px.
 
 | Token | Value |
 | --- | --- |
-| Headline | Poppins Black, about `#F5D000`, uppercase, about 180–220 px, one word |
+| Headline | Poppins Black, about `#F5D000`, uppercase, Display 140–150 px, one word |
 | Field | Warm home-office photo |
 | Desk | White, along the bottom |
 | Accent | One yellow word. This row replaces the shared Accent and Field colours. |
