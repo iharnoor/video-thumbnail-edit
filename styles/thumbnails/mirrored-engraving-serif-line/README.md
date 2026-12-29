@@ -43,6 +43,7 @@ Type sizes sit in the skill's shared bands unless this table says otherwise: Dis
 | Headline | A soft, rounded serif such as Fraunces SemiBold, or Playfair Display from `fonts/`, lowercase, white, with a faint soft shadow |
 | Size | About 90–100 px font size, set to fill the width. This may fall just under the shared Display band on purpose. |
 | Engraving | Black ink on cream, no colour, no outline |
+| Field | The blurred real room. This row replaces the shared Field colour. |
 | Accent | None. The engraving carries the contrast. This row replaces the shared Accent colour. |
 
 ## Making it Harnoor's

@@ -41,9 +41,10 @@ Type sizes sit in the skill's shared bands unless this table says otherwise: Dis
 
 | Token | Value |
 | --- | --- |
-| Line 1 | Inter Light Italic, white, about 90 px font size |
+| Line 1 | Inter Light Italic, white, about 90 px font size, just above the Secondary band on purpose. The Inter in `fonts/` has no italic, so install the italic file or use it upright. |
 | Line 2 | Inter ExtraBold, lowercase, white, tight tracking, about 200 px font size. This is larger than the shared Display band on purpose. |
 | Shadow | Faint and soft behind both lines, so they hold against the blurred room |
+| Field | The blurred real room. This row replaces the shared Field colour. |
 | Accent | None in the type. The colour comes from the tiles' own brand marks. This row replaces the shared Accent colour. |
 
 ## Making it Harnoor's
