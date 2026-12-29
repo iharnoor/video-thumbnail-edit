@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 39 thumbnail templates](contact-sheet.jpg)
+![All 45 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference.
 
@@ -47,6 +47,12 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="desk-laptop-arrow-banner/reference.jpg"><img src="desk-laptop-arrow-banner/reference.jpg" alt="Desk Laptop + Arrow + Highlight Banner" width="240"></a> | **[Desk Laptop + Arrow + Highlight Banner](desk-laptop-arrow-banner/README.md)**<br>`desk-laptop-arrow-banner` | A desk demo with the creator at a laptop and one command across the top |
 | <a href="copy-him-guest-box/reference.jpg"><img src="copy-him-guest-box/reference.jpg" alt="Copy Him Guest + Orange Box" width="240"></a> | **[Copy Him Guest + Orange Box](copy-him-guest-box/README.md)**<br>`copy-him-guest-box` | A copy-this-builder hook, with the person on the left and a two-line shout on the right |
 | <a href="confession-underline-laptop/reference.jpg"><img src="confession-underline-laptop/reference.jpg" alt="Confession Underline + Laptop Arrow" width="240"></a> | **[Confession Underline + Laptop Arrow](confession-underline-laptop/README.md)**<br>`confession-underline-laptop` | A confession or paste-this prompt, with a three-line lowercase line and an arrow to a laptop |
+| <a href="edit-for-zero-stat-card/reference.jpg"><img src="edit-for-zero-stat-card/reference.jpg" alt="Edit For Zero + Stat Card" width="240"></a> | **[Edit For Zero + Stat Card](edit-for-zero-stat-card/README.md)**<br>`edit-for-zero-stat-card` | A free-tool or $0 edit hook, with a yellow price highlight, an icon equation, and a dark views card |
+| <a href="giant-word-behind-tired/reference.jpg"><img src="giant-word-behind-tired/reference.jpg" alt="Giant Word Behind Tired Creator" width="240"></a> | **[Giant Word Behind Tired Creator](giant-word-behind-tired/README.md)**<br>`giant-word-behind-tired` | A raw or tired behind-the-scenes take, with one giant word behind a creator leaning on a desk |
+| <a href="held-icon-purple-pill/reference.jpg"><img src="held-icon-purple-pill/reference.jpg" alt="Held Icon + Purple Pill" width="240"></a> | **[Held Icon + Purple Pill](held-icon-purple-pill/README.md)**<br>`held-icon-purple-pill` | A free-tool masterclass, with a smiling creator holding a 3D app icon and a purple pill on the punch line |
+| <a href="feels-illegal-dual-icons/reference.jpg"><img src="feels-illegal-dual-icons/reference.jpg" alt="Feels Illegal + Dual Icons" width="240"></a> | **[Feels Illegal + Dual Icons](feels-illegal-dual-icons/README.md)**<br>`feels-illegal-dual-icons` | A two-tool build that feels too easy, with the creator holding one big 3D app icon in each hand |
+| <a href="giant-play-button-confetti/reference.jpg"><img src="giant-play-button-confetti/reference.jpg" alt="Giant Play Button + Confetti" width="240"></a> | **[Giant Play Button + Confetti](giant-play-button-confetti/README.md)**<br>`giant-play-button-confetti` | A YouTube growth hook, with a seated creator beside a giant 3D red play button and red confetti |
+| <a href="holy-sht-sparkle-icon/reference.jpg"><img src="holy-sht-sparkle-icon/reference.jpg" alt="Holy Sht Sparkle + App Icon" width="240"></a> | **[Holy Sht Sparkle + App Icon](holy-sht-sparkle-icon/README.md)**<br>`holy-sht-sparkle-icon` | A shocked first look at a new tool, with a sparkle standing in for one headline letter |
 
 ## Viral formats
 

@@ -35,6 +35,12 @@ NEW_SLUGS = (
     'desk-laptop-arrow-banner',
     'copy-him-guest-box',
     'confession-underline-laptop',
+    'edit-for-zero-stat-card',
+    'giant-word-behind-tired',
+    'held-icon-purple-pill',
+    'feels-illegal-dual-icons',
+    'giant-play-button-confetti',
+    'holy-sht-sparkle-icon',
 )
 
 

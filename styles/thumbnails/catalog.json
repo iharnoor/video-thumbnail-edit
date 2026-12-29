@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "canvas": {
     "width": 1280,
     "height": 720,
@@ -1279,6 +1279,234 @@
         "devices": "curved white arrow pointing at the laptop"
       },
       "notes": "Identified from a feed still that had a 15:12 badge. The saved reference is the public 1280×720 YouTube thumbnail. Orange underline replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "edit-for-zero-stat-card",
+      "label": "Edit For Zero + Stat Card",
+      "status": "for-consideration",
+      "aliases": [
+        "Edit For Zero + Stat Card",
+        "Edit For Zero Stat Card"
+      ],
+      "readme": "styles/thumbnails/edit-for-zero-stat-card/README.md",
+      "reference": "styles/thumbnails/edit-for-zero-stat-card/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Edit For Zero + Stat Card · for consideration",
+      "source": {
+        "creator": "Jad M.H",
+        "title": "How to Make Money Clipping GTA 6 Videos (Turned Into A Free Skill)",
+        "url": "https://www.youtube.com/watch?v=5-SDYLlGZFw",
+        "on_image": "EDIT FOR $0"
+      },
+      "use_when": [
+        "A free-tool or $0 edit hook, with a yellow price highlight, an icon equation, and a dark views card",
+        "A creator pointing at a result card under a short app-icon equation"
+      ],
+      "triggers": [
+        "edit-for-zero-stat-card",
+        "Edit For Zero + Stat Card",
+        "edit for zero",
+        "$0 highlight thumbnail",
+        "views stat card"
+      ],
+      "layout": {
+        "background": "light speckled off-white field",
+        "face": "creator on the left, pointing at the dark stat card",
+        "headline": "bold black EDIT FOR with $0 in a yellow highlight",
+        "devices": "crossed-out paid icon plus two tool icons, dark views card, curved black arrow"
+      },
+      "notes": "Identified from a feed still. The saved reference is the public 1280×720 YouTube thumbnail. Yellow highlight replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "giant-word-behind-tired",
+      "label": "Giant Word Behind Tired Creator",
+      "status": "for-consideration",
+      "aliases": [
+        "Giant Word Behind Tired Creator",
+        "Giant Word Behind Tired"
+      ],
+      "readme": "styles/thumbnails/giant-word-behind-tired/README.md",
+      "reference": "styles/thumbnails/giant-word-behind-tired/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Giant Word Behind Tired Creator · for consideration",
+      "source": {
+        "creator": "Damini Tripathi",
+        "title": "How I Manage My Multi-Crore Agency (RAW VLOG #1) 🔥",
+        "url": "https://www.youtube.com/watch?v=1kif-h0dMF8",
+        "on_image": "RAW"
+      },
+      "use_when": [
+        "A raw or tired behind-the-scenes take, with one giant word behind a creator leaning on a desk",
+        "A warm home-office field and a hand-on-head pose"
+      ],
+      "triggers": [
+        "giant-word-behind-tired",
+        "Giant Word Behind Tired Creator",
+        "RAW thumbnail",
+        "giant yellow word",
+        "tired creator at desk"
+      ],
+      "layout": {
+        "background": "warm home-office photo with a white desk",
+        "face": "tired creator leaning on the desk, hand on head",
+        "headline": "one giant yellow uppercase word behind the head",
+        "devices": "white desk along the bottom"
+      },
+      "notes": "Identified from a feed still that had a 17:10 badge. The saved reference is the public 1280×720 YouTube thumbnail. Separate from peeling-app-icon-reveal. Yellow word replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "held-icon-purple-pill",
+      "label": "Held Icon + Purple Pill",
+      "status": "for-consideration",
+      "aliases": [
+        "Held Icon + Purple Pill",
+        "Held Icon Purple Pill"
+      ],
+      "readme": "styles/thumbnails/held-icon-purple-pill/README.md",
+      "reference": "styles/thumbnails/held-icon-purple-pill/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Held Icon + Purple Pill · for consideration",
+      "source": {
+        "creator": "Damini Tripathi",
+        "title": "100% FREE AI Video Editing Masterclass (No Subscriptions!) 🔥",
+        "url": "https://www.youtube.com/watch?v=6U1BE2dh3AU",
+        "on_image": "AI EDITING FOR FREE IN JUST 12 MINUTES"
+      },
+      "use_when": [
+        "A free-tool masterclass, with a smiling creator holding a 3D app icon and a purple pill on the punch line",
+        "A light lavender field, a black headline, and a time subline"
+      ],
+      "triggers": [
+        "held-icon-purple-pill",
+        "Held Icon + Purple Pill",
+        "AI editing for free",
+        "purple pill thumbnail",
+        "held app icon"
+      ],
+      "layout": {
+        "background": "light lavender field",
+        "face": "smiling creator on the left, holding a 3D app icon",
+        "headline": "black AI EDITING, purple FOR FREE pill, black time subline",
+        "devices": "small curved arrow toward the held icon"
+      },
+      "notes": "Identified from a feed still that had a 12:00 badge. The saved reference is the public 1280×720 YouTube thumbnail. Purple pill replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "feels-illegal-dual-icons",
+      "label": "Feels Illegal + Dual Icons",
+      "status": "for-consideration",
+      "aliases": [
+        "Feels Illegal + Dual Icons",
+        "Feels Illegal Dual Icons"
+      ],
+      "readme": "styles/thumbnails/feels-illegal-dual-icons/README.md",
+      "reference": "styles/thumbnails/feels-illegal-dual-icons/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Feels Illegal + Dual Icons · for consideration",
+      "source": {
+        "creator": "Jack Roberts",
+        "title": "I Built a $10,000 Website With Antigravity + Nano Banana 3",
+        "url": "https://www.youtube.com/watch?v=ME4MPQGxluU",
+        "on_image": "FEELS ILLEGAL"
+      },
+      "use_when": [
+        "A two-tool build that feels too easy, with the creator holding one big 3D app icon in each hand",
+        "A dark field and a white headline across the top"
+      ],
+      "triggers": [
+        "feels-illegal-dual-icons",
+        "Feels Illegal + Dual Icons",
+        "feels illegal thumbnail",
+        "dual 3D icons",
+        "two tools in hand"
+      ],
+      "layout": {
+        "background": "dark studio field",
+        "face": "centred creator holding one 3D icon in each hand",
+        "headline": "bold white FEELS ILLEGAL across the top",
+        "devices": "two large glossy app icons"
+      },
+      "notes": "Identified from a feed still that had a 20:38 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "giant-play-button-confetti",
+      "label": "Giant Play Button + Confetti",
+      "status": "for-consideration",
+      "aliases": [
+        "Giant Play Button + Confetti",
+        "Giant Play Button Confetti"
+      ],
+      "readme": "styles/thumbnails/giant-play-button-confetti/README.md",
+      "reference": "styles/thumbnails/giant-play-button-confetti/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Giant Play Button + Confetti · for consideration",
+      "source": {
+        "creator": "kaye.creatives",
+        "title": "100K Subscribers in 90 Days : 3 Steps to Grow Your YouTube Channel in 2027",
+        "url": "https://www.youtube.com/watch?v=omTkOkjWYyQ",
+        "on_image": "I HACKED YOUTUBE"
+      },
+      "use_when": [
+        "A YouTube growth hook, with a seated creator beside a giant 3D red play button and red confetti",
+        "A bottom caption with the last word in a red box"
+      ],
+      "triggers": [
+        "giant-play-button-confetti",
+        "Giant Play Button + Confetti",
+        "I hacked YouTube",
+        "giant play button thumbnail",
+        "red confetti caption"
+      ],
+      "layout": {
+        "background": "bright white studio with red confetti",
+        "face": "seated creator on the left, beside the play button",
+        "headline": "bottom caption I HACKED plus YOUTUBE in a red box",
+        "devices": "giant glossy 3D red play button"
+      },
+      "notes": "Identified from a feed still that had an 11:39 badge. The saved reference is the public 1280×720 YouTube thumbnail. Red box replaces the shared Accent row.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "holy-sht-sparkle-icon",
+      "label": "Holy Sht Sparkle + App Icon",
+      "status": "for-consideration",
+      "aliases": [
+        "Holy Sht Sparkle + App Icon",
+        "Holy Sht Sparkle App Icon"
+      ],
+      "readme": "styles/thumbnails/holy-sht-sparkle-icon/README.md",
+      "reference": "styles/thumbnails/holy-sht-sparkle-icon/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Holy Sht Sparkle + App Icon · for consideration",
+      "source": {
+        "creator": "Jeff Su",
+        "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+        "url": "https://www.youtube.com/watch?v=4U6uNznuO98",
+        "on_image": "HOLY SH✦T"
+      },
+      "use_when": [
+        "A shocked first look at a new tool, with a sparkle standing in for one headline letter",
+        "A blue field, a big 3D app icon, a curved arrow, and a smiling creator on the right"
+      ],
+      "triggers": [
+        "holy-sht-sparkle-icon",
+        "Holy Sht Sparkle + App Icon",
+        "holy shit thumbnail",
+        "sparkle letter",
+        "Gemini icon arrow"
+      ],
+      "layout": {
+        "background": "saturated blue field",
+        "face": "smiling creator on the right",
+        "headline": "white HOLY SH✦T with a sparkle replacing one letter",
+        "devices": "large 3D app icon lower left and a curved white arrow"
+      },
+      "notes": "Identified from a feed still that had a 15:17 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
       "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
