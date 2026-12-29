@@ -1764,6 +1764,49 @@
       },
       "notes": "Identified from a feed still that had a 15:47 badge. The saved reference is the public 1280×720 YouTube thumbnail.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "glowing-eye-closeup-confession",
+      "label": "Glowing Eye Closeup Confession",
+      "status": "for-consideration",
+      "aliases": [
+        "Glowing Eye Closeup Confession",
+        "Glowing Eye Closeup",
+        "Sparkle Iris Closeup"
+      ],
+      "readme": "styles/thumbnails/glowing-eye-closeup-confession/README.md",
+      "reference": "styles/thumbnails/glowing-eye-closeup-confession/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Glowing Eye Closeup Confession · for consideration",
+      "related": [
+        "confession-underline-laptop",
+        "holy-sht-sparkle-icon"
+      ],
+      "source": {
+        "creator": "Nate Herk | AI Automation",
+        "title": "The AI Business I'd Start in 2027 With $0",
+        "url": "https://www.youtube.com/watch?v=A7vPE_5yWxE",
+        "on_image": "F*ck it I'll tell you Everything"
+      },
+      "use_when": [
+        "A blunt confession or tell-all, with an extreme half-face closeup and a glowing sparkle iris",
+        "A dark field, a three-line white shout on the left, and one eye filled with a product sparkle"
+      ],
+      "triggers": [
+        "glowing-eye-closeup-confession",
+        "Glowing Eye Closeup Confession",
+        "glowing eye thumbnail",
+        "sparkle iris",
+        "extreme eye closeup"
+      ],
+      "layout": {
+        "background": "near-black field",
+        "face": "extreme half-face closeup on the right, cut off by the frame, cool blue rim light",
+        "headline": "bold white three-line shout on the left",
+        "devices": "glowing orange product sparkle replacing the iris"
+      },
+      "notes": "Identified from a feed still that had a 15:48 badge. The saved reference is the public 1280×720 YouTube thumbnail. Distinct from confession-underline-laptop.",
+      "face": "styles/thumbnails/harnoor-faces/"
     }
   ]
 }

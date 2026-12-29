@@ -47,6 +47,7 @@ NEW_SLUGS = (
     'mirrored-engraving-serif-line',
     'using-it-wrong-app-tiles',
     'radar-chart-two-words',
+    'glowing-eye-closeup-confession',
 )
 
 

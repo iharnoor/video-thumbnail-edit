@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 51 thumbnail templates](contact-sheet.jpg)
+![All 52 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference. For the line on the image, see [Thumbnail words](thumbnail-words.md).
 
@@ -59,6 +59,7 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="mirrored-engraving-serif-line/reference.jpg"><img src="mirrored-engraving-serif-line/reference.jpg" alt="Mirrored Engravings + Lowercase Serif Line" width="240"></a> | **[Mirrored Engravings + Lowercase Serif Line](mirrored-engraving-serif-line/README.md)**<br>`mirrored-engraving-serif-line` | A calm why-and-how explainer about the mind, habits or the body |
 | <a href="using-it-wrong-app-tiles/reference.jpg"><img src="using-it-wrong-app-tiles/reference.jpg" alt="You're Using It Wrong + App Tiles + Laptop" width="240"></a> | **[You're Using It Wrong + App Tiles + Laptop](using-it-wrong-app-tiles/README.md)**<br>`using-it-wrong-app-tiles` | A correction: most viewers use a familiar set of tools the wrong way |
 | <a href="radar-chart-two-words/reference.jpg"><img src="radar-chart-two-words/reference.jpg" alt="Radar Chart + Two-Word Hook" width="240"></a> | **[Radar Chart + Two-Word Hook](radar-chart-two-words/README.md)**<br>`radar-chart-two-words` | A trade-off or skill profile where one trait beats the others |
+| <a href="glowing-eye-closeup-confession/reference.jpg"><img src="glowing-eye-closeup-confession/reference.jpg" alt="Glowing Eye Closeup Confession" width="240"></a> | **[Glowing Eye Closeup Confession](glowing-eye-closeup-confession/README.md)**<br>`glowing-eye-closeup-confession` | A blunt confession or tell-all, with an extreme half-face closeup and a glowing sparkle iris |
 
 ## Viral formats
 
