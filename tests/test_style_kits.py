@@ -1,4 +1,4 @@
-"""Regression tests for the Documentary Red and Night Terminal drawing kits (Pillow only)."""
+"""Regression tests for the Documentary Red, Night Terminal and Grid Card Explainer drawing kits (Pillow only)."""
 import importlib.util
 import random
 import sys
@@ -24,8 +24,10 @@ def load(skill, name, alias):
 
 dr = load('documentary-red-style', 'documentaryred', 'documentaryred')
 nt = load('night-terminal-style', 'nightterminal', 'nightterminal')
+gc = load('grid-card-explainer-style', 'gridcard', 'gridcard')
 dr_sample = load('documentary-red-style', 'sample', 'dr_sample')
 nt_sample = load('night-terminal-style', 'sample', 'nt_sample')
+gc_sample = load('grid-card-explainer-style', 'sample', 'gc_sample')
 W, H = dr.W, dr.H
 
 
@@ -64,7 +66,7 @@ class AlphaOnClearFrames(unittest.TestCase):
                 self.assertAlmostEqual(got, want, delta=12)
 
     def test_put_keeps_colour(self):
-        for kit in (dr, nt):
+        for kit in (dr, nt, gc):
             lay = kit.layer()
             ImageDraw.Draw(lay).rectangle((100, 100, 200, 200), fill=(200, 40, 20, 255))
             frame = kit.put(kit.layer(), lay, alpha=.25)
@@ -72,7 +74,7 @@ class AlphaOnClearFrames(unittest.TestCase):
             self.soft_edges_keep_colour(frame, (200, 40, 20))
 
     def test_blurred_overlays_keep_colour(self):
-        for kit in (dr, nt):
+        for kit in (dr, nt, gc):
             lay = kit.layer()
             ImageDraw.Draw(lay).rectangle((120, 120, 240, 240), fill=(200, 40, 20, 255))
             self.soft_edges_keep_colour(kit.put(kit.layer(), lay, blur=8), (200, 40, 20))
@@ -197,6 +199,59 @@ class NightTerminal(unittest.TestCase):
                 nt.cyan(None, '12 million', 100, 800, 64, k)
             return seen[0][2] - seen[0][0]
         self.assertLess(width(.1), width(1))
+
+
+class GridCardExplainer(unittest.TestCase):
+    def test_dissolve_is_linear_and_holds_the_ends(self):
+        a = Image.new('RGB', (W, H), (10, 20, 30))
+        b = Image.new('RGB', (W, H), (200, 40, 40))
+        self.assertLess(difference(gc.dissolve(a, b, 0), a), 1)
+        self.assertLess(difference(gc.dissolve(a, b, 1), b), 1)
+        mid = gc.dissolve(a, b, 0.5).getpixel((10, 10))
+        self.assertAlmostEqual(mid[0], 105, delta=2)
+
+    def test_captions_sit_on_the_chest_clear_of_the_face(self):
+        frame = gc.caption(Image.new('RGB', (W, H), (20, 30, 40)), 'the cache hits')
+        box = ImageChops.difference(frame, Image.new('RGB', (W, H), (20, 30, 40))).getbbox()
+        self.assertIsNotNone(box)
+        self.assertGreater(box[1], 1000)
+        self.assertLess(box[3], 1140)
+        self.assertGreater(box[0], 140)
+        self.assertLess(box[2], 940)
+
+    def test_grid_card_stays_in_the_measured_box(self):
+        frame = gc.presenter()
+        gc.grid_card(frame, '01  ·  HIT PATH', 'The cache answers first', 'cache')
+        # Card paper is lighter than the sky; find its top edge near y 186.
+        px = frame.load()
+        tops = [y for y in range(160, 220) if px[540, y][0] > 220]
+        self.assertTrue(tops)
+        self.assertAlmostEqual(tops[0], 186, delta=8)
+        self.assertGreater(px[540, 200][0], 220)
+        self.assertLess(px[540, 620][0], 80)   # hair, not the card
+
+    def test_bottom_gradient_darkens_the_lap_not_the_face(self):
+        raw = Image.new('RGB', (W, H), (180, 180, 180))
+        graded = gc.bottom_gradient(raw)
+        self.assertEqual(graded.getpixel((540, 700)), (180, 180, 180))
+        lap = graded.getpixel((540, 1700))
+        self.assertLess(sum(lap), 120)
+
+    def test_captions_are_drawn_over_the_dissolve(self):
+        moved = Image.new('RGB', (W, H), (60, 60, 60))
+        for i, (fn, dur, how, d, name, _) in enumerate(gc_sample.CUT):
+            if how != 'dissolve':
+                continue
+            after = gc_sample.CUT[i + 1][0]
+            with mock.patch.object(gc, 'dissolve', lambda *a, **k: moved.copy()):
+                before_mid = gc_sample.frame_at(i, dur - d + d * .2)
+                after_mid = gc_sample.frame_at(i, dur - d + d * .8)
+                self.assertEqual(difference(before_mid, gc_sample.captioned(moved.copy(), fn)), 0,
+                                 f'{name}: outgoing caption wrong during dissolve')
+                self.assertEqual(difference(after_mid, gc_sample.captioned(moved.copy(), after)), 0,
+                                 f'{name}: incoming caption wrong during dissolve')
+                self.assertGreater(difference(before_mid, moved), 0, f'{name}: caption missing before midpoint')
+                self.assertGreater(difference(before_mid, after_mid), 0, f'{name}: caption did not swap at midpoint')
 
 
 if __name__ == '__main__':
