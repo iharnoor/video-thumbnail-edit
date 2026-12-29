@@ -438,3 +438,16 @@ This is a different layout from `confession-underline-laptop`: that one is a low
 - **Face.** Harnoor's own, an extreme half-face closeup on the right, cut off by the frame, with cool blue rim light. Never the sample creator's face.
 - **Type.** Bold white three-line shout on the left. Keep it off the glowing eye.
 - **Iris.** One glowing product sparkle from his video, replacing the iris.
+
+## Held Phone Face Screen + Price · for consideration
+
+Slug `held-phone-face-screen-price`. Spec: [styles/thumbnails/held-phone-face-screen-price/](../../../../styles/thumbnails/held-phone-face-screen-price/).
+
+The reference is the Nothing and Carl Pei "IT'S LIKE $2000..." thumbnail. Layout only. Never paste that face, and never reuse that line or that phone. The feed still had a 9:02 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+This is a different layout from `held-icon-purple-pill`: that one is a smiling creator holding a 3D app icon and a purple pill. This one is an open foldable held toward the camera, with the face on the right-hand screen.
+
+- **When to pick it.** A skeptical price or product take.
+- **Face.** Harnoor's own, deadpan, filling the right-hand screen. Never the sample creator's face.
+- **Type.** Black top banner. White lead-in, then the price in red.
+- **Phone.** Two hands hold the open phone. Left half is the back; right half is the screen.

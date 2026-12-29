@@ -2,7 +2,7 @@
 
 Short lines that are working on YouTube thumbnails near Harnoor's topics. Pick the words here, then pick the layout from the [template gallery](README.md).
 
-Checked December 29, 2026. Each line was read off the thumbnail itself. **×** is that video's views divided by the median of the channel's recent uploads (about 200 for Theo, 90 for the others), so 3× means three times the channel's usual. It shows which thumbnails did well. It doesn't prove the words caused it, because the topic, title and face count too, and older videos have had longer to collect views. Only each channel's top videos were checked, so a line's misses aren't shown.
+Checked December 29, 2026. Each line was read off the thumbnail itself. **×** is that video's views divided by the median of the channel's recent uploads (about 200 for Theo, 90 for the others, 135K for Nothing), so 3× means three times the channel's usual. It shows which thumbnails did well. It doesn't prove the words caused it, because the topic, title and face count too, and older videos have had longer to collect views. Only each channel's top videos were checked, so a line's misses aren't shown.
 
 ## Start with these
 
@@ -38,6 +38,7 @@ A warning, a mess, or news that worries him.
 | **WHAT IS HAPPENING?** | [Theo - t3.gg](https://www.youtube.com/watch?v=4I3xRJ5xwtA) 287K, 1.8× |
 | **THE FUTURE?** | [Theo - t3.gg](https://www.youtube.com/watch?v=GtJKFhztgdM) 275K, 1.8× |
 | **NEVER AGAIN** | [Austin Marchese](https://www.youtube.com/watch?v=SFh6MMe-XcM) 134K, 6.0× |
+| **It's like $2000...** | [Nothing and Carl Pei](https://www.youtube.com/watch?v=LbeQAMkuVd0) 916K, 6.8× |
 
 ## Holy sh*t / this works
 
