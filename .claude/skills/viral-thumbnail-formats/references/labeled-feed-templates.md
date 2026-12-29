@@ -289,3 +289,73 @@ The reference is Austin Marchese's "f*ck it, I'll tell you everything" thumbnail
 - **Face.** Harnoor's own, on the right, looking down at the laptop. Never the sample creator's face.
 - **Type.** White lowercase three-line line on the left, orange underline under the last line.
 - **Arrow.** One curved white arrow pointing at the laptop.
+
+## Edit For Zero + Stat Card · for consideration
+
+Slug `edit-for-zero-stat-card`. Spec: [styles/thumbnails/edit-for-zero-stat-card/](../../../../styles/thumbnails/edit-for-zero-stat-card/).
+
+The reference is Jad M.H's "EDIT FOR $0" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had title text below the artwork; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A free-tool or $0 edit hook, with a views or result card.
+- **Face.** Harnoor's own, on the left, pointing at the card. Never the sample creator's face.
+- **Type.** Bold black uppercase headline, punch word in a yellow highlight.
+- **Devices.** Three app icons with a red X on the paid tool, a dark result card, and one curved black arrow.
+
+## Giant Word Behind Tired Creator · for consideration
+
+Slug `giant-word-behind-tired`. Spec: [styles/thumbnails/giant-word-behind-tired/](../../../../styles/thumbnails/giant-word-behind-tired/).
+
+The reference is Damini Tripathi's "RAW" thumbnail. Layout only. Never paste that face, and never reuse that word. The feed still had a 17:10 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+This is not `peeling-app-icon-reveal`. That one puts a giant word behind a peeling icon. This one puts one giant word behind a tired creator at a desk.
+
+- **When to pick it.** A raw or tired behind-the-scenes take.
+- **Face.** Harnoor's own, leaning on a desk, hand on head. Never the sample creator's face.
+- **Type.** One giant yellow uppercase word behind the head, clear of the eyes and mouth.
+- **Field.** Warm home-office photo, white desk along the bottom.
+
+## Held Icon + Purple Pill · for consideration
+
+Slug `held-icon-purple-pill`. Spec: [styles/thumbnails/held-icon-purple-pill/](../../../../styles/thumbnails/held-icon-purple-pill/).
+
+The reference is Damini Tripathi's "AI EDITING FOR FREE" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 12:00 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+This is not viral format Mystery Object. Mystery Object stacks two words beside a small held object. This one holds a 3D icon beside a purple pill and a time subline.
+
+- **When to pick it.** A free-tool masterclass or a short how-to.
+- **Face.** Harnoor's own, on the left, smiling, holding the icon. Never the sample creator's face.
+- **Type.** Black headline, white punch line in a purple pill, black time subline.
+- **Arrow.** One small curved arrow toward the held icon.
+
+## Feels Illegal + Dual Icons · for consideration
+
+Slug `feels-illegal-dual-icons`. Spec: [styles/thumbnails/feels-illegal-dual-icons/](../../../../styles/thumbnails/feels-illegal-dual-icons/).
+
+The reference is Jack Roberts's "FEELS ILLEGAL" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 20:38 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A two-tool build that feels too easy.
+- **Face.** Harnoor's own, centred, holding one icon in each hand. Never the sample creator's face.
+- **Type.** Bold white uppercase headline across the top.
+- **Icons.** Two large glossy 3D app icons from his video.
+
+## Giant Play Button + Confetti · for consideration
+
+Slug `giant-play-button-confetti`. Spec: [styles/thumbnails/giant-play-button-confetti/](../../../../styles/thumbnails/giant-play-button-confetti/).
+
+The reference is kaye.creatives's "I HACKED YOUTUBE" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had an 11:39 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A YouTube growth or platform hook.
+- **Face.** Harnoor's own, seated on the left. Never the sample creator's face.
+- **Type.** Bottom caption, last word in a red box.
+- **Prop.** One giant glossy 3D red play button, with red confetti.
+
+## Holy Sht Sparkle + App Icon · for consideration
+
+Slug `holy-sht-sparkle-icon`. Spec: [styles/thumbnails/holy-sht-sparkle-icon/](../../../../styles/thumbnails/holy-sht-sparkle-icon/).
+
+The reference is Jeff Su's "HOLY SH✦T" thumbnail. Layout only. Never paste that face, and never reuse that line. The feed still had a 15:17 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+- **When to pick it.** A shocked first look at a new tool.
+- **Face.** Harnoor's own, on the right, smiling. Never the sample creator's face.
+- **Type.** Bold white uppercase headline, with a product sparkle in one letter only if it still reads.
+- **Devices.** One large 3D app icon lower-left, and one curved white arrow pointing at it.
