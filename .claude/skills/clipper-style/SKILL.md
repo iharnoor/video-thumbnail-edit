@@ -1,6 +1,6 @@
 ---
 name: clipper-style
-description: "Use for Clipper, Antigravity split reels and standalone reels from technical long-form videos or walkthroughs. Apply the editorial steps even when another visual style is requested."
+description: Use for Clipper, Antigravity split reels and standalone reels from technical long-form videos or walkthroughs. Apply the editorial steps even when another visual style is requested.
 ---
 
 # Clipper
@@ -46,7 +46,7 @@ Use 1080 × 1920 at 30 fps, Rec. 709. Coordinates are measured from the top left
 | Stage | 0, 0 | 1080 × 1172 | XP or Vista desktop, right-side Windows controls and a source label |
 | Demo | 40, 219 | 1000 × 520 | Live screen or an animated example, no baked-in talking head |
 | Badges | centered at 518, 794 | 104 × 104 each | One to three relevant icons at 126 px spacing |
-| Headline | 0, 848 | 1080 × 208 | Black Inter 805 on warm white, up to 77 px, one or two lines |
+| Headline | 0, 848 | 1080 × 208 | Black Inter 805 on warm white, up to 77 px on one line or 68 px on two |
 | Captions | 0, 1060 | 1080 × 104 | White Inter 805 up to 66 px with a 3 px dark stroke |
 | Camera | 0, 1172 | 1080 × 748 | Full width, natural color, room above hair and below chin |
 

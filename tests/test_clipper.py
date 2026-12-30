@@ -3,7 +3,11 @@ import importlib.util
 from pathlib import Path
 import unittest
 
-from PIL import Image
+try:
+    import numpy  # noqa: F401  the kit needs it
+    from PIL import Image
+except ModuleNotFoundError as missing:
+    raise unittest.SkipTest(f'Clipper kit tests need {missing.name}')
 
 ROOT = Path(__file__).resolve().parents[1]
 KIT = ROOT / '.claude/skills/clipper-style/kit/clipper.py'
@@ -35,3 +39,9 @@ class Clipper(unittest.TestCase):
         self.assertNotEqual(*tops)
         with self.assertRaises(ValueError):
             clipper.stage('Review', theme='mac')
+
+    def test_two_line_headline_clears_the_badge(self):
+        badge_bottom = 846
+        for phrase in ('Trim a pause', 'Can AI trim|my pauses?'):
+            card_top = clipper.ORIGINS['title'][1] + clipper.title(phrase).getbbox()[1]
+            self.assertGreaterEqual(card_top - badge_bottom, 14, phrase)

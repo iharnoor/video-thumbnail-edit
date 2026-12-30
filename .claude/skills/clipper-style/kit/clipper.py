@@ -99,7 +99,7 @@ def title(phrase):
     if len(lines) > 2:
         raise ValueError('Use at most two title lines.')
     p = Image.new('RGBA', (1080, 208))
-    n = fit(lines, 77, 843)
+    n = fit(lines, 77 if len(lines) == 1 else 68, 843)  # two lines must clear the badge
     w = round(max(font(n).getlength(s) for s in lines)/2) + 36
     h = (len(lines)*n + 43)//2
     d = ImageDraw.Draw(p)

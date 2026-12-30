@@ -51,23 +51,33 @@ if __name__ == '__main__':
         ImageDraw.Draw(icon).line((x, 48-h, x, 48+h), '#0572b8', 9)
     face = placeholder()
     base = stage('Audio editor   ·   Example', [icon], 'xp')
-    sheet = Image.new('RGB', (1152, 1320), '#111624')
-    lines = [('Trim a long pause', 'I can trim this gap.'),
-             ('Find the silence', 'I select the pause.'),
-             ('Keep both words', 'Just remove the gap.'),
-             ('Close the gap', 'Now bring them together.'),
-             ('Play it back', 'I check the last word.'),
-             ('Two seconds saved', 'Both words are intact.')]
-    for i, (heading, speech) in enumerate(lines):
+    sheet = Image.new('RGB', (1152, 1604), '#faf8f4')
+    d = ImageDraw.Draw(sheet)
+    d.text((18, 18), 'Clipper', '#141414', font(44))
+    d.text((18, 74), 'One reel, one trim, 9:16. Shown on the XP desktop.', '#464646', font(20))
+    d.rounded_rectangle((18, 106, 398, 138), 16, '#3c6ec8')
+    d.text((34, 122), 'DRAWN SAMPLE, NO CAMERA FOOTAGE', 'white', font(17), anchor='lm')
+    beats = [('0:00', 'Trim a long pause', 'I can trim this gap.', 'Benefit, demo and face together'),
+             ('0:03', 'Find the silence', 'I select the pause.', 'The control, framed tightly'),
+             ('0:06', 'Keep both words', 'Just remove the gap.', 'The decision before the change'),
+             ('0:09', 'Close the gap', 'Now bring them together.', 'The change happens on screen'),
+             ('0:12', 'Play it back', 'I check the last word.', 'Proof: listen to the join'),
+             ('0:15', 'Two seconds saved', 'Both words are intact.', 'Hold on the result')]
+    for i, (start, heading, speech, note) in enumerate(beats):
         p = compose(base, sample(i), title(heading), caption(speech), face)
         if i == 0:
+            opening = title(heading), caption(speech)
             p.resize((540, 960), Image.Resampling.LANCZOS).save(
                 ROOT / 'styles/screenshots/clipper.jpg', quality=91)
-        sheet.paste(p.resize((360, 640), Image.Resampling.LANCZOS),
-                    (18+378*(i%3), 12+656*(i//3)))
+        x, y = 18+378*(i%3), 154+704*(i//3)
+        sheet.paste(p.resize((360, 640), Image.Resampling.LANCZOS), (x, y))
+        d.text((x, y+646), f'{i+1}  ·  {start}', '#141414', font(19))
+        d.text((x, y+671), note, '#464646', font(17))
+    d.text((18, 1572), 'Illustrative timings and a made-up trim. Original drawings; no reference frames, '
+           'footage or lines.', '#5a5a5a', font(16))
     sheet.save(ROOT / 'styles/storyboards/clipper.jpg', quality=90)
 
     vista = stage('Audio editor   ·   Example', [icon], 'vista')
-    frame = compose(vista, sample(0), title(lines[0][0]), caption(lines[0][1]), face)
+    frame = compose(vista, sample(0), *opening, face)
     frame.resize((540, 960), Image.Resampling.LANCZOS).save(
         ROOT / 'styles/screenshots/clipper-vista.jpg', quality=91)

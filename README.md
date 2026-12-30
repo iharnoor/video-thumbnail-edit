@@ -353,6 +353,8 @@ For reels from a technical walkthrough, use the [Clipper editing steps](.claude/
 
 Shuffle XP and Vista across the series and keep one look for each reel. Start with my face in the lower panel and the actual problem in the upper window. Keep the benefit or question in a white card between the two, then update it as the demonstration advances. The illustrations here stand in for my footage.
 
+Credits: the kit, desktops and illustrations are original drawings. The [Riley Brown reel](https://www.instagram.com/reels/Dhj1hPoBU8x/) is a layout reference only, and none of its footage or wording is reused. Text uses Inter under the [SIL Open Font License](fonts/inter/OFL.txt).
+
 [Skill and layout kit](.claude/skills/clipper-style/SKILL.md) · [Six frames](styles/storyboards/clipper.jpg)
 
 ## Alternative style: Split Stage (Nick Saraev style), my favourite

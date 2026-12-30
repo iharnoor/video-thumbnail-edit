@@ -109,7 +109,7 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 
 ## Picking a style
 
-Use [Explainer](.claude/skills/explainer-style/SKILL.md) by default for most presenter-led videos, especially shorts. Keep Harnoor in a steady full-width shot with graphics over the chest below his face. This is a single camera composition. The split-screen rules only apply when a split is chosen.
+Use [Explainer](.claude/skills/explainer-style/SKILL.md) by default for most presenter-led videos, especially shorts. Reels cut from technical long-form videos use [Clipper](.claude/skills/clipper-style/SKILL.md). Keep Harnoor in a steady full-width shot with graphics over the chest below his face. This is a single camera composition. The split-screen rules only apply when a split is chosen.
 
 Follow a named style or approved project first. Use Screen Edit for screen-led long form with the chosen look. Record the choice in project.md.
 - **Screen recordings or real pages carry the proof** (tools, demos, data): Sky Blue Split, RPN, Split Stage or Dark Stage.
