@@ -50,9 +50,9 @@ if __name__ == '__main__':
     for x, h in [(18, 10), (36, 29), (54, 20), (72, 9)]:
         ImageDraw.Draw(icon).line((x, 48-h, x, 48+h), '#0572b8', 9)
     face = placeholder()
-    base = stage('Audio editor   ·   Example', [icon])
+    base = stage('Audio editor   ·   Example', [icon], 'xp')
     sheet = Image.new('RGB', (1152, 1320), '#111624')
-    lines = [('Can AI trim|my pauses?', 'Listen to this gap.'),
+    lines = [('Trim a long pause', 'I can trim this gap.'),
              ('Find the silence', 'I select the pause.'),
              ('Keep both words', 'Just remove the gap.'),
              ('Close the gap', 'Now bring them together.'),
@@ -66,3 +66,8 @@ if __name__ == '__main__':
         sheet.paste(p.resize((360, 640), Image.Resampling.LANCZOS),
                     (18+378*(i%3), 12+656*(i//3)))
     sheet.save(ROOT / 'styles/storyboards/clipper.jpg', quality=90)
+
+    vista = stage('Audio editor   ·   Example', [icon], 'vista')
+    frame = compose(vista, sample(0), title(lines[0][0]), caption(lines[0][1]), face)
+    frame.resize((540, 960), Image.Resampling.LANCZOS).save(
+        ROOT / 'styles/screenshots/clipper-vista.jpg', quality=91)

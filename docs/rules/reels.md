@@ -2,6 +2,8 @@
 
 Moved word for word from [AGENTS.md](../../AGENTS.md). The shared rules there still apply.
 
+For standalone reels from a technical walkthrough, use the [Clipper workflow](../../.claude/skills/clipper-style/SKILL.md#turn-a-technical-walkthrough-into-standalone-reels) even if another look is requested. Open with a spoken benefit, skip chapter numbers and show a real action through its outcome.
+
 ## Show the action throughout the reel
 
 - Start with Harnoor on camera and, on a split, a meaningful first screen above him. Bring in a short title in free space by 2 s. Let the control, artwork or decision stay visible when the title arrives.

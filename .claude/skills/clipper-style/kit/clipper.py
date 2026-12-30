@@ -1,6 +1,7 @@
 """Clipper vertical reel layout. Feed RGB frames from the camera and demo at the same time."""
 from functools import lru_cache
 from pathlib import Path
+from random import Random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
@@ -26,21 +27,65 @@ def fit(lines, size, width):
     raise ValueError('Split the phrase into shorter beats.')
 
 
-def stage(note, icons=()):
-    """Build once per shot. Pass up to three approved app icons as Pillow images."""
+def choose_themes(reels, seed):
+    """Shuffle balanced pairs once per batch. Persist assignments across revisions."""
+    rng = Random(seed)
+    themes = {}
+    for i, name in enumerate(reels):
+        if name in themes:
+            raise ValueError('Use a unique name for each reel.')
+        if i % 2 == 0:
+            pair = rng.sample(['xp', 'vista'], 2)
+        themes[name] = pair[i % 2]
+    return themes
+
+
+def desktop(theme):
+    y, x = np.ogrid[:1172, :1080]
+    if theme == 'xp':
+        sky = np.array([14, 78, 186]) + (y / 790)[..., None] * [105, 133, 68]
+        crest = 808 - 70*np.sin(x/254)
+        hill = np.array([158, 205, 44]) + ((y-crest)/340)[..., None] * [-135, -117, 5]
+        rgb = np.where((y < crest)[..., None], sky, hill)
+        ridge = 880 + 86*np.cos(x/273)
+        rgb = np.where((y > ridge)[..., None], [39, 123, 38], rgb)
+    elif theme == 'vista':
+        rgb = np.zeros((1172, 1080, 3)) + [5, 29, 60]
+        for center, radius, tint in [(130, 315, [9, 106, 118]), (635, 193, [50, 64, 144]),
+                                     (850, 63, [54, 145, 91]), (903, 13, [132, 146, 105])]:
+            distance = y - center + 175*np.sin(x/354 + center/336)
+            rgb += np.exp(-(distance/radius)**2)[..., None] * tint
+    else:
+        raise ValueError('Choose xp or vista.')
+    rgb *= np.clip((1180-y)/215, .24, 1)[..., None]
+    return Image.fromarray(np.clip(rgb, 0, 255).astype('uint8'))
+
+
+def stage(note, icons=(), theme='xp'):
+    """Pass one fixed theme for the entire reel and up to three approved icons."""
     if len(icons) > 3:
         raise ValueError('Use at most three app icons.')
-    y, x = np.ogrid[:1172, :1080]
-    sky = np.full((1172, 1080, 3), [8, 11, 17], dtype=np.float32)
-    for cx, cy, color in [(850, 207, [26, 99, 119]), (100, 490, [131, 74, 33]),
-                          (650, 601, [40, 58, 90])]:
-        sky += np.exp(-((x-cx)**2 + (y-cy)**2) / 185000)[..., None] * color
-    p = Image.fromarray(np.clip(sky, 0, 255).astype('uint8'))
+    p = desktop(theme)
     d = ImageDraw.Draw(p)
-    d.rounded_rectangle((21, 150, 1059, 759), 43, '#10141c', '#76808c', 3)
-    for i, c in enumerate(['#fa786f', '#ffc563', '#55ce94']):
-        d.ellipse((56+i*32, 178, 73+i*32, 195), c)
-    d.text((529, 184), note, '#f2f6ff', font(fit([note], 36, 683)), anchor='mm')
+    xp = theme == 'xp'
+    edge = '#0045c6' if xp else '#173d55'
+    d.rounded_rectangle((21, 150, 1059, 759), 18, edge, '#ccedff', 2)
+    colors = (['#8ccfff', '#1675fc', '#0758ea', '#0045c6'] if xp else
+              ['#b5e9ff', '#6cbed4', '#295b78', '#173d55'])
+    for i, c in enumerate(colors):
+        d.rounded_rectangle((25, 153 + (0, 6, 29, 54)[i], 1055, 218), 12, c)
+    d.polygon([(55, 170), (55, 201), (81, 185)], '#d2fa7f')
+    d.text((101, 184), note, '#ffffff', font(fit([note], 36, 683)), anchor='lm')
+    for i in range(3):
+        x = 866 + i * 58
+        d.rounded_rectangle((x, 163, x+52, 207), 7, '#d84a20' if i == 2 else edge, 'white', 2)
+        if i == 0:
+            d.line((x+13, 195, x+36, 195), 'white', 4)
+        elif i == 1:
+            d.rectangle((x+14, 175, x+38, 196), outline='white', width=3)
+        else:
+            for dy in [-10, 10]:
+                d.line((x+15, 185+dy, x+37, 185-dy), 'white', 4)
     for i, icon in enumerate(icons):
         cx = 518 + round((i-(len(icons)-1)/2) * 126)
         d.rounded_rectangle((cx-52, 742, cx+52, 846), 25, '#f8f8f8')

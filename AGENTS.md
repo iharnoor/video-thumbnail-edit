@@ -93,7 +93,7 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 | Screen Edit, screen-led demos and walkthroughs | `screen-edit` |
 | Windows XP, XP reels, Predictions 2027 A+B | `windows-xp-style` + `screen-edit` |
 | Night Desk, Typecraft, herdr, "the dark dev review look", a darker, punchier long form | `night-desk-style` |
-| Clipper, Clipper reels, the Antigravity split reel with the demo above a white hook and live camera | `clipper-style` |
+| Clipper, Antigravity split reels, reels from technical long-form videos or walkthroughs | `clipper-style` |
 | Riley, Riley Brown, "like Riley's videos", Desk Notes, a bright, friendly AI-tool video | `riley-style` |
 | Sam Witteveen, Midnight Board, "the dark board", a faceless narrated 16:9 explainer | `witteveen-style` |
 | Screen Share, Light Stage, Paper Podcast, Paper Explainer | the README's **Long-form styles** gallery |

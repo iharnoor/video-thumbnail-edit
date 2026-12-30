@@ -50,7 +50,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | --- | --- | --- |
 | <a href="styles/storyboards/explainer.jpg"><img src="styles/storyboards/explainer.jpg" alt="Explainer storyboard" width="150"></a> | [Explainer](#explainer) | Explainer · default for presenter-led videos |
 | <a href="styles/storyboards/warm-witty.jpg"><img src="styles/storyboards/warm-witty.jpg" alt="Warm & witty storyboard" width="150"></a> | **[Warm & witty](.claude/skills/warm-witty-style/SKILL.md)**<br>Lowercase Poppins captions above the head, sky-blue key-word pill, animated UI cards in the chest band. | "warm and witty" |
-| <a href="styles/storyboards/clipper.jpg"><img src="styles/storyboards/clipper.jpg" alt="Clipper storyboard" width="150"></a> | **[Clipper](.claude/skills/clipper-style/SKILL.md)**<br>Moving demo above an app icon, a white question card, running captions and live camera. | Clipper, Antigravity split reels |
+| <a href="styles/storyboards/clipper.jpg"><img src="styles/storyboards/clipper.jpg" alt="Clipper storyboard" width="150"></a> | **[Clipper](.claude/skills/clipper-style/SKILL.md)**<br>XP or Vista demo above a white headline, running captions and live camera. | Clipper, Antigravity split reels |
 | <a href="styles/storyboards/split-stage.jpg"><img src="styles/storyboards/split-stage.jpg" alt="Split Stage, favourite storyboard" width="150"></a> | **[Split Stage, favourite](.claude/skills/split-stage-style/SKILL.md)**<br>Light stage on top with blue-outlined real pages; face low in the Kallaway card; blue Playfair italic key word. | "my fav style", Nick Saraev, Split Stage |
 | <a href="styles/storyboards/telepathy.jpg"><img src="styles/storyboards/telepathy.jpg" alt="Telepathy storyboard" width="150"></a> | **[Telepathy](.claude/skills/telepathy-style/SKILL.md)**<br>Alternate half-screen controls above the speaker with full-screen gestures and text selections. | Telepathy, Telepath UI |
 | <a href="styles/storyboards/sky-blue-split.jpg"><img src="styles/storyboards/sky-blue-split.jpg" alt="Sky Blue Split storyboard" width="150"></a> | **[Sky Blue Split](.claude/skills/sky-blue-split-style/SKILL.md)**<br>Hard 50/50 split, seam captions, live-site captures with blue marker, sky-blue number pills. | Sky Blue Split, "the avatar reel look" |
@@ -347,11 +347,13 @@ Full spec and kit: [.claude/skills/proof-stack-style/SKILL.md](.claude/skills/pr
 
 ## Clipper
 
-<img src="styles/screenshots/clipper.jpg" alt="Clipper with an illustrated stand-in for live camera" width="270">
+<img src="styles/screenshots/clipper.jpg" alt="Clipper XP" width="270"> <img src="styles/screenshots/clipper-vista.jpg" alt="Clipper Vista" width="270">
 
-Use this for a short where viewers should see one action and the result while I explain it. Start with my face in the lower panel and the actual problem in the upper window. Keep the question in a white card between the two, then update it as the demonstration advances. The illustrations here stand in for my footage.
+For reels from a technical walkthrough, use the [Clipper editing steps](.claude/skills/clipper-style/SKILL.md#turn-a-technical-walkthrough-into-standalone-reels). Give each reel a spoken benefit, one demonstration and a visible result. Skip chapter numbers so viewers can watch in any order.
 
-[Skill and layout kit](.claude/skills/clipper-style/SKILL.md) · [Six frames](styles/storyboards/clipper.jpg) · [Riley Brown reel reference](https://www.instagram.com/reels/Dhj1hPoBU8x/)
+Shuffle XP and Vista across the series and keep one look for each reel. Start with my face in the lower panel and the actual problem in the upper window. Keep the benefit or question in a white card between the two, then update it as the demonstration advances. The illustrations here stand in for my footage.
+
+[Skill and layout kit](.claude/skills/clipper-style/SKILL.md) · [Six frames](styles/storyboards/clipper.jpg)
 
 ## Alternative style: Split Stage (Nick Saraev style), my favourite
 
