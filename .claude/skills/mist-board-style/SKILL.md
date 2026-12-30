@@ -1,6 +1,6 @@
 ---
 name: mist-board-style
-description: 'Use when Harnoor says Mist Board, Visual Using or "the visual-first explainer", or for a news explainer short that is mostly full-screen motion boards.'
+description: 'Use when Harnoor says Mist Board, Visual Using or "the visual-first explainer", or for a news explainer short that is mostly full-screen motion boards. Also holds the 2.5D look, cards in space.'
 ---
 
 # Mist Board (from a reference reel)
@@ -108,8 +108,70 @@ Drawn boards that hold **real things**: the real logos, real photos of the named
 - **Hard cut to each board**, then the elements enter with `land()`: blur 14 → 0 px, scale 0.92 → 1, opacity 0 → 1, ease-out cubic over **9 frames**. One thing moves at a time; grids stagger 3 frames per tile.
 - **Into a split**, a 4–6 frame cross-dissolve (the reference's triple detections). Everywhere else hard cuts.
 - **Inside a board**, change by adding: a spoke lights, a pin lands, a box ticks, a bar fills (0.4–0.6 s). Hold each finished board at least **1.5 s** after the last element lands.
-- The light board drifts 2% over a shot; nothing else drifts. No punch-ins on the face.
+- The light board drifts 2% over a shot; nothing else drifts (except in [Cards in space](#cards-in-space-25d)). No punch-ins on the face.
 - **Pace:** a new board about every 3 s, something new inside it about every second. The face never comes back for more than about 6 s in a row.
+
+## Cards in space (2.5D)
+
+A second way to build a board: the same cards, stood up in 3D space with a camera moving past them. Harnoor approved it for Mist Board on Dec 30, 2026 after a side-by-side ("so solid"). He may ask for it as "2.5D" or "cards in space". Boards already built stay as they are, and the flat boards above are still the default.
+
+**Use it when** a flat board would look small or empty: one page or app that needs presence, a detail inside a page, "every site does this" scale, or two things compared one after the other. Check with `python3 scripts/vedit.py look <preview.mp4>`, which lists empty and frozen seconds. **Stay flat** for checklists, bars, maps, hubs and anything with a lot to read.
+
+| Move | Use it to | Starting values (from the approved clip) |
+|---|---|---|
+| **Push-in** | Go from a page to the detail he names | 1.0 s `glide`, camera z 120 → 640, x and y onto the detail. Card tilt goes to 0, so the text reads flat |
+| **Pull-back** | Show that one card is one of many | 1.15 s `glide`, camera z 640 → −1250, roll −7°, then keep drifting slowly |
+| **Rack focus** | Hand over from one card to the next | 0.75 s `glide` of `focus` between cards at z 0 and z 520, aperture 0.03 (0.02 elsewhere) |
+| **Parallax** | Keep a hold alive | Cards at different z, camera drifting 10–25 px a second |
+
+- **Resting tilt:** ry 12–16° either way, rx 5–10°, turning about 1–2° a second. A card enters by rising 260–320 px over 11–12 frames with `ease`.
+- **Use real pages.** Put a capture of the actual page, app or post on each card. The site cards in the approved clip were drawn placeholders, so don't reuse them. Capture at 2–3× the drawn width so a push-in stays sharp, and crop out private tabs, emails and keys. Post cards stay whole.
+- **One camera move at a time**, and let it settle before the next. Hold anything to be read for 1.5 s, near face-on and in focus.
+- **Inside these boards only**, camera moves and drift replace "nothing else drifts" and the 9-frame `land()`. Cuts between boards, palette, type, labels, captions and sound stay the same.
+- **Captions stay clear.** Fade the scene into the mist colour between y 1330 and 1480, and run the usual captions below that on their own lane.
+- **Final Cut:** `scripts/stage.py` draws opaque frames, so each space board is one full-frame clip on the Boards lane. The title, captions, label and chip stay on their own lanes. A change gets a new file name.
+- Cards that cross through each other don't intersect; keep them apart in z.
+
+**Worked example.** A 5.5 s board with two real captures: the first card rises, the camera pushes in on a detail, focus racks to the second card, then it pulls back to show both. Save it in the video's folder and run it from the repo root with `python3 scripts/vedit.py py <file> page_a.png page_b.png "B03 space v1.mov"`.
+
+```python
+import sys
+import numpy as np
+from PIL import Image, ImageDraw
+sys.path[:0] = ['scripts', '.claude/skills/mist-board-style/kit']
+import mistboard as mb
+from layerkit import Layer
+from stage import Camera, Plane, ease, glide, shoot
+
+def card(path, width):                                  # a real capture with rounded corners
+    im = Image.open(path).convert('RGBA')
+    mask = Image.new('L', im.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, im.width - 1, im.height - 1), im.width // 26, fill=255)
+    im.putalpha(mask)
+    return Plane(im, width)
+
+mix = lambda a, b, u: a + (b - a) * u
+page_a, page_b, out_path = sys.argv[1:4]
+a, b = card(page_a, 860), card(page_b, 760)
+bg = np.asarray(mb.mist().convert('RGB'))
+fade = np.clip((np.arange(1920) - 1330) / 150, 0, 1)[:, None, None]   # clear band for captions
+DETAIL = (-120, -260)                                   # the spot he names on card A, from the frame centre
+
+with Layer(out_path) as out:
+    for f in range(165):
+        t = f / 30
+        rise, push = ease(f / 12), glide((t - .7) / 1.0)
+        rack, back = glide((t - 2.1) / .75), glide((t - 2.9) / .9)
+        x = mix(mix(0, DETAIL[0], push), 300, rack)     # push in on A, then slide over to B
+        y = mix(mix(60, DETAIL[1], push), -200, rack)
+        z = mix(mix(120, 640, push), 690, rack)
+        cam = Camera(mix(x, -110, back) + 12 * t, mix(y, 170, back), mix(z, -1250, back),
+                     focus=mix(520 * rack, 260, back), aperture=mix(.03, .012, back))
+        items = [(b, dict(x=mix(900, 330, rack), y=-200, z=520, ry=12 - t, rx=5)),
+                 (a, dict(x=mix(0, -330, rack), y=(1 - rise) * 300 + 180 * rack, z=0, ry=(-14 + 2 * t) * (1 - push * (1 - rack)), rx=6 * (1 - push)))]
+        frame = shoot(bg, items, cam)
+        out.write(Image.fromarray((frame * (1 - fade) + np.array(mb.MIST) * fade).astype(np.uint8)))
+```
 
 ## Sound
 

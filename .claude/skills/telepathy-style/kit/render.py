@@ -2,6 +2,7 @@
 import argparse
 import json
 import subprocess
+import sys
 import tempfile
 import wave
 from functools import lru_cache
@@ -12,6 +13,8 @@ import numpy as np
 from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parents[3]/'scripts'))
+from layerkit import TAGS709, TO709, alpha_args  # noqa: E402
 W, H = 1080, 1920
 FONT = '/System/Library/Fonts/HelveticaNeue.ttc'
 WHITE = (250, 252, 255)
@@ -255,12 +258,12 @@ def main():
         cmd = ['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgba',
                '-s','1080x1920','-r','30','-i','-']
         if args.overlay or args.plates:
-            cmd += ['-c:v','prores_ks','-profile:v','4','-pix_fmt','yuva444p10le']
+            cmd += alpha_args()
         else:
             audio = Path(tmp)/'score.wav'
             score(audio,duration)
             cmd += ['-i',str(audio),'-c:a','aac','-c:v','libx264','-crf','16',
-                    '-pix_fmt','yuv420p','-movflags','+faststart']
+                    '-vf',f'{TO709},format=yuv420p',*TAGS709,'-movflags','+faststart']
         count = round(duration*30)
         with subprocess.Popen(cmd+[str(output)],stdin=subprocess.PIPE) as proc:
             for i in range(count):

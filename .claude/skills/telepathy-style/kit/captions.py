@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 
 from PIL import ImageDraw
-from render import WHITE, blank, fit
+from render import WHITE, alpha_args, blank, fit
 
 
 def timestamp(value):
@@ -73,8 +73,7 @@ def main():
         cfg = json.loads(args.config.read_text())
         frames = track(cfg, read_srt(args.srt))
     cmd = ['ffmpeg', '-v', 'error', '-n', '-f', 'rawvideo', '-pix_fmt', 'rgba',
-           '-s', '1080x1920', '-r', '30', '-i', '-', '-c:v', 'prores_ks',
-           '-profile:v', '4', '-pix_fmt', 'yuva444p10le', str(args.output)]
+           '-s', '1080x1920', '-r', '30', '-i', '-', *alpha_args(), str(args.output)]
     with subprocess.Popen(cmd, stdin=subprocess.PIPE) as proc:
         for data in frames:
             proc.stdin.write(data)

@@ -5,6 +5,8 @@
   vedit.py py SCRIPT|-|-c ... [args]   run python with numpy, pillow, scipy, cv2, soundfile and requests
   vedit.py sheet VIDEO OUT.jpg [--every S | --at 1.5,3,9] [--cols N] [--width PX]   labelled contact sheet
   vedit.py check VIDEO...              size, fps, duration, loudness and black sections, several files at once
+  vedit.py music index|pick|fit|sfx    find a bed for a style, land its lift on the hook, search the SFX packs (music.py -h)
+  vedit.py look VIDEO...               seconds where little is on screen or nothing moves (look.py -h)
 """
 import argparse, functools, json, os, re, shutil, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -189,6 +191,8 @@ def check(a):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] in (['music'], ['look']):
+        argv = ['py', str(Path(__file__).resolve().with_name(argv[0] + '.py')), *argv[1:]]
     if argv[:1] == ['py']:
         p = python()
         os.execve(p, [str(p), *argv[1:]], env())

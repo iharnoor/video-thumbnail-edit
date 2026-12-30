@@ -6,8 +6,10 @@ Usage: import minimal_proof as gfx; layers = [gfx.Layer(img, cx, cy, t0), ...]; 
 import subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-import os
+import os, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../../..')) + '/'
+sys.path.insert(0, ROOT + 'scripts')
+from layerkit import alpha_args  # noqa: E402  (fast ProRes 4444 in Rec. 709)
 FD = ROOT + 'fonts/poppins/Poppins-'
 FPS, W, H = 30, 1080, 1920
 INK, MUTED, PAPER = (20, 20, 20), (110, 110, 110), (244, 241, 234)
@@ -188,8 +190,7 @@ def draw(canvas, L, f):
 def render(path, layers, n, board=False, fade_out=5):
     """n frames -> ProRes 4444 (alpha) MOV."""
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS),
-                          '-i', '-', '-c:v', 'prores_ks', '-profile:v', '4444', '-pix_fmt', 'yuva444p10le', '-alpha_bits', '16',
-                          '-vendor', 'apl0', path], stdin=subprocess.PIPE)
+                          '-i', '-', *alpha_args(), path], stdin=subprocess.PIPE)
     bg = paper() if board else None
     last, last_key = None, None
     for f in range(n):
