@@ -10,6 +10,7 @@ Stuck on a look? Start at the top and stop when something fits. The style sites,
 | --- | --- |
 | [Style picker](../README.md#style-picker) | A 6-panel storyboard of every style, with the words to say for each |
 | [Style gallery](../README.md#style-gallery) | One frame per style, shorts and long form |
+| [Clipper](../styles/storyboards/clipper.jpg) | Standalone reels from a technical walkthrough. Open with the spoken benefit and show the demo and result above the presenter. [Open the skill](../.claude/skills/clipper-style/SKILL.md) |
 | [Hand-drawn categories](../README.md#hand-drawn-style-choose-a-category) | Doodle, chalkboard, whiteboard, painting, Vox collage, maths |
 | [20 animation style options](../README.md#20-animation-style-options-learned-october-2026) | Swiss, pop art, clay 3D, pixel art and more, sorted by the script's tone |
 | [Thumbnail gallery](../styles/thumbnails/README.md) and [thumbnail words](../styles/thumbnails/thumbnail-words.md) | Thumbnail layouts, and the lines to put on them |
