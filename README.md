@@ -50,6 +50,7 @@ Every style as a 6-panel storyboard, so I can pick before an edit. Click a thumb
 | --- | --- | --- |
 | <a href="styles/storyboards/explainer.jpg"><img src="styles/storyboards/explainer.jpg" alt="Explainer storyboard" width="150"></a> | [Explainer](#explainer) | Explainer · default for presenter-led videos |
 | <a href="styles/storyboards/warm-witty.jpg"><img src="styles/storyboards/warm-witty.jpg" alt="Warm & witty storyboard" width="150"></a> | **[Warm & witty](.claude/skills/warm-witty-style/SKILL.md)**<br>Lowercase Poppins captions above the head, sky-blue key-word pill, animated UI cards in the chest band. | "warm and witty" |
+| <a href="styles/storyboards/clipper.jpg"><img src="styles/storyboards/clipper.jpg" alt="Clipper storyboard" width="150"></a> | **[Clipper](.claude/skills/clipper-style/SKILL.md)**<br>Moving demo above an app icon, a white question card, running captions and live camera. | Clipper, Antigravity split reels |
 | <a href="styles/storyboards/split-stage.jpg"><img src="styles/storyboards/split-stage.jpg" alt="Split Stage, favourite storyboard" width="150"></a> | **[Split Stage, favourite](.claude/skills/split-stage-style/SKILL.md)**<br>Light stage on top with blue-outlined real pages; face low in the Kallaway card; blue Playfair italic key word. | "my fav style", Nick Saraev, Split Stage |
 | <a href="styles/storyboards/telepathy.jpg"><img src="styles/storyboards/telepathy.jpg" alt="Telepathy storyboard" width="150"></a> | **[Telepathy](.claude/skills/telepathy-style/SKILL.md)**<br>Alternate half-screen controls above the speaker with full-screen gestures and text selections. | Telepathy, Telepath UI |
 | <a href="styles/storyboards/sky-blue-split.jpg"><img src="styles/storyboards/sky-blue-split.jpg" alt="Sky Blue Split storyboard" width="150"></a> | **[Sky Blue Split](.claude/skills/sky-blue-split-style/SKILL.md)**<br>Hard 50/50 split, seam captions, live-site captures with blue marker, sky-blue number pills. | Sky Blue Split, "the avatar reel look" |
@@ -174,6 +175,10 @@ Every named style, with a frame from its reference build. Click a name for its s
 | <img src="styles/screenshots/sky-blue-split.jpg" alt="Sky Blue Split" width="180"> | <img src="styles/screenshots/golden-vlog.jpg" alt="Golden Vlog" width="180"> | <img src="styles/screenshots/huashu-art-motion-9x16.jpg" alt="Huashu Art Motion: Van Gogh scene at 9:16" width="180"> | <img src="styles/screenshots/anidoodle.jpg" alt="anidoodle: 32-style contact sheet" width="180"> |
 | **[Telepathy](#telepathy)** | **[Documentary Red](#alternative-style-documentary-red-from-a-reference-reel)** | **[Night Terminal](#alternative-style-night-terminal-from-a-reference-reel)** | **[Grid Card Explainer](#alternative-style-grid-card-explainer-from-a-reference-reel)** |
 | <img src="styles/screenshots/telepathy.jpg" alt="Telepathy" width="180"> | <img src="styles/screenshots/documentary-red.jpg" alt="Documentary Red" width="180"> | <img src="styles/screenshots/night-terminal.jpg" alt="Night Terminal" width="180"> | <img src="styles/screenshots/grid-card-explainer.jpg" alt="Grid Card Explainer" width="180"> |
+
+**[Clipper](#clipper)** · 9:16 tutorial reel
+
+<img src="styles/screenshots/clipper.jpg" alt="Clipper illustrated layout with a working audio editor" width="180">
 
 ### Long-form styles (16:9)
 
@@ -339,6 +344,14 @@ An earlier favourite reference reel ([example videos/fav style.mp4](<example vid
 - **Premium polish:** each object sharp for 0.8 s before it recedes, and the full stack in view for 1.5 s as the end frame. See [What makes it premium](#what-makes-it-premium).
 
 Full spec and kit: [.claude/skills/proof-stack-style/SKILL.md](.claude/skills/proof-stack-style/SKILL.md).
+
+## Clipper
+
+<img src="styles/screenshots/clipper.jpg" alt="Clipper with an illustrated stand-in for live camera" width="270">
+
+Use this for a short where viewers should see one action and the result while I explain it. Start with my face in the lower panel and the actual problem in the upper window. Keep the question in a white card between the two, then update it as the demonstration advances. The illustrations here stand in for my footage.
+
+[Skill and layout kit](.claude/skills/clipper-style/SKILL.md) · [Six frames](styles/storyboards/clipper.jpg) · [Riley Brown reel reference](https://www.instagram.com/reels/Dhj1hPoBU8x/)
 
 ## Alternative style: Split Stage (Nick Saraev style), my favourite
 
