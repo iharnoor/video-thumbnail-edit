@@ -40,7 +40,7 @@ node tools/gate.mjs   intro                                # determinism, contra
 ```
 
 - Use `--format 9x16` (1080×1920) for reels and `16x9` for long form, at 30 fps.
-- FCP doesn't read VP9 alpha WebM well. Convert every overlay to ProRes 4444 with alpha before it goes on a lane: `ffmpeg -c:v libvpx-vp9 -i out/intro.webm -c:v prores_ks -profile:v 4444 -pix_fmt yuva444p10le out/intro.mov` (the `-c:v libvpx-vp9` before `-i` keeps the alpha).
+- FCP doesn't read VP9 alpha WebM well. Convert every overlay to ProRes 4444 with alpha before it goes on a lane: `ffmpeg -c:v libvpx-vp9 -i out/intro.webm -vf scale=out_color_matrix=bt709:out_range=tv,format=yuva444p10le -c:v prores_ks -profile:v 4444 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -bsf:v prores_metadata=color_primaries=bt709:color_trc=bt709:colorspace=bt709 out/intro.mov` (the `-c:v libvpx-vp9` before `-i` keeps the alpha).
 - It has a `hyperframes` backend, so a drawing can live inside one of this repo's HyperFrames compositions on the same timeline.
 - Its launch kit can add captions and music. Leave those off: captions and sound come from Harnoor's active style.
 

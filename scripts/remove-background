@@ -22,9 +22,10 @@ import sys
 import tempfile
 from pathlib import Path
 
+from layerkit import alpha_args
+
 
 MODEL = "u2net_human_seg"
-PRORES_PIX_FMT = "yuva444p10le"
 
 
 def die(msg: str, code: int = 1) -> None:
@@ -152,12 +153,7 @@ def cutout_video(src: Path, dst: Path) -> None:
             f"{fps:.6f}",
             "-i",
             "-",
-            "-c:v",
-            "prores_ks",
-            "-profile:v",
-            "4444",
-            "-pix_fmt",
-            PRORES_PIX_FMT,
+            *alpha_args(),
             "-an",
             str(dst),
         ],
@@ -240,12 +236,7 @@ def cutout_image(src: Path, dst: Path) -> None:
                     str(png),
                     "-frames:v",
                     "1",
-                    "-c:v",
-                    "prores_ks",
-                    "-profile:v",
-                    "4444",
-                    "-pix_fmt",
-                    PRORES_PIX_FMT,
+                    *alpha_args(),
                     str(dst),
                 ]
             )

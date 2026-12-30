@@ -159,7 +159,8 @@ def main(cfg_path):
         bounds = [round(k * n / len(items)) for k in range(len(items) + 1)]
     tmp = out.with_suffix('.frames.mp4')
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
-                            '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '15', '-pix_fmt', 'yuv420p', str(tmp)],
+                            '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '15', '-pix_fmt', 'yuv420p',
+                            '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', str(tmp)],
                            stdin=subprocess.PIPE)
     first, last = {}, {}
     for i in range(s0, s0 + n):
