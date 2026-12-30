@@ -349,7 +349,7 @@ Full spec and kit: [.claude/skills/proof-stack-style/SKILL.md](.claude/skills/pr
 
 <img src="styles/screenshots/clipper.jpg" alt="Clipper XP" width="270"> <img src="styles/screenshots/clipper-vista.jpg" alt="Clipper Vista" width="270">
 
-For reels from a technical walkthrough, use the [Clipper editing steps](.claude/skills/clipper-style/SKILL.md#turn-a-technical-walkthrough-into-standalone-reels). Give each reel a spoken benefit, one demonstration and a visible result. Skip chapter numbers so viewers can watch in any order.
+For reels from a technical walkthrough, use the [Clipper editing steps](.claude/skills/clipper-style/SKILL.md#turn-a-technical-walkthrough-into-standalone-reels). Give each reel a spoken benefit, one demonstration and a visible result. Cover the whole topic in 30 seconds to 2:59. Skip chapter numbers so viewers can watch in any order.
 
 Shuffle XP and Vista across the series and keep one look for each reel. Start with my face in the lower panel and the actual problem in the upper window. Keep the benefit or question in a white card between the two, then update it as the demonstration advances. The illustrations here stand in for my footage.
 

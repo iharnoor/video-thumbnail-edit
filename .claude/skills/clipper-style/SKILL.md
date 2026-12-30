@@ -22,13 +22,18 @@ Use [Screen Edit](../screen-edit/SKILL.md) for source selection. Follow the [ree
 
 Use these steps whenever Harnoor asks for shorts from a technical long-form video. Keep the original long edit intact. Use the requested look for the visuals, or the XP or Vista Clipper split below if no look was specified.
 
+**Length: 30 seconds to 2:59, covering one whole topic.** Let the topic set the length inside that range. A viewer should get the problem, the steps, the result and any limit that matters without needing another reel.
+
+- **Under 30 seconds:** restore the missing setup, step, result or limit from the recording. If the recording has no more on that topic, join it with a closely related one or pick another. Reach the minimum with real content, never slowed footage, repeats or held frames.
+- **Over 2:59:** cut false starts, repeated takes and dead air first. If it still runs long, split it into two topics that each stand alone.
+
 1. **Find the benefit in the audio.** Read the whole transcript and watch the matching screen. For each candidate, complete “After watching this, I can …” with a specific task. Find the recorded sentence that explains the problem, the payoff or a useful question. Listen to the first few seconds with the screen hidden. A viewer should hear why the example matters.
 2. **Give each reel a fresh start.** Skip chapter numbering like “Number three,” “next up” and references to an earlier tip. If the clearest benefit comes later, open with that complete spoken thought and its natural lead-in, then cut to the demonstration. Keep the original camera and voice together. Use the line once. If the recording lacks a clear opening, flag a pickup or choose another example. A written headline alone cannot supply the spoken hook.
 3. **Vary the openings.** Occasionally use the recorded “making headlines” lead-in when it explains why a tool matters right now. Follow it immediately with what the viewer can do. Avoid repeating the same news intro across a batch. Keep any time-sensitive claim accurate.
-4. **Prove one thing.** Name the tool and show the actual input, action and visible result. For example, show the request for a second review, the issue it catches and the corrected output. Keep the spoken explanation and any limits that affect the result. If the source only shows a prompt, choose a different take or clearly label a worked example. Never imply that an imagined result came from the app.
-5. **Check each export on its own.** Shuffle the order. Can someone starting with any reel hear the benefit, reproduce the step and recognize success without the long video? Check the sound alone, then watch muted for visible cause and effect. Remove leftover chapter references and repeated hooks. Keep distinct examples, even when they use the same app.
+4. **Prove one thing, completely.** Name the tool and show the actual input, action and visible result. For example, show the request for a second review, the issue it catches and the corrected output. Keep the spoken explanation and any limits that affect the result. If the source only shows a prompt, choose a different take or clearly label a worked example. Never imply that an imagined result came from the app.
+5. **Check each export on its own.** Confirm it runs 30 seconds to 2:59 and finishes its topic. Shuffle the order. Can someone starting with any reel hear the benefit, reproduce the step and recognize success without the long video? Check the sound alone, then watch muted for visible cause and effect. Remove leftover chapter references and repeated hooks. Keep distinct examples, even when they use the same app.
 
-For a new session, record each reel’s spoken opener, camera and screen time ranges, result, output path and review status in the video’s `project.md`. Keep approved cuts distinct from drafts. Resume from those notes before selecting more clips.
+For a new session, record each reel’s spoken opener, camera and screen time ranges, length, result, output path and review status in the video’s `project.md`. Keep approved cuts distinct from drafts. Resume from those notes before selecting more clips.
 
 ## Build one complete example
 

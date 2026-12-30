@@ -58,11 +58,11 @@ if __name__ == '__main__':
     d.rounded_rectangle((18, 106, 398, 138), 16, '#3c6ec8')
     d.text((34, 122), 'DRAWN SAMPLE, NO CAMERA FOOTAGE', 'white', font(17), anchor='lm')
     beats = [('0:00', 'Trim a long pause', 'I can trim this gap.', 'Benefit, demo and face together'),
-             ('0:03', 'Find the silence', 'I select the pause.', 'The control, framed tightly'),
-             ('0:06', 'Keep both words', 'Just remove the gap.', 'The decision before the change'),
-             ('0:09', 'Close the gap', 'Now bring them together.', 'The change happens on screen'),
-             ('0:12', 'Play it back', 'I check the last word.', 'Proof: listen to the join'),
-             ('0:15', 'Two seconds saved', 'Both words are intact.', 'Hold on the result')]
+             ('0:08', 'Find the silence', 'I select the pause.', 'The control, framed tightly'),
+             ('0:16', 'Keep both words', 'Just remove the gap.', 'The decision before the change'),
+             ('0:26', 'Close the gap', 'Now bring them together.', 'The change happens on screen'),
+             ('0:36', 'Play it back', 'I check the last word.', 'Proof: listen to the join'),
+             ('0:45', 'Two seconds saved', 'Both words are intact.', 'Hold on the result')]
     for i, (start, heading, speech, note) in enumerate(beats):
         p = compose(base, sample(i), title(heading), caption(speech), face)
         if i == 0:
