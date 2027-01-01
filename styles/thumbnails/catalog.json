@@ -1878,7 +1878,7 @@
         "Neon Yes"
       ],
       "layout": {
-        "face": "Use Harnoor's skeptical portrait from styles/thumbnails/harnoor-faces/ on the right, looking toward the icons, never the sample creator's face. Match the HOLY SHIT crop and leave the glasses and mouth clear.",
+        "face": "Use Harnoor's skeptical portrait from styles/thumbnails/harnoor-faces/ on the right, looking toward the icons, never the sample creator's face. Match the HOLY SH*T crop and leave the glasses and mouth clear.",
         "headline": "Can you fix this?"
       },
       "notes": "Set a short prompt in a soft pill above three aligned rows on a navy to violet gradient. Give each row a standalone brand mark about 92 px wide, a white name and a verdict. Pair each No with a coral cross. Highlight the winning Yes with a mint check and subtle green tint. Confirm the results against the recorded demo before publishing.",
@@ -1890,7 +1890,7 @@
       "status": "for-consideration",
       "aliases": [
         "Crowned Rivals",
-        "HOLY SHIT"
+        "HOLY SH*T"
       ],
       "readme": "styles/thumbnails/crowned-rivals/README.md",
       "reference": "styles/thumbnails/crowned-rivals/reference.jpg",
@@ -1899,7 +1899,7 @@
       "source": {
         "creator": "Harnoor Singh",
         "title": "Google Antigravity",
-        "on_image": "HOLY SHIT"
+        "on_image": "HOLY SH*T"
       },
       "use_when": [
         "A new contender takes on two familiar rivals"
@@ -1907,12 +1907,12 @@
       "triggers": [
         "crowned-rivals",
         "Crowned Rivals",
-        "HOLY SHIT",
+        "HOLY SH*T",
         "crowned Antigravity"
       ],
       "layout": {
-        "face": "Use Harnoor's skeptical portrait from styles/thumbnails/harnoor-faces/ on the right, looking toward the icons, never the sample creator's face. Match the HOLY SHIT crop and leave the glasses and mouth clear.",
-        "headline": "HOLY SHIT"
+        "face": "Use Harnoor's skeptical portrait from styles/thumbnails/harnoor-faces/ on the right, looking toward the icons, never the sample creator's face. Match the HOLY SH*T crop and leave the glasses and mouth clear.",
+        "headline": "HOLY SH*T"
       },
       "notes": "On a midnight background, flank a large tilted app icon with two smaller rivals. Set a gold crown above the center icon and a bold yellow reaction below it. Keep the words within the left 700 px. For XP, put the icons inside a blue window with the reaction above the taskbar.",
       "face": "styles/thumbnails/harnoor-faces/",
