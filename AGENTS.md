@@ -65,7 +65,7 @@ Antigravity cuts a rule file at 24,000 bytes and Codex stops at 32 KB, so job-sp
 
 ## Which skill to load
 
-Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, then load that skill before building. If your tool doesn't list these skills, open the file directly. Read any file it marks as required reading too.
+Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, then load that skill and its required reading before building. If your tool doesn't list it, open the file directly.
 
 | Harnoor says | Load |
 |---|---|
@@ -95,6 +95,7 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 | Night Desk, Typecraft, herdr, "the dark dev review look", a darker, punchier long form | `night-desk-style` |
 | Clipper, Antigravity split reels, reels from technical long-form videos or walkthroughs | `clipper-style` |
 | Riley, Riley Brown, "like Riley's videos", Desk Notes, a bright, friendly AI-tool video | `riley-style` |
+| White Ink, white sketches on black | `white-ink-style` |
 | Sam Witteveen, Midnight Board, "the dark board", a faceless narrated 16:9 explainer | `witteveen-style` |
 | Screen Share, Light Stage, Paper Podcast, Paper Explainer | the README's **Long-form styles** gallery |
 | Hand drawn, doodle explainer, whiteboard, chalkboard, Vox, 3Blue1Brown, manim, animated explainer | `hand-drawn-style` |
@@ -124,11 +125,11 @@ Follow a named style or approved project first. Use Screen Edit for screen-led l
 - **Long form:** **Studio** is the creator’s favorite long-form style. For walkthroughs or “my favorite long-form style”, read [Studio](docs/studio-walkthrough.md) first. Its left portrait, wide framing, selective zooms and illustrated reveals take precedence over the classic Screen Share rules. Keep short-form preferences separate.
 - **Studio charts and privacy layers.** Reveal one card per spoken step on a horizontal chart. Keep the presenter live and the app readable. In the creator’s local Final Cut edit, pair every enabled protected screen with a disabled, frame-matched private original underneath. Keep private sources out of exports and shared projects. Follow the [Studio layer map and checks](docs/studio-walkthrough.md#final-cut-layer-map).
 
-The shared rules in this file and the premium checklist apply to every style.
+These shared rules and the premium checklist apply to every style.
 
 ## Premium checklist (applies to every style)
 
-The README's **[What makes it premium](README.md#what-makes-it-premium)** section holds the shared rules measured from the RPN and Riley references (Nov 9, 2026), and every style skill has a **Sound** and a **Premium polish** section that applies them. Read both before an edit. In short:
+The README's **[What makes it premium](README.md#what-makes-it-premium)** section holds the shared rules measured from the RPN and Riley references (Nov 9, 2026), and every style skill has a **Sound** and a **Premium polish** section that applies them. Read both first. In short:
 - Show the real page, app or post being named; drawn visuals are for ideas with no real screen.
 - Voice at −14 LUFS, range ≤3 LU on shorts and ≤5 LU on long form, levelled before the music goes in.
 - One music bed at one level: 15–20 LU under the voice on shorts (22 LU for sponsors); on long form, hook and outro only and nothing under demos.
