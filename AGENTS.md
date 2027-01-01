@@ -95,6 +95,7 @@ Each skill is at `.claude/skills/<name>/SKILL.md`. Match his words here first, t
 | Night Desk, Typecraft, herdr, "the dark dev review look", a darker, punchier long form | `night-desk-style` |
 | Clipper, Antigravity split reels, reels from technical long-form videos or walkthroughs | `clipper-style` |
 | Riley, Riley Brown, "like Riley's videos", Desk Notes, a bright, friendly AI-tool video | `riley-style` |
+| White Ink, Gemini switching reference, white sketches on black | `white-ink-style` |
 | Sam Witteveen, Midnight Board, "the dark board", a faceless narrated 16:9 explainer | `witteveen-style` |
 | Screen Share, Light Stage, Paper Podcast, Paper Explainer | the README's **Long-form styles** gallery |
 | Hand drawn, doodle explainer, whiteboard, chalkboard, Vox, 3Blue1Brown, manim, animated explainer | `hand-drawn-style` |
