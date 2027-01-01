@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "canvas": {
     "width": 1280,
     "height": 720,
@@ -1850,6 +1850,76 @@
       },
       "notes": "Identified from a feed still that had a 9:02 badge. The saved reference is the public 1280×720 YouTube thumbnail. Distinct from held-icon-purple-pill.",
       "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "prompt-verdict",
+      "label": "Prompt Verdict",
+      "status": "for-consideration",
+      "aliases": [
+        "Prompt Verdict",
+        "Can you fix this?"
+      ],
+      "readme": "styles/thumbnails/prompt-verdict/README.md",
+      "reference": "styles/thumbnails/prompt-verdict/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Prompt Verdict · for consideration",
+      "source": {
+        "creator": "Harnoor Singh",
+        "title": "Google Antigravity",
+        "on_image": "Can you fix this?"
+      },
+      "use_when": [
+        "One prompt, three tools, one winner"
+      ],
+      "triggers": [
+        "prompt-verdict",
+        "Prompt Verdict",
+        "Can you fix this?",
+        "Neon Yes"
+      ],
+      "layout": {
+        "face": "Use Harnoor's skeptical portrait from styles/thumbnails/harnoor-faces/ on the right, looking toward the icons, never the sample creator's face. Match the HOLY SHIT crop and leave the glasses and mouth clear.",
+        "headline": "Can you fix this?"
+      },
+      "notes": "Set a short prompt in a soft pill above three aligned rows on a navy to violet gradient. Give each row a standalone brand mark about 92 px wide, a white name and a verdict. Pair each No with a coral cross. Highlight the winning Yes with a mint check and subtle green tint. Confirm the results against the recorded demo before publishing.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "crowned-rivals",
+      "label": "Crowned Rivals",
+      "status": "for-consideration",
+      "aliases": [
+        "Crowned Rivals",
+        "HOLY SHIT"
+      ],
+      "readme": "styles/thumbnails/crowned-rivals/README.md",
+      "reference": "styles/thumbnails/crowned-rivals/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Crowned Rivals · for consideration",
+      "source": {
+        "creator": "Harnoor Singh",
+        "title": "Google Antigravity",
+        "on_image": "HOLY SHIT"
+      },
+      "use_when": [
+        "A new contender takes on two familiar rivals"
+      ],
+      "triggers": [
+        "crowned-rivals",
+        "Crowned Rivals",
+        "HOLY SHIT",
+        "crowned Antigravity"
+      ],
+      "layout": {
+        "face": "Use Harnoor's skeptical portrait from styles/thumbnails/harnoor-faces/ on the right, looking toward the icons, never the sample creator's face. Match the HOLY SHIT crop and leave the glasses and mouth clear.",
+        "headline": "HOLY SHIT"
+      },
+      "notes": "On a midnight background, flank a large tilted app icon with two smaller rivals. Set a gold crown above the center icon and a bold yellow reaction below it. Keep the words within the left 700 px. For XP, put the icons inside a blue window with the reaction above the taskbar.",
+      "face": "styles/thumbnails/harnoor-faces/",
+      "references": [
+        "styles/thumbnails/crowned-rivals/reference.jpg",
+        "styles/thumbnails/crowned-rivals/xp.jpg"
+      ]
     }
   ]
 }

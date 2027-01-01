@@ -451,3 +451,19 @@ This is a different layout from `held-icon-purple-pill`: that one is a smiling c
 - **Face.** Harnoor's own, deadpan, filling the right-hand screen. Never the sample creator's face.
 - **Type.** Black top banner. White lead-in, then the price in red.
 - **Phone.** Two hands hold the open phone. Left half is the back; right half is the screen.
+
+## Prompt Verdict · for consideration
+
+[prompt-verdict](../../../../styles/thumbnails/prompt-verdict/README.md)
+
+Set a short prompt in a soft pill above three aligned rows on a navy to violet gradient. Give each row a standalone brand mark about 92 px wide, a white name and a verdict. Pair each No with a coral cross. Highlight the winning Yes with a mint check and subtle green tint. Confirm the results against the recorded demo before publishing.
+
+Use Harnoor's skeptical portrait from styles/thumbnails/harnoor-faces/ on the right, looking toward the icons, never the sample creator's face. Match the HOLY SHIT crop and leave the glasses and mouth clear.
+
+## Crowned Rivals · for consideration
+
+[crowned-rivals](../../../../styles/thumbnails/crowned-rivals/README.md)
+
+On a midnight background, flank a large tilted app icon with two smaller rivals. Set a gold crown above the center icon and a bold yellow reaction below it. Keep the words within the left 700 px. For XP, put the icons inside a blue window with the reaction above the taskbar.
+
+Use Harnoor's skeptical portrait from styles/thumbnails/harnoor-faces/ on the right, looking toward the icons, never the sample creator's face. Match the HOLY SHIT crop and leave the glasses and mouth clear.
