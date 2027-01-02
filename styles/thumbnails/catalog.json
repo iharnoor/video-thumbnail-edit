@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "canvas": {
     "width": 1280,
     "height": 720,
@@ -1849,6 +1849,49 @@
         "devices": "two hands holding an open foldable, back on the left, face on the right screen"
       },
       "notes": "Identified from a feed still that had a 9:02 badge. The saved reference is the public 1280×720 YouTube thumbnail. Distinct from held-icon-purple-pill.",
+      "face": "styles/thumbnails/harnoor-faces/"
+    },
+    {
+      "id": "split-face-screen-time",
+      "label": "Split Face Screen Time",
+      "status": "for-consideration",
+      "aliases": [
+        "Split Face Screen Time",
+        "Split Face Screen-Time",
+        "Phone Addict"
+      ],
+      "readme": "styles/thumbnails/split-face-screen-time/README.md",
+      "reference": "styles/thumbnails/split-face-screen-time/reference.jpg",
+      "skill": ".claude/skills/viral-thumbnail-formats/references/labeled-feed-templates.md",
+      "skill_section": "Split Face Screen Time · for consideration",
+      "related": [
+        "split-salary-bridge",
+        "split-screen"
+      ],
+      "source": {
+        "creator": "Sahil Bloom",
+        "title": "Phone Addict? (Start this tonight)",
+        "url": "https://www.youtube.com/watch?v=B2IPxfoHwp8",
+        "on_image": "6h / 2h"
+      },
+      "use_when": [
+        "A before-and-after habit or phone-use jump, with one face split dark tired and light healthy",
+        "Screen Time cards reading a high figure on the left and a lower figure on the right"
+      ],
+      "triggers": [
+        "split-face-screen-time",
+        "Split Face Screen Time",
+        "split face screen time",
+        "Phone Addict thumbnail",
+        "6h vs 2h"
+      ],
+      "layout": {
+        "background": "hard vertical split, near-black left and soft white right, thin bright centre seam",
+        "face": "one chest-up portrait on the seam, tired and desaturated on the left, warm and healthy on the right",
+        "headline": "Screen Time cards with a giant 6h on the left and 2h on the right",
+        "devices": "dark bar chart with one blue bar, light grey bars with an avg line"
+      },
+      "notes": "Identified from a feed still that had a 3:35 badge. The saved reference is the public 1280×720 YouTube thumbnail. Distinct from split-salary-bridge and split-screen. Use Harnoor's face on both halves.",
       "face": "styles/thumbnails/harnoor-faces/"
     },
     {
