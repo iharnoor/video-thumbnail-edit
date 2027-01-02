@@ -97,6 +97,7 @@ A real before and after, with proof in the video.
 | **$60K / $450K** | [Maddy Zhang](https://www.youtube.com/watch?v=qQ51dksl1gA) 380K, 12× |
 | **1x / 100x** | [Theo - t3.gg](https://www.youtube.com/watch?v=D8PikZ1KhUo) 349K, 2.2× |
 | **5 HOURS → 5 MIN** | [Jeff Su](https://www.youtube.com/watch?v=Q07rFZtc2Ao) 1.2M, 3.6× |
+| **6h / 2h** | [Sahil Bloom](https://www.youtube.com/watch?v=B2IPxfoHwp8) 2.1M |
 
 ## Lines to try
 

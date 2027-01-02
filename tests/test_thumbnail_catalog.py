@@ -49,6 +49,7 @@ NEW_SLUGS = (
     'radar-chart-two-words',
     'glowing-eye-closeup-confession',
     'held-phone-face-screen-price',
+    'split-face-screen-time',
 )
 
 

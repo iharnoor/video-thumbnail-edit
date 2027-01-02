@@ -2,7 +2,7 @@
 
 Every thumbnail template in this repo, on one page. Built from [catalog.json](catalog.json) by [build_gallery.py](build_gallery.py), so edit the catalog and run the script instead of editing this page.
 
-![All 55 thumbnail templates](contact-sheet.jpg)
+![All 56 thumbnail templates](contact-sheet.jpg)
 
 Pick a template by its name or by what the video needs, then open its notes. Build rules are in the [thumbnail skill](../../.claude/skills/viral-thumbnail-formats/SKILL.md). Every thumbnail uses [Harnoor's face](harnoor-faces/README.md), never the face in a reference. For the line on the image, see [Thumbnail words](thumbnail-words.md).
 
@@ -61,6 +61,7 @@ Layouts he saved to try. Suggest one when it fits, or use it when he names it. T
 | <a href="radar-chart-two-words/reference.jpg"><img src="radar-chart-two-words/reference.jpg" alt="Radar Chart + Two-Word Hook" width="240"></a> | **[Radar Chart + Two-Word Hook](radar-chart-two-words/README.md)**<br>`radar-chart-two-words` | A trade-off or skill profile where one trait beats the others |
 | <a href="glowing-eye-closeup-confession/reference.jpg"><img src="glowing-eye-closeup-confession/reference.jpg" alt="Glowing Eye Closeup Confession" width="240"></a> | **[Glowing Eye Closeup Confession](glowing-eye-closeup-confession/README.md)**<br>`glowing-eye-closeup-confession` | A blunt confession or tell-all, with an extreme half-face closeup and a glowing sparkle iris |
 | <a href="held-phone-face-screen-price/reference.jpg"><img src="held-phone-face-screen-price/reference.jpg" alt="Held Phone Face Screen + Price" width="240"></a> | **[Held Phone Face Screen + Price](held-phone-face-screen-price/README.md)**<br>`held-phone-face-screen-price` | A price shock or skeptical product take, with a held foldable and the face on the open screen |
+| <a href="split-face-screen-time/reference.jpg"><img src="split-face-screen-time/reference.jpg" alt="Split Face Screen Time" width="240"></a> | **[Split Face Screen Time](split-face-screen-time/README.md)**<br>`split-face-screen-time` | A before-and-after habit or phone-use jump, with one face split dark tired and light healthy |
 | <a href="prompt-verdict/reference.jpg"><img src="prompt-verdict/reference.jpg" alt="Prompt Verdict" width="240"></a> | **[Prompt Verdict](prompt-verdict/README.md)**<br>`prompt-verdict` | One prompt, three tools, one winner |
 | <a href="crowned-rivals/reference.jpg"><img src="crowned-rivals/reference.jpg" alt="Crowned Rivals" width="240"></a> | **[Crowned Rivals](crowned-rivals/README.md)**<br>`crowned-rivals` | A new contender takes on two familiar rivals |
 

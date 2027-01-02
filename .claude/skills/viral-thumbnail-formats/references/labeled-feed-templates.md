@@ -452,6 +452,19 @@ This is a different layout from `held-icon-purple-pill`: that one is a smiling c
 - **Type.** Black top banner. White lead-in, then the price in red.
 - **Phone.** Two hands hold the open phone. Left half is the back; right half is the screen.
 
+## Split Face Screen Time · for consideration
+
+Slug `split-face-screen-time`. Spec: [styles/thumbnails/split-face-screen-time/](../../../../styles/thumbnails/split-face-screen-time/).
+
+The reference is Sahil Bloom's "Phone Addict? (Start this tonight)" thumbnail. Layout only. Never paste that face, and never reuse those Screen Time figures. The feed still had a 3:35 badge; the saved reference is the public 1280×720 YouTube thumbnail.
+
+This is a different layout from `split-salary-bridge`: that one is giant yellow pay figures and a red bridge arrow. This one splits one face down the centre, dark tired on the left and light healthy on the right, with Screen Time cards.
+
+- **When to pick it.** A before-and-after habit or phone-use jump.
+- **Face.** Harnoor's own, on both halves of one chest-up portrait split on the midline. Left tired and desaturated; right warm and healthy. Never the sample creator's face.
+- **Type.** Grey "Screen Time" labels and giant figures, 6h on the dark left and 2h on the light right, or his own numbers. Keep type off the eyes and mouth.
+- **Cards.** Dark bars and one blue bar on the left. Light grey bars and an avg line on the right.
+
 ## Prompt Verdict · for consideration
 
 [prompt-verdict](../../../../styles/thumbnails/prompt-verdict/README.md)
